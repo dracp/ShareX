@@ -121,7 +121,7 @@
     <value>Cancelar</value>
   </data>
   <data name="btnOK.Text" xml:space="preserve">
-    <value>OK</value>
+    <value>Aceptar</value>
   </data>
   <data name="lblAlpha.Text" xml:space="preserve">
     <value>Alfa:</value>
@@ -145,7 +145,7 @@
     <value>Nuevo:</value>
   </data>
   <data name="lblOld.Text" xml:space="preserve">
-    <value>Viejo:</value>
+    <value>Antiguo:</value>
   </data>
   <data name="lblYellow.Text" xml:space="preserve">
     <value>Amarillo:</value>
@@ -160,12 +160,63 @@
     <value>Verde:</value>
   </data>
   <data name="rbHue.Text" xml:space="preserve">
-    <value>Hue:</value>
+    <value>Tono:</value>
   </data>
   <data name="rbRed.Text" xml:space="preserve">
     <value>Rojo:</value>
   </data>
   <data name="rbSaturation.Text" xml:space="preserve">
     <value>Saturación:</value>
+  </data>
+  <data name="lblCursorPosition.Text" xml:space="preserve">
+    <value>Posición del cursor:</value>
+  </data>
+  <data name="btnClose.Text" xml:space="preserve">
+    <value>Cerrar</value>
+  </data>
+  <data name="lblHex.Text" xml:space="preserve">
+    <value>Hexadecimal:</value>
+  </data>
+  <data name="btnScreenColorPicker.ToolTip" xml:space="preserve">
+    <value>Seleccionar color desde pantalla</value>
+  </data>
+  <data name="btnClipboardColorPicker.ToolTip" xml:space="preserve">
+    <value>Seleccionar color desde portapapeles</value>
+  </data>
+  <data name="cbTransparent.ToolTip" xml:space="preserve">
+    <value>Transparente</value>
+  </data>
+  <data name="tsmiCopyAll.Text" xml:space="preserve">
+    <value>Copiar todo</value>
+  </data>
+  <data name="tsmiCopyRGB.Text" xml:space="preserve">
+    <value>Copiar RGB</value>
+  </data>
+  <data name="tsmiCopyHexadecimal.Text" xml:space="preserve">
+    <value>Copiar hexadecimal</value>
+  </data>
+  <data name="tsmiCopyCMYK.Text" xml:space="preserve">
+    <value>Copiar CMYK</value>
+  </data>
+  <data name="tsmiCopyHSB.Text" xml:space="preserve">
+    <value>Copiar HSB</value>
+  </data>
+  <data name="tsmiCopyDecimal.Text" xml:space="preserve">
+    <value>Copiar decimal</value>
+  </data>
+  <data name="tsmiCopyPosition.Text" xml:space="preserve">
+    <value>Copiar posición</value>
+  </data>
+  <data name="rbRecentColors.Text" xml:space="preserve">
+    <value>Colores recientes</value>
+  </data>
+  <data name="rbStandardColors.Text" xml:space="preserve">
+    <value>Colores estándar</value>
+  </data>
+  <data name="lblName.Text" xml:space="preserve">
+    <value>Nombre:</value>
+  </data>
+  <data name="mbCopy.Text" xml:space="preserve">
+    <value>Copiar</value>
   </data>
 </root>

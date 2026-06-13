@@ -101,18 +101,79 @@ namespace ShareX.ImageEditor.Hosting
             }
         }
 
-        public static SKBitmap? ShowEditorDialog(ImageEditorOptions options, EditorEvents? events = null,
-            bool taskMode = false, string? imageFilePath = null)
+        public static void ShowEditor(string filePath)
         {
-            return ShowEditorDialog(null, options, events, taskMode, imageFilePath);
+            Initialize();
+            EditorWindow window = new EditorWindow();
+
+            if (!string.IsNullOrEmpty(filePath) && File.Exists(filePath))
+            {
+                window.LoadImage(filePath);
+            }
+
+            window.Show();
         }
 
-        public static SKBitmap? ShowEditorDialog(SKBitmap? imageBitmap, ImageEditorOptions options, EditorEvents? events = null,
+        public static void ShowEditor(Stream imageStream)
+        {
+            Initialize();
+            EditorWindow window = new EditorWindow();
+
+            if (imageStream != null)
+            {
+                window.LoadImage(imageStream);
+            }
+
+            window.Show();
+        }
+
+        public static byte[]? ShowEditorDialog(ImageEditorOptions options, EditorEvents? events = null,
+            bool taskMode = false, string? imageFilePath = null)
+        {
+            return ShowEditorDialog((Stream?)null, options, events, taskMode, imageFilePath);
+        }
+
+        public static byte[]? ShowEditorDialog(Stream? imageStream, ImageEditorOptions options, EditorEvents? events = null,
             bool taskMode = false, string? imageFilePath = null)
         {
             return ShowEditorDialogCore(
-                imageBitmap,
                 options,
+                window =>
+                {
+                    if (imageStream != null)
+                    {
+                        window.LoadImage(imageStream);
+                    }
+                },
+                events,
+                taskMode,
+                imageFilePath,
+                (window, vm) => vm.TaskResult switch
+                {
+                    MainViewModel.EditorTaskResult.Continue => window.GetResultBytes(),
+                    MainViewModel.EditorTaskResult.ContinueNoSave => window.GetSourceBytes(),
+                    _ => null
+                });
+        }
+
+        public static SKBitmap? ShowEditorDialogBitmap(ImageEditorOptions options, EditorEvents? events = null,
+            bool taskMode = false, string? imageFilePath = null)
+        {
+            return ShowEditorDialogBitmap((SKBitmap?)null, options, events, taskMode, imageFilePath);
+        }
+
+        public static SKBitmap? ShowEditorDialogBitmap(SKBitmap? imageBitmap, ImageEditorOptions options, EditorEvents? events = null,
+            bool taskMode = false, string? imageFilePath = null)
+        {
+            return ShowEditorDialogCore(
+                options,
+                window =>
+                {
+                    if (imageBitmap != null)
+                    {
+                        window.LoadImage(imageBitmap);
+                    }
+                },
                 events,
                 taskMode,
                 imageFilePath,
@@ -124,55 +185,89 @@ namespace ShareX.ImageEditor.Hosting
                 });
         }
 
-        private static SKBitmap? ShowEditorDialogCore(SKBitmap? imageBitmap, ImageEditorOptions options, EditorEvents? events,
-            bool taskMode, string? imageFilePath, Func<EditorWindow, MainViewModel, SKBitmap?> getResult)
+        private static T? ShowEditorDialogCore<T>(ImageEditorOptions options, Action<EditorWindow>? initializeImage,
+            EditorEvents? events, bool taskMode, string? imageFilePath, Func<EditorWindow, MainViewModel, T?> getResult)
+            where T : class
         {
-            SKBitmap? result = null;
+            T? result = null;
+            IEditorDiagnosticsSink? previousDiagnosticsSink = null;
+            bool restoreScopedDiagnostics = false;
 
-            Initialize();
-
-            TaskCompletionSource tcs = new TaskCompletionSource();
-
-            Dispatcher.UIThread.Post(() =>
+            if (events?.DiagnosticReported != null)
             {
-                EditorWindow window = new EditorWindow(options);
+                var diagnosticHandler = events.DiagnosticReported;
+                previousDiagnosticsSink = EditorServices.Diagnostics;
+                restoreScopedDiagnostics = true;
 
-                if (imageBitmap != null)
+                EditorServices.Diagnostics = new DelegateEditorDiagnosticsSink(diagnosticEvent =>
                 {
-                    window.LoadImage(imageBitmap);
-                }
-
-                if (window.DataContext is MainViewModel vm)
-                {
-                    string? filePath = imageFilePath ?? events?.ImageFilePath;
-
-                    if (!string.IsNullOrEmpty(filePath))
+                    try
                     {
-                        vm.ImageFilePath = filePath;
+                        diagnosticHandler(diagnosticEvent);
+                    }
+                    catch
+                    {
+                        // Host diagnostics callback failures must not break the editor.
                     }
 
-                    vm.ShowFileMenu = true;
-                    vm.ShowOptionsButton = true;
-                    vm.ShowTaskButtons = true;
-                    vm.UseContinueWorkflow = taskMode;
-                    vm.ShowBottomToolbar = true;
-                    vm.ShowStartScreen = !taskMode;
-                }
-
-                SetupEvents(window, events, () =>
-                {
-                    if (window.DataContext is MainViewModel vm)
+                    if (previousDiagnosticsSink != null)
                     {
-                        result = getResult(window, vm);
+                        try
+                        {
+                            previousDiagnosticsSink.Report(diagnosticEvent);
+                        }
+                        catch
+                        {
+                            // Ignore downstream sink failures.
+                        }
                     }
                 });
+            }
 
-                window.Closed += (s, a) => tcs.SetResult();
+            Initialize();
+            EditorWindow window = new EditorWindow(options);
 
-                window.Show();
+            initializeImage?.Invoke(window);
+
+            // Set file path from events or parameter
+            string? filePath = imageFilePath ?? events?.ImageFilePath;
+
+            if (window.DataContext is MainViewModel vm)
+            {
+                if (!string.IsNullOrEmpty(filePath))
+                {
+                    vm.ImageFilePath = filePath;
+                }
+
+                vm.ShowFileMenu = true;
+                vm.ShowOptionsButton = true;
+                vm.ShowTaskButtons = true;
+                vm.UseContinueWorkflow = taskMode;
+                vm.ShowBottomToolbar = true;
+                vm.ShowStartScreen = !taskMode;
+            }
+
+            SetupEvents(window, events, () =>
+            {
+                if (window.DataContext is MainViewModel vm)
+                {
+                    result = getResult(window, vm);
+                }
             });
 
-            tcs.Task.ConfigureAwait(false).GetAwaiter().GetResult();
+            window.Show();
+
+            DispatcherFrame frame = new DispatcherFrame();
+            window.Closed += (s, e) =>
+            {
+                frame.Continue = false;
+
+                if (restoreScopedDiagnostics)
+                {
+                    EditorServices.Diagnostics = previousDiagnosticsSink;
+                }
+            };
+            Dispatcher.UIThread.PushFrame(frame);
 
             return result;
         }
@@ -189,11 +284,10 @@ namespace ShareX.ImageEditor.Hosting
                 vm.HasHostCopyHandler = true;
                 vm.CopyRequested += () =>
                 {
-                    using SKBitmap? skBitmap = window.GetResultBitmap();
-
+                    using var skBitmap = window.GetResultBitmap();
                     if (skBitmap != null)
                     {
-                        events.CopyImageRequested(skBitmap);
+                        InvokeHostCallback(skBitmap, events.CopyImageRequested, nameof(EditorEvents.CopyImageRequested));
                     }
 
                     return Task.CompletedTask;
@@ -207,12 +301,10 @@ namespace ShareX.ImageEditor.Hosting
                 {
                     string? savedPath = null;
 
-                    using SKBitmap? skBitmap = window.GetResultBitmap();
-
+                    using var skBitmap = window.GetResultBitmap();
                     if (skBitmap != null)
                     {
-                        savedPath = events.SaveImageRequested(skBitmap, vm.ImageFilePath);
-
+                        savedPath = InvokeHostSaveCallback(skBitmap, vm.ImageFilePath, events.SaveImageRequested, nameof(EditorEvents.SaveImageRequested));
                         if (!string.IsNullOrEmpty(savedPath))
                         {
                             vm.ImageFilePath = savedPath;
@@ -231,12 +323,10 @@ namespace ShareX.ImageEditor.Hosting
                 {
                     string? savedPath = null;
 
-                    using SKBitmap? skBitmap = window.GetResultBitmap();
-
+                    using var skBitmap = window.GetResultBitmap();
                     if (skBitmap != null)
                     {
-                        savedPath = events.SaveImageAsRequested(skBitmap, vm.ImageFilePath);
-
+                        savedPath = InvokeHostSaveCallback(skBitmap, vm.ImageFilePath, events.SaveImageAsRequested, nameof(EditorEvents.SaveImageAsRequested));
                         if (!string.IsNullOrEmpty(savedPath))
                         {
                             vm.ImageFilePath = savedPath;
@@ -252,11 +342,10 @@ namespace ShareX.ImageEditor.Hosting
             {
                 vm.PrintRequested += () =>
                 {
-                    using SKBitmap? skBitmap = window.GetResultBitmap();
-
+                    using var skBitmap = window.GetResultBitmap();
                     if (skBitmap != null)
                     {
-                        events.PrintImageRequested(skBitmap);
+                        InvokeHostCallback(skBitmap, events.PrintImageRequested, nameof(EditorEvents.PrintImageRequested));
                     }
                 };
             }
@@ -265,11 +354,10 @@ namespace ShareX.ImageEditor.Hosting
             {
                 vm.PinRequested += () =>
                 {
-                    using SKBitmap? skBitmap = window.GetResultBitmap();
-
+                    using var skBitmap = window.GetResultBitmap();
                     if (skBitmap != null)
                     {
-                        events.PinImageRequested(skBitmap);
+                        InvokeHostCallback(skBitmap, events.PinImageRequested, nameof(EditorEvents.PinImageRequested));
                     }
                 };
             }
@@ -278,19 +366,50 @@ namespace ShareX.ImageEditor.Hosting
             {
                 vm.UploadRequested += () =>
                 {
-                    using SKBitmap? skBitmap = window.GetResultBitmap();
-
+                    using var skBitmap = window.GetResultBitmap();
                     if (skBitmap != null)
                     {
-                        events.UploadImageRequested(skBitmap);
+                        InvokeHostCallback(skBitmap, events.UploadImageRequested, nameof(EditorEvents.UploadImageRequested));
                     }
                 };
             }
 
             window.Closed += (s, e) =>
             {
-                onResult();
+                try
+                {
+                    onResult();
+                }
+                catch (Exception ex)
+                {
+                    EditorServices.ReportError(nameof(AvaloniaIntegration), "Failed to process editor dialog result.", ex);
+                }
             };
+        }
+
+        private static void InvokeHostCallback<T>(T data, Action<T> callback, string callbackName)
+        {
+            try
+            {
+                callback(data);
+            }
+            catch (Exception ex)
+            {
+                EditorServices.ReportError(nameof(AvaloniaIntegration), $"Host callback '{callbackName}' failed.", ex);
+            }
+        }
+
+        private static string? InvokeHostSaveCallback(SKBitmap skBitmap, string? filePath, Func<SKBitmap, string?, string?> callback, string callbackName)
+        {
+            try
+            {
+                return callback(skBitmap, filePath);
+            }
+            catch (Exception ex)
+            {
+                EditorServices.ReportError(nameof(AvaloniaIntegration), $"Host callback '{callbackName}' failed.", ex);
+                return null;
+            }
         }
     }
 }

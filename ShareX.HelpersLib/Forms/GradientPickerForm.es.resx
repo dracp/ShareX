@@ -118,13 +118,13 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="$this.Text" xml:space="preserve">
-    <value>Gradiente</value>
+    <value>ShareX - Selector de degradado</value>
   </data>
   <data name="btnCancel.Text" xml:space="preserve">
     <value>Cancelar</value>
   </data>
   <data name="btnOK.Text" xml:space="preserve">
-    <value>OK</value>
+    <value>Aceptar</value>
   </data>
   <data name="cbtnCurrentColor.Text" xml:space="preserve">
     <value>Color</value>
@@ -133,18 +133,32 @@
     <value>Ubicación</value>
   </data>
   <data name="lblLocation.Text" xml:space="preserve">
-    <value>Ubicación:</value>
+    <value>Disposición:</value>
   </data>
   <data name="lblPreview.Text" xml:space="preserve">
     <value>Vista previa:</value>
   </data>
   <data name="lblGradientType.Text" xml:space="preserve">
-    <value>Tipo de gradiente:</value>
+    <value>Degradado:</value>
+    <comment>Translation shortened due to space constraints in the GUI</comment>
   </data>
   <data name="btnRemove.Text" xml:space="preserve">
-    <value>Quitar</value>
+    <value>Eliminar</value>
   </data>
   <data name="btnAdd.Text" xml:space="preserve">
-    <value>Añadir</value>
+    <value>Agregar</value>
+  </data>
+  <data name="lblPresets.Text" xml:space="preserve">
+    <value>Preajustes:</value>
+    <comment>'Preajuste' is not found in DLE/RAE. ‘Preset’ is retained due to space constraints in the graphical interface.</comment>
+  </data>
+  <data name="btnReverse.Text" xml:space="preserve">
+    <value>Invertir</value>
+  </data>
+  <data name="chGradient.Text" xml:space="preserve">
+    <value>Degradado</value>
+  </data>
+  <data name="btnClear.Text" xml:space="preserve">
+    <value>Limpiar</value>
   </data>
 </root>

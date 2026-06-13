@@ -121,7 +121,7 @@
     <value>Cerrar</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Prueba del monitor</value>
+    <value>ShareX - Prueba de monitor</value>
   </data>
   <data name="btnGradientColor1.Text" xml:space="preserve">
     <value>Color 1</value>
@@ -133,19 +133,19 @@
     <value>Diálogo de color...</value>
   </data>
   <data name="cbShapes.Items" xml:space="preserve">
-    <value>Verificador</value>
-  </data>
-  <data name="cbShapes.Items1" xml:space="preserve">
     <value>Líneas horizontales</value>
   </data>
-  <data name="cbShapes.Items2" xml:space="preserve">
+  <data name="cbShapes.Items1" xml:space="preserve">
     <value>Líneas verticales</value>
   </data>
+  <data name="cbShapes.Items2" xml:space="preserve">
+    <value>Tablero de ajedrez</value>
+  </data>
   <data name="lblBlue.Text" xml:space="preserve">
-    <value>B:</value>
+    <value>A:</value>
   </data>
   <data name="lblGreen.Text" xml:space="preserve">
-    <value>G:</value>
+    <value>V:</value>
   </data>
   <data name="lblRed.Text" xml:space="preserve">
     <value>R:</value>
@@ -154,18 +154,21 @@
     <value>Tamaño:</value>
   </data>
   <data name="rbGradient.Text" xml:space="preserve">
-    <value>Gradiente:</value>
+    <value>Degradado:</value>
   </data>
   <data name="rbRedGreenBlue.Text" xml:space="preserve">
-    <value>Rojo, Verde, Azul:</value>
+    <value>Rojo, Verde, Azul (RGB):</value>
   </data>
   <data name="rbBlackWhite.Text" xml:space="preserve">
     <value>Negro, Blanco:</value>
   </data>
   <data name="lblTip.Text" xml:space="preserve">
-    <value>Puede hacer clic fuera para ocultar / mostrar este panel.</value>
+    <value>Consejo: Puede hacer clic fuera del panel para ocultarlo o mostrarlo.</value>
   </data>
   <data name="rbShapes.Text" xml:space="preserve">
     <value>Forma:</value>
+  </data>
+  <data name="btnScreenTearingTest.Text" xml:space="preserve">
+    <value>Iniciar animación de prueba</value>
   </data>
 </root>

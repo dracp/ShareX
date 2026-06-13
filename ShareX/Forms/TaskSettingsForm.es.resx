@@ -132,35 +132,32 @@
   <data name="cbShowCursor.Text" xml:space="preserve">
     <value>Mostrar cursor en las capturas de pantalla</value>
   </data>
-  <data name="lblCaptureShadowOffset.Text" xml:space="preserve">
-    <value>Desplazamiento de la sombra:</value>
-  </data>
   <data name="cbCaptureTransparent.Text" xml:space="preserve">
-    <value>Ventana de captura con transparencia</value>
+    <value>Capturar ventana con transparencia</value>
   </data>
   <data name="cbCaptureAutoHideTaskbar.Text" xml:space="preserve">
-    <value>Cuando se hace captura de la ventana si la ventana se cruza con la barra de tareas; ocultar la barra de tareas</value>
+    <value>Ocultar barra de tareas si la captura de ventana se superpone a la barra</value>
   </data>
   <data name="cbCaptureShadow.Text" xml:space="preserve">
-    <value>Ventana de captura con la sombra (requiere transparencia)</value>
+    <value>Capturar ventana con sombra (requiere transparencia)</value>
   </data>
   <data name="lblScreenshotDelayInfo.Text" xml:space="preserve">
     <value>segundos</value>
   </data>
   <data name="cbCaptureClientArea.Text" xml:space="preserve">
-    <value>Capturar área de cliente al hacer ventana o captura de la ventana activa</value>
+    <value>Capturar el área del cliente al realizar una captura de pantalla o de ventana activa</value>
   </data>
   <data name="tpRegionCapture.Text" xml:space="preserve">
-    <value>Captura región</value>
+    <value>Captura de zona</value>
   </data>
   <data name="tpScreenRecorder.Text" xml:space="preserve">
-    <value>Grabador de pantalla</value>
+    <value>Grabación de pantalla</value>
   </data>
   <data name="tpCapture.Text" xml:space="preserve">
     <value>Captura</value>
   </data>
   <data name="tpUpload.Text" xml:space="preserve">
-    <value>Subir</value>
+    <value>Subida</value>
   </data>
   <data name="tpActions.Text" xml:space="preserve">
     <value>Acciones</value>
@@ -172,16 +169,16 @@
     <value>Avanzado</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>ShareX - Configuración de la tarea</value>
+    <value>ShareX - Configuración de tareas</value>
   </data>
   <data name="btnWatchFolderAdd.Text" xml:space="preserve">
-    <value>Añadir...</value>
+    <value>Agregar...</value>
   </data>
   <data name="btnWatchFolderRemove.Text" xml:space="preserve">
-    <value>Quitar</value>
+    <value>Eliminar</value>
   </data>
   <data name="chWatchFolderIncludeSubdirectories.Text" xml:space="preserve">
-    <value>Incluir subdirectorios</value>
+    <value>Incluir subcarpetas</value>
   </data>
   <data name="chWatchFolderFilter.Text" xml:space="preserve">
     <value>Filtrar</value>
@@ -190,13 +187,13 @@
     <value>Ruta de la carpeta</value>
   </data>
   <data name="cbWatchFolderEnabled.Text" xml:space="preserve">
-    <value>Ver carpetas y si el nuevo archivo creado luego subirlo</value>
+    <value>Supervisar carpetas y si se crea un nuevo archivo, subirlo</value>
   </data>
   <data name="btnActionsRemove.Text" xml:space="preserve">
-    <value>Quitar</value>
+    <value>Eliminar</value>
   </data>
   <data name="btnActionsEdit.Text" xml:space="preserve">
-    <value>Editar</value>
+    <value>Editar...</value>
   </data>
   <data name="chActionsExtensions.Text" xml:space="preserve">
     <value>Extensiones</value>
@@ -205,55 +202,56 @@
     <value>Argumentos</value>
   </data>
   <data name="chActionsPath.Text" xml:space="preserve">
-    <value>Ruta</value>
+    <value>Ruta del archivo</value>
   </data>
   <data name="chActionsName.Text" xml:space="preserve">
     <value>Nombre</value>
   </data>
   <data name="btnActionsAdd.Text" xml:space="preserve">
-    <value>Añadir</value>
+    <value>Agregar...</value>
   </data>
   <data name="btnActionsDuplicate.Text" xml:space="preserve">
     <value>Duplicar</value>
   </data>
   <data name="cbClipboardUploadShortenURL.Text" xml:space="preserve">
-    <value>Si el portapapeles contiene una URL luego usar URL acortador</value>
+    <value>Si el portapapeles contiene una URL, utilizar un reductor de URL</value>
   </data>
   <data name="cbClipboardUploadAutoIndexFolder.Text" xml:space="preserve">
-    <value>Si el portapapeles contiene una ruta de carpeta entonces índice que carpeta y subir el índice</value>
+    <value>Si el portapapeles contiene la ruta de una carpeta, indexar la carpeta y subir el índice</value>
   </data>
   <data name="cbClipboardUploadShareURL.Text" xml:space="preserve">
-    <value>Si el portapapeles contiene una URL luego compartirlo usando servicio para compartir URL</value>
+    <value>Si el portapapeles contiene una URL, compartirla mediante un servicio de intercambio de URL</value>
   </data>
   <data name="tpUploadClipboard.Text" xml:space="preserve">
-    <value>Subir portapapeles</value>
+    <value>Desde el portapapeles</value>
+    <comment>Translation shortened due to space constraints in the GUI</comment>
   </data>
   <data name="lblNameFormatPattern.Text" xml:space="preserve">
-    <value>Modelo de nombre para la captura o al portapapeles subir:</value>
+    <value>Patrón de nombre para la captura o subida desde el portapapeles:</value>
   </data>
   <data name="cbFileUploadUseNamePattern.Text" xml:space="preserve">
-    <value>Utilice modelo de nombre para la subida de archivos en vez de nombre de archivo actual</value>
+    <value>Utilizar el patrón de nombre para la subida de archivos en lugar del nombre real del archivo</value>
   </data>
   <data name="lblNameFormatPatternPreviewActiveWindow.Text" xml:space="preserve">
-    <value>Vista previa</value>
+    <value>Vista previa:</value>
   </data>
   <data name="lblNameFormatPatternActiveWindow.Text" xml:space="preserve">
-    <value>Modelo de nombre para la captura de la ventana activa:</value>
+    <value>Patrón de nombre para la captura de ventanas:</value>
   </data>
   <data name="lblNameFormatPatternPreview.Text" xml:space="preserve">
-    <value>Vista previa</value>
+    <value>Vista previa:</value>
   </data>
   <data name="cbNameFormatCustomTimeZone.Text" xml:space="preserve">
-    <value>Usar zona horaria personalizada:</value>
+    <value>Utilizar zona horaria personalizada:</value>
   </data>
   <data name="lblGIFFPS.Text" xml:space="preserve">
     <value>GIF FPS:</value>
   </data>
   <data name="cbScreenRecorderFixedDuration.Text" xml:space="preserve">
-    <value>Duración fija:</value>
+    <value>Duración determinada:</value>
   </data>
   <data name="lblScreenRecordFPS.Text" xml:space="preserve">
-    <value>FFmpeg FPS:</value>
+    <value>FPS en la grabación de pantalla:</value>
   </data>
   <data name="lblScreenRecorderFixedDuration.Text" xml:space="preserve">
     <value>segundos</value>
@@ -262,13 +260,13 @@
     <value>segundos</value>
   </data>
   <data name="btnScreenRecorderFFmpegOptions.Text" xml:space="preserve">
-    <value>Opciones de FFmpeg...</value>
+    <value>Opciones de grabación de pantalla...</value>
   </data>
   <data name="lblThumbnailWidth.Text" xml:space="preserve">
-    <value>Anchura:</value>
+    <value>Ancho:</value>
   </data>
   <data name="lblThumbnailHeight.Text" xml:space="preserve">
-    <value>Altura:</value>
+    <value>Alto:</value>
   </data>
   <data name="lblThumbnailName.Text" xml:space="preserve">
     <value>Nombre de la miniatura:</value>
@@ -277,7 +275,7 @@
     <value>Vista previa</value>
   </data>
   <data name="cbThumbnailIfSmaller.Text" xml:space="preserve">
-    <value>Crear miniatura sólo si tamaño de la imagen es más grande que el tamaño miniatura</value>
+    <value>Crear miniatura solo si el tamaño de la imagen es mayor que el tamaño de la miniatura</value>
   </data>
   <data name="tpThumbnail.Text" xml:space="preserve">
     <value>Miniatura</value>
@@ -286,11 +284,10 @@
     <value>Configuración de efectos de imagen...</value>
   </data>
   <data name="cbImageEffectOnlyRegionCapture.Text" xml:space="preserve">
-    <value>Sólo aplicar efectos a región de captura</value>
+    <value>Aplicar efectos únicamente a la zona capturada</value>
   </data>
   <data name="lblImageEffectsNote.Text" xml:space="preserve">
-    <value>Puede activar / desactivar los efectos de la imagen desde "Después de las tareas de captura -&gt; 
-Agregar efectos de imagen".</value>
+    <value>Nota: Puede activar/desactivar efectos de imagen en: Tareas después de la captura → Agregar efectos de imagen.</value>
   </data>
   <data name="tpEffects.Text" xml:space="preserve">
     <value>Efectos</value>
@@ -308,10 +305,10 @@ Agregar efectos de imagen".</value>
     <value>Formato de imagen:</value>
   </data>
   <data name="cbPlaySoundAfterCapture.Text" xml:space="preserve">
-    <value>Reproducir sonido después de que se hizo la captura</value>
+    <value>Reproducir sonido al realizar captura</value>
   </data>
   <data name="cbPlaySoundAfterUpload.Text" xml:space="preserve">
-    <value>Reproducir sonido después de que se complete la tarea</value>
+    <value>Reproducir sonido al finalizar tarea</value>
   </data>
   <data name="btnTask.Text" xml:space="preserve">
     <value>Tarea...</value>
@@ -320,24 +317,395 @@ Agregar efectos de imagen".</value>
     <value>Servicios para compartir URL</value>
   </data>
   <data name="tsmiURLShorteners.Text" xml:space="preserve">
-    <value>Acortadores de URL</value>
+    <value>Reductores de URL</value>
+    <comment>'Acortador' is not found in DLE/RAE</comment>
   </data>
   <data name="tsmiFileUploaders.Text" xml:space="preserve">
-    <value>Cargadores de archivos</value>
+    <value>Servidores de archivos</value>
   </data>
   <data name="tsmiTextUploaders.Text" xml:space="preserve">
-    <value>Cargadores de texto</value>
+    <value>Servidores de texto</value>
   </data>
   <data name="tsmiImageUploaders.Text" xml:space="preserve">
-    <value>Cargadores de imágenes</value>
+    <value>Servidores de imágenes</value>
   </data>
   <data name="btnDestinations.Text" xml:space="preserve">
-    <value>Destinaciones...</value>
+    <value>Destinos...</value>
   </data>
   <data name="btnAfterUpload.Text" xml:space="preserve">
-    <value>Después de subir...</value>
+    <value>Después de la subida...</value>
   </data>
   <data name="btnAfterCapture.Text" xml:space="preserve">
     <value>Después de la captura...</value>
+  </data>
+  <data name="btnRegionCaptureSnapSizesDialogAdd.Text" xml:space="preserve">
+    <value>Agregar</value>
+  </data>
+  <data name="btnUploaderFiltersAdd.Text" xml:space="preserve">
+    <value>Agregar</value>
+  </data>
+  <data name="btnCaptureCustomRegionSelectRectangle.Text" xml:space="preserve">
+    <value>Seleccionar zona...</value>
+  </data>
+  <data name="lblCaptureCustomRegion.Text" xml:space="preserve">
+    <value>Zona preconfigurada:</value>
+  </data>
+  <data name="cbRegionCaptureActiveMonitorMode.Text" xml:space="preserve">
+    <value>Limitar la captura de la zona y el cursor al monitor activo</value>
+  </data>
+  <data name="cbRegionCaptureIsFixedSize.Text" xml:space="preserve">
+    <value>Modo de zona con tamaño fijo:</value>
+  </data>
+  <data name="cbScreenRecordTransparentRegion.Text" xml:space="preserve">
+    <value>Utilizar selección de zona transparente</value>
+  </data>
+  <data name="cbOverrideAfterUploadSettings.Text" xml:space="preserve">
+    <value>Anular tareas después de la subida</value>
+  </data>
+  <data name="cbOverrideCustomUploader.Text" xml:space="preserve">
+    <value>Anular el servidor personalizado predeterminado</value>
+  </data>
+  <data name="cbOverrideUploadSettings.Text" xml:space="preserve">
+    <value>Anular la configuración de subida</value>
+  </data>
+  <data name="cbFileUploadReplaceProblematicCharacters.Text" xml:space="preserve">
+    <value>Sustituir los caracteres problemáticos en las URL por guiones bajos al subir archivos</value>
+  </data>
+  <data name="cbClipboardUploadURLContents.Text" xml:space="preserve">
+    <value>Si el portapapeles contiene la URL de un archivo, descargarlo y subirlo</value>
+  </data>
+  <data name="chUploaderFiltersName.Text" xml:space="preserve">
+    <value>Servidor</value>
+  </data>
+  <data name="lblUploaderFiltersDestination.Text" xml:space="preserve">
+    <value>Servidor:</value>
+  </data>
+  <data name="tpUploaderFilters.Text" xml:space="preserve">
+    <value>Filtros de servidores</value>
+    <comment>Translation shortened due to space constraints in the GUI</comment>
+  </data>
+  <data name="cbOverrideFTPAccount.Text" xml:space="preserve">
+    <value>Anular la cuenta FTP predeterminada</value>
+  </data>
+  <data name="cbOverrideAfterCaptureSettings.Text" xml:space="preserve">
+    <value>Anular tareas después de la captura</value>
+  </data>
+  <data name="cbOverrideDestinationSettings.Text" xml:space="preserve">
+    <value>Anular destinos</value>
+  </data>
+  <data name="lblTask.Text" xml:space="preserve">
+    <value>Tarea:</value>
+  </data>
+  <data name="btnScreenshotsFolderBrowse.Text" xml:space="preserve">
+    <value>Buscar...</value>
+  </data>
+  <data name="cbOverrideScreenshotsFolder.Text" xml:space="preserve">
+    <value>Anular la carpeta de capturas de pantalla</value>
+  </data>
+  <data name="cbOverrideGeneralSettings.Text" xml:space="preserve">
+    <value>Anular la configuración general</value>
+  </data>
+  <data name="btnCustomActionCompletedSoundPath.Text" xml:space="preserve">
+    <value>...</value>
+  </data>
+  <data name="btnCustomErrorSoundPath.Text" xml:space="preserve">
+    <value>...</value>
+  </data>
+  <data name="btnCustomTaskCompletedSoundPath.Text" xml:space="preserve">
+    <value>...</value>
+  </data>
+  <data name="btnCustomCaptureSoundPath.Text" xml:space="preserve">
+    <value>...</value>
+  </data>
+  <data name="cbUseCustomActionCompletedSound.Text" xml:space="preserve">
+    <value>Usar sonido personalizado al finalizar acción:</value>
+    <comment>Translation shortened due to space constraints in the GUI</comment>
+  </data>
+  <data name="cbPlaySoundAfterAction.Text" xml:space="preserve">
+    <value>Reproducir sonido al finalizar la acción</value>
+  </data>
+  <data name="cbShowToastNotificationAfterTaskCompleted.Text" xml:space="preserve">
+    <value>Mostrar notificación emergente al finalizar la tarea</value>
+  </data>
+  <data name="cbUseCustomErrorSound.Text" xml:space="preserve">
+    <value>Usar sonido personalizado de error:</value>
+    <comment>Translation shortened due to space constraints in the GUI</comment>
+  </data>
+  <data name="cbUseCustomTaskCompletedSound.Text" xml:space="preserve">
+    <value>Usar sonido personalizado al finalizar tarea:</value>
+    <comment>Translation shortened due to space constraints in the GUI</comment>
+  </data>
+  <data name="cbUseCustomCaptureSound.Text" xml:space="preserve">
+    <value>Usar sonido personalizado al capturar:</value>
+    <comment>Translation shortened due to space constraints in the GUI</comment>
+  </data>
+  <data name="cbToastWindowAutoHide.Text" xml:space="preserve">
+    <value>Ocultar automáticamente al realizar una captura de pantalla</value>
+  </data>
+  <data name="lblToastWindowFadeDurationSeconds.Text" xml:space="preserve">
+    <value>segundos</value>
+  </data>
+  <data name="lblToastWindowDurationSeconds.Text" xml:space="preserve">
+    <value>segundos</value>
+  </data>
+  <data name="lblToastWindowSizeX.Text" xml:space="preserve">
+    <value>x</value>
+  </data>
+  <data name="cbDisableNotificationsOnFullscreen.Text" xml:space="preserve">
+    <value>Desactivar notificación emergente en pantalla completa</value>
+  </data>
+  <data name="gbToastWindow.Text" xml:space="preserve">
+    <value>Notificación emergente</value>
+  </data>
+  <data name="tpNotifications.Text" xml:space="preserve">
+    <value>Notificaciones</value>
+  </data>
+  <data name="lblScreenshotDelay.Text" xml:space="preserve">
+    <value>Demora de captura de pantalla:</value>
+  </data>
+  <data name="lblToastWindowMiddleClickAction.Text" xml:space="preserve">
+    <value>Acción del botón central:</value>
+  </data>
+  <data name="lblToastWindowRightClickAction.Text" xml:space="preserve">
+    <value>Acción del botón derecho:</value>
+  </data>
+  <data name="lblToastWindowLeftClickAction.Text" xml:space="preserve">
+    <value>Acción del botón izquierdo:</value>
+  </data>
+  <data name="lblToastWindowSize.Text" xml:space="preserve">
+    <value>Tamaño:</value>
+  </data>
+  <data name="lblToastWindowPlacement.Text" xml:space="preserve">
+    <value>Posición:</value>
+  </data>
+  <data name="lblToastWindowFadeDuration.Text" xml:space="preserve">
+    <value>Duración del fundido:</value>
+  </data>
+  <data name="lblToastWindowDuration.Text" xml:space="preserve">
+    <value>Duración:</value>
+  </data>
+  <data name="lblRegionCaptureFixedSizeHeight.Text" xml:space="preserve">
+    <value>Alto:</value>
+  </data>
+  <data name="cbImageAutoJPEGQuality.Text" xml:space="preserve">
+    <value>Ajustar calidad del JPEG automáticamente para mantener el tamaño de la imagen lo más cerca posible al especificado</value>
+  </data>
+  <data name="lblImagePNGBitDepth.Text" xml:space="preserve">
+    <value>Profundidad de bits PNG:</value>
+  </data>
+  <data name="cbImageAutoUseJPEG.Text" xml:space="preserve">
+    <value>Utilizar formato JPEG si el tamaño de la imagen supera el tamaño especificado:</value>
+  </data>
+  <data name="lblImageSizeLimitHint.Text" xml:space="preserve">
+    <value>KB</value>
+  </data>
+  <data name="lblImageJPEGQualityHint.Text" xml:space="preserve">
+    <value>0-100</value>
+  </data>
+  <data name="cbOverrideImageSettings.Text" xml:space="preserve">
+    <value>Anular la configuración de imágenes</value>
+  </data>
+  <data name="cbOverrideCaptureSettings.Text" xml:space="preserve">
+    <value>Anular la configuración de captura</value>
+  </data>
+  <data name="cbOverrideToolsSettings.Text" xml:space="preserve">
+    <value>Anular la configuración de herramientas</value>
+  </data>
+  <data name="cbOverrideActions.Text" xml:space="preserve">
+    <value>Anular las acciones</value>
+  </data>
+  <data name="cbOverrideAdvancedSettings.Text" xml:space="preserve">
+    <value>Anular la configuración avanzada</value>
+  </data>
+  <data name="cbUseRandomImageEffect.Text" xml:space="preserve">
+    <value>Utilizar un efecto de imagen aleatorio</value>
+  </data>
+  <data name="lblActionsNote.Text" xml:space="preserve">
+    <value>Nota: Puede activar/desactivar acciones en: Tareas después de la captura → Realizar acciones.</value>
+  </data>
+  <data name="cbShowImageEffectsWindowAfterCapture.Text" xml:space="preserve">
+    <value>Mostrar la ventana de efectos de imagen después de la captura</value>
+  </data>
+  <data name="cbScreenRecordAutoStart.Text" xml:space="preserve">
+    <value>Empezar a grabar después de:</value>
+  </data>
+  <data name="cbCloseWindowAfterOpenServiceLink.Text" xml:space="preserve">
+    <value>Cerrar la ventana de OCR después de abrir el enlace de servicio</value>
+  </data>
+  <data name="cbCaptureAutoHideDesktopIcons.Text" xml:space="preserve">
+    <value>Ocultar automáticamente los iconos del escritorio</value>
+  </data>
+  <data name="lblCaptureCustomWindow.Text" xml:space="preserve">
+    <value>Título de la ventana preconfigurada:</value>
+  </data>
+  <data name="lblCaptureCustomRegionWidth.Text" xml:space="preserve">
+    <value>Ancho</value>
+  </data>
+  <data name="lblCaptureCustomRegionHeight.Text" xml:space="preserve">
+    <value>Alto</value>
+  </data>
+  <data name="lblCaptureCustomRegionY.Text" xml:space="preserve">
+    <value>Y</value>
+  </data>
+  <data name="lblCaptureCustomRegionX.Text" xml:space="preserve">
+    <value>X</value>
+  </data>
+  <data name="lblRegionCaptureBackgroundDimStrengthHint.Text" xml:space="preserve">
+    <value>%</value>
+  </data>
+  <data name="lblRegionCaptureBackgroundDimStrength.Text" xml:space="preserve">
+    <value>Intensidad del desenfoque de fondo:</value>
+  </data>
+  <data name="lblRegionCaptureFPSLimit.Text" xml:space="preserve">
+    <value>Límite de FPS:</value>
+  </data>
+  <data name="cbRegionCaptureShowFPS.Text" xml:space="preserve">
+    <value>Mostrar FPS</value>
+  </data>
+  <data name="lblRegionCaptureFixedSizeWidth.Text" xml:space="preserve">
+    <value>Ancho:</value>
+  </data>
+  <data name="cbRegionCaptureShowCenterCrosshair.Text" xml:space="preserve">
+    <value>Mostrar mirilla centrada</value>
+    <comment>Translation shortened due to space constraints in the GUI</comment>
+  </data>
+  <data name="cbRegionCaptureShowCrosshair.Text" xml:space="preserve">
+    <value>Mostrar mirilla ampliada en pantalla</value>
+  </data>
+  <data name="lblRegionCaptureMagnifierPixelSize.Text" xml:space="preserve">
+    <value>Tamaño de píxel de la lupa:</value>
+  </data>
+  <data name="lblRegionCaptureMagnifierPixelCount.Text" xml:space="preserve">
+    <value>Número de píxeles de la lupa:</value>
+  </data>
+  <data name="cbRegionCaptureUseSquareMagnifier.Text" xml:space="preserve">
+    <value>Utilizar una lupa cuadrada en lugar de circular</value>
+  </data>
+  <data name="cbRegionCaptureShowMagnifier.Text" xml:space="preserve">
+    <value>Mostrar la lupa cerca del cursor</value>
+  </data>
+  <data name="cbRegionCaptureShowInfo.Text" xml:space="preserve">
+    <value>Mostrar información sobre la posición y el tamaño</value>
+  </data>
+  <data name="btnRegionCaptureSnapSizesRemove.Text" xml:space="preserve">
+    <value>-</value>
+  </data>
+  <data name="btnRegionCaptureSnapSizesAdd.Text" xml:space="preserve">
+    <value>+</value>
+  </data>
+  <data name="cbRegionCaptureMultiRegionMode.Text" xml:space="preserve">
+    <value>Utilizar el modo de varias zonas, también permite cambiar el tamaño y mover las zonas</value>
+  </data>
+  <data name="lblRegionCaptureSnapSizes.Text" xml:space="preserve">
+    <value>Tamaño de la zona al mantener pulsada la tecla "Alt":</value>
+    <comment>Translation shortened due to space constraints in the GUI</comment>
+  </data>
+  <data name="cbRegionCaptureUseCustomInfoText.Text" xml:space="preserve">
+    <value>Utilizar texto informativo personalizado cerca del cursor:</value>
+  </data>
+  <data name="cbRegionCaptureDetectControls.Text" xml:space="preserve">
+    <value>Detectar también zonas de control dentro de las ventanas</value>
+  </data>
+  <data name="cbRegionCaptureDetectWindows.Text" xml:space="preserve">
+    <value>Detectar zonas de ventana y capturar al superponer el cursor</value>
+  </data>
+  <data name="lblRegionCaptureMouse5ClickAction.Text" xml:space="preserve">
+    <value>Acción del botón 5 del ratón:</value>
+  </data>
+  <data name="lblRegionCaptureMouse4ClickAction.Text" xml:space="preserve">
+    <value>Acción del botón 4 del ratón:</value>
+  </data>
+  <data name="lblRegionCaptureMouseMiddleClickAction.Text" xml:space="preserve">
+    <value>Acción del botón central del ratón:</value>
+  </data>
+  <data name="lblRegionCaptureMouseRightClickAction.Text" xml:space="preserve">
+    <value>Acción del botón derecho del ratón:</value>
+  </data>
+  <data name="btnRegionCaptureSnapSizesDialogCancel.Text" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="RegionCaptureSnapSizesHeight.Text" xml:space="preserve">
+    <value>Alto:</value>
+  </data>
+  <data name="lblRegionCaptureSnapSizesWidth.Text" xml:space="preserve">
+    <value>Ancho:</value>
+  </data>
+  <data name="cbScreenRecordTwoPassEncoding.Text" xml:space="preserve">
+    <value>Grabar usando codificación sin pérdidas y luego aplicar la opción de codificación del usuario</value>
+  </data>
+  <data name="cbScreenRecordConfirmAbort.Text" xml:space="preserve">
+    <value>Pedir confirmación para interrumpir</value>
+  </data>
+  <data name="cbScreenRecorderShowCursor.Text" xml:space="preserve">
+    <value>Mostrar el cursor en la grabación</value>
+  </data>
+  <data name="cbCaptureOCRAutoCopy.Text" xml:space="preserve">
+    <value>Copiar automáticamente los resultados al portapapeles</value>
+  </data>
+  <data name="cbCaptureOCRSilent.Text" xml:space="preserve">
+    <value>Procesar OCR silenciosamente</value>
+  </data>
+  <data name="lblOCRDefaultLanguage.Text" xml:space="preserve">
+    <value>Idioma predeterminado:</value>
+  </data>
+  <data name="tpOCR.Text" xml:space="preserve">
+    <value>OCR</value>
+  </data>
+  <data name="lblURLRegexReplaceReplacement.Text" xml:space="preserve">
+    <value>Sustitución:</value>
+  </data>
+  <data name="lblURLRegexReplacePattern.Text" xml:space="preserve">
+    <value>Patrón:</value>
+  </data>
+  <data name="cbURLRegexReplace.Text" xml:space="preserve">
+    <value>Sustituir la URL del resultado utilizando sustituciones con expresiones regulares</value>
+  </data>
+  <data name="btnAutoIncrementNumber.Text" xml:space="preserve">
+    <value>Cambiar</value>
+  </data>
+  <data name="lblAutoIncrementNumber.Text" xml:space="preserve">
+    <value>Número de incremento automático:</value>
+  </data>
+  <data name="tpFileNaming.Text" xml:space="preserve">
+    <value>Nombres de archivos</value>
+  </data>
+  <data name="cbImageEditorUseLegacyImageEditor.Text" xml:space="preserve">
+    <value>Utilizar el editor de imágenes heredado</value>
+  </data>
+  <data name="lblToolsScreenColorPickerFormatCtrl.Text" xml:space="preserve">
+    <value>Formato del selector de color en pantalla (Ctrl + clic):</value>
+  </data>
+  <data name="chUploaderFiltersExtension.Text" xml:space="preserve">
+    <value>Extensión</value>
+  </data>
+  <data name="btnUploaderFiltersRemove.Text" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
+  <data name="btnUploaderFiltersUpdate.Text" xml:space="preserve">
+    <value>Actualizar</value>
+  </data>
+  <data name="lblUploaderFiltersExtensionsExample.Text" xml:space="preserve">
+    <value>Ejemplo: png, jpg, jpeg</value>
+  </data>
+  <data name="lblUploaderFiltersExtensions.Text" xml:space="preserve">
+    <value>Filtro de extensión:</value>
+  </data>
+  <data name="lblToolsScreenColorPickerInfoText.Text" xml:space="preserve">
+    <value>Texto de información del selector de color en pantalla:</value>
+  </data>
+  <data name="lblToolsScreenColorPickerFormat.Text" xml:space="preserve">
+    <value>Formato del selector de color en pantalla:</value>
+  </data>
+  <data name="tpTools.Text" xml:space="preserve">
+    <value>Herramientas</value>
+  </data>
+  <data name="btnActions.Text" xml:space="preserve">
+    <value>Acciones...</value>
+  </data>
+  <data name="btnWatchFolderEdit.Text" xml:space="preserve">
+    <value>Editar...</value>
+  </data>
+  <data name="lblCaptureShadowOffset.Text" xml:space="preserve">
+    <value>Desplazamiento de la sombra:</value>
   </data>
 </root>

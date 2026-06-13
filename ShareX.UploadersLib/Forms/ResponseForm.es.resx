@@ -123,4 +123,34 @@
   <data name="$this.Text" xml:space="preserve">
     <value>ShareX - Respuesta</value>
   </data>
+  <data name="tsbCopyShortenedURL.Text" xml:space="preserve">
+    <value>Copiar URL reducida</value>
+  </data>
+  <data name="tsbResponseTextJSONFormat.Text" xml:space="preserve">
+    <value>Formato JSON</value>
+  </data>
+  <data name="tsbResponseTextXMLFormat.Text" xml:space="preserve">
+    <value>Formato XML</value>
+  </data>
+  <data name="tsbResponseTextCopy.Text" xml:space="preserve">
+    <value>Copiar respuesta</value>
+  </data>
+  <data name="tsbCopyURL.Text" xml:space="preserve">
+    <value>Copiar URL</value>
+  </data>
+  <data name="tsbCopyDeletionURL.Text" xml:space="preserve">
+    <value>Copiar URL de eliminación</value>
+  </data>
+  <data name="tsbCopyThumbnailURL.Text" xml:space="preserve">
+    <value>Copiar URL de la miniatura</value>
+  </data>
+  <data name="tpResult.Text" xml:space="preserve">
+    <value>Resultdo</value>
+  </data>
+  <data name="tpResponseInfo.Text" xml:space="preserve">
+    <value>Información de la respuesta</value>
+  </data>
+  <data name="tpResponseText.Text" xml:space="preserve">
+    <value>Texto de la respuesta</value>
+  </data>
 </root>

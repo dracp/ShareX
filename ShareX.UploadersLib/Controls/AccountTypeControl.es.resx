@@ -124,6 +124,6 @@
     <value>Usuario</value>
   </data>
   <data name="cbAccountType.Items" xml:space="preserve">
-    <value>Anónimo</value>
+    <value>Anónima</value>
   </data>
 </root>

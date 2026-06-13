@@ -406,8 +406,7 @@
     <value>Compartir también el enlace que esté en el portapapeles</value>
   </data>
   <data name="cbClipboardUploadAutoIndexFolder.Text" xml:space="preserve">
-    <value>Indizar la carpeta y subir el índice que esté 
-en el portapapeles</value>
+    <value>Indizar la carpeta y subir el índice que esté en el portapapeles</value>
   </data>
   <data name="cbClipboardUploadShortenURL.Text" xml:space="preserve">
     <value>Acortar también el enlace que esté en el portapapeles</value>

@@ -121,10 +121,10 @@
     <value>Buscar...</value>
   </data>
   <data name="btnStartHashCheck.Text" xml:space="preserve">
-    <value>Iniciar</value>
+    <value>Marcar</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Verificación hash</value>
+    <value>ShareX - Comprobador de 'hash'</value>
   </data>
   <data name="lblResult.Text" xml:space="preserve">
     <value>Resultado:</value>
@@ -134,5 +134,17 @@
   </data>
   <data name="lblTarget.Text" xml:space="preserve">
     <value>Destino:</value>
+  </data>
+  <data name="lblFilePath.Text" xml:space="preserve">
+    <value>Ruta del archivo:</value>
+  </data>
+  <data name="lblFilePath2.Text" xml:space="preserve">
+    <value>Ruta del archivo:</value>
+  </data>
+  <data name="btnFilePathBrowse2.Text" xml:space="preserve">
+    <value>Buscar...</value>
+  </data>
+  <data name="cbCompareTwoFiles.Text" xml:space="preserve">
+    <value>Comparar dos archivos</value>
   </data>
 </root>

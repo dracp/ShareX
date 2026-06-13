@@ -338,11 +338,10 @@ namespace ShareX.ImageEditor.Presentation.Views
                     // But Apply... methods limit damage.
 
                     // Don't sync stroke properties from ImageAnnotation, effect annotations,
-                    // Spotlight, or SmartEraser. They use nonstandard option semantics and
-                    // would clobber the shared defaults for other tools.
+                    // or SmartEraser. They use nonstandard option semantics and would
+                    // clobber the shared defaults for other tools.
                     if (vm.SelectedAnnotation is not ImageAnnotation
                         && vm.SelectedAnnotation is not BaseEffectAnnotation
-                        && vm.SelectedAnnotation is not SpotlightAnnotation
                         && vm.SelectedAnnotation is not SmartEraserAnnotation)
                     {
                         vm.SelectedColor = vm.SelectedAnnotation.StrokeColor;
@@ -1627,7 +1626,7 @@ namespace ShareX.ImageEditor.Presentation.Views
                                 {
                                     e.Handled = true;
                                 }
-                                else if (vm.ShowTaskButtons)
+                                else if (vm.UseContinueWorkflow)
                                 {
                                     vm.ContinueCommand.Execute(null);
                                     e.Handled = true;

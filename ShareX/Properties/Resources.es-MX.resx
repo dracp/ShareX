@@ -327,7 +327,7 @@ Elija "No" para cancelar y deshabilitar la subida automática.</value>
     <value>Hebreo</value>
   </data>
   <data name="ThisFeatureWillNotWorkWhenDisableUploadOptionIsEnabled" xml:space="preserve">
-    <value>¡Esta característica no funcionará cuando la opción "DesactivarCarga" esté activada!</value>
+    <value>¡Esta característica no funcionará si la opción "Desactivar Subida" está activada!</value>
   </data>
   <data name="AboutForm_AboutForm_Language_de" xml:space="preserve">
     <value>Alemán</value>

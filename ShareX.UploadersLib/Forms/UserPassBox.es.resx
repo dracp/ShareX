@@ -121,10 +121,10 @@
     <value>Cancelar</value>
   </data>
   <data name="btnOK.Text" xml:space="preserve">
-    <value>OK</value>
+    <value>Aceptar</value>
   </data>
   <data name="lblEmail.Text" xml:space="preserve">
-    <value>Email:</value>
+    <value>Correo electrónico:</value>
   </data>
   <data name="lblPassword.Text" xml:space="preserve">
     <value>Contraseña:</value>
@@ -136,6 +136,6 @@
     <value>Nombre completo:</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Usuario / Cuadro de contraseña</value>
+    <value>ShareX - Información de la cuenta</value>
   </data>
 </root>

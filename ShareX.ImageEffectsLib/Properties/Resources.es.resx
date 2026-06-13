@@ -130,6 +130,32 @@
     <value>Manipulaciones</value>
   </data>
   <data name="ImageEffectsForm_UpdatePreview_Image_effects___Width___0___Height___1___Render_time___2__ms" xml:space="preserve">
-    <value>Efectos de imagen - Anchura {0}, Altura: {1}, Tiempo de renderizado {2} ms</value>
+    <value>Efectos de imágenes - Ancho: {0}, Alto: {1}, Tiempo de procesamiento: {2} ms</value>
+  </data>
+  <data name="ImageEffectsForm_EditorMode_Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="PackageWithThisFileNameAlreadyExistsRNWouldYouLikeToOverwriteIt" xml:space="preserve">
+    <value>Ya existe un paquete con este nombre de archivo.
+¿Desea sobrescribirlo?</value>
+  </data>
+  <data name="WouldYouLikeToClearEffects" xml:space="preserve">
+    <value>¿Desea eliminar los efectos?</value>
+  </data>
+  <data name="PresetNameCannotBeEmpty" xml:space="preserve">
+    <value>El nombre del preajuste no puede estar vacío.</value>
+    <comment>'Preajuste' is not found in DLE/RAE. ‘Preset’ is retained due to space constraints in the graphical interface.</comment>
+  </data>
+  <data name="MissingPresetName" xml:space="preserve">
+    <value>Nombre del preajuste no encontrado</value>
+  </data>
+  <data name="AssetsFolderMustBeInsideShareXImageEffectsFolder" xml:space="preserve">
+    <value>La carpeta 'Assets' debe estar dentro de la carpeta 'ShareX image effects'.</value>
+  </data>
+  <data name="InvalidAssetsFolderPath" xml:space="preserve">
+    <value>Ruta de la carpeta 'Assets' no válida</value>
+  </data>
+  <data name="Confirmation" xml:space="preserve">
+    <value>Confirmación</value>
   </data>
 </root>

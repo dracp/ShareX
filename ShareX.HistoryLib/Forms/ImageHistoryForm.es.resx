@@ -118,6 +118,27 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="$this.Text" xml:space="preserve">
-    <value>Historial de la imagen</value>
+    <value>ShareX - Historial de imágenes</value>
+  </data>
+  <data name="tslSearch.Text" xml:space="preserve">
+    <value>Buscar:</value>
+  </data>
+  <data name="tsbSearch.Text" xml:space="preserve">
+    <value>Buscar</value>
+  </data>
+  <data name="tsbSearch.ToolTipText" xml:space="preserve">
+    <value>Buscar</value>
+  </data>
+  <data name="tsbFavorites.Text" xml:space="preserve">
+    <value>Favoritos</value>
+  </data>
+  <data name="tsbShowStats.Text" xml:space="preserve">
+    <value>Mostrar estadísticas...</value>
+  </data>
+  <data name="tsbImportFolder.Text" xml:space="preserve">
+    <value>Importar carpeta...</value>
+  </data>
+  <data name="tsbSettings.Text" xml:space="preserve">
+    <value>Configuración...</value>
   </data>
 </root>

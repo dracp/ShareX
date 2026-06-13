@@ -560,12 +560,7 @@ public class EditorSelectionController
         if (_selectedShape is SpeechBalloonControl balloonControl && balloonControl.Annotation is SpeechBalloonAnnotation balloon && balloon.TailEnabled && handleTag == "BalloonTail")
         {
             balloon.SetTailPoint(GetSpeechBalloonTailPoint(balloon, currentPoint));
-            AnnotationVisualFactory.UpdateVisualControl(
-                balloonControl,
-                balloon,
-                AnnotationVisualMode.Persisted,
-                _view.EditorCore.CanvasSize.Width,
-                _view.EditorCore.CanvasSize.Height);
+            balloonControl.InvalidateVisual();
             _startPoint = currentPoint;
             UpdateSelectionHandles();
             return;
@@ -574,12 +569,7 @@ public class EditorSelectionController
         if (_selectedShape is StepControl stepControl && stepControl.Annotation is NumberAnnotation number && handleTag == "StepTail")
         {
             number.SetTailPoint(new SKPoint((float)currentPoint.X, (float)currentPoint.Y));
-            AnnotationVisualFactory.UpdateVisualControl(
-                stepControl,
-                number,
-                AnnotationVisualMode.Persisted,
-                _view.EditorCore.CanvasSize.Width,
-                _view.EditorCore.CanvasSize.Height);
+            stepControl.InvalidateVisual();
             _startPoint = currentPoint;
             UpdateSelectionHandles();
             return;
@@ -603,12 +593,6 @@ public class EditorSelectionController
         {
             _startPoint = currentPoint;
             UpdateSelectionHandles();
-
-            if (_selectedShape?.Tag is BaseEffectAnnotation)
-            {
-                RequestUpdateEffect?.Invoke(_selectedShape);
-            }
-
             return;
         }
 
@@ -890,13 +874,6 @@ public class EditorSelectionController
             _selectedShape.RenderTransform = new RotateTransform(annotation.RotationAngle);
         }
 
-        AnnotationVisualFactory.UpdateVisualControl(
-            _selectedShape,
-            annotation,
-            AnnotationVisualMode.Persisted,
-            _view.EditorCore.CanvasSize.Width,
-            _view.EditorCore.CanvasSize.Height);
-
         _selectedShape.InvalidateVisual();
         _selectedShape.InvalidateMeasure();
     }
@@ -1101,12 +1078,7 @@ public class EditorSelectionController
                 if (!balloon.HasTailPoint)
                 {
                     balloon.EnsureTailPointInitialized();
-                    AnnotationVisualFactory.UpdateVisualControl(
-                        balloonControl,
-                        balloon,
-                        AnnotationVisualMode.Persisted,
-                        _view.EditorCore.CanvasSize.Width,
-                        _view.EditorCore.CanvasSize.Height);
+                    balloonControl.InvalidateVisual();
                 }
             }
 
@@ -1299,9 +1271,6 @@ public class EditorSelectionController
             case SpeechBalloonControl { Annotation: SpeechBalloonAnnotation balloonAnnotation }:
                 annotation = balloonAnnotation;
                 return true;
-            case global::Avalonia.Controls.Shapes.Rectangle { Tag: BaseEffectAnnotation effectAnnotation }:
-                annotation = effectAnnotation;
-                return true;
             case global::Avalonia.Controls.Shapes.Rectangle { Tag: RectangleAnnotation rectangleAnnotation }
                 when rectangleAnnotation is not SmartEraserAnnotation:
                 annotation = rectangleAnnotation;
@@ -1355,11 +1324,6 @@ public class EditorSelectionController
             AnnotationVisualMode.Persisted,
             _view.EditorCore.CanvasSize.Width,
             _view.EditorCore.CanvasSize.Height);
-
-        if (annotation is BaseEffectAnnotation)
-        {
-            RequestUpdateEffect?.Invoke(_selectedShape);
-        }
     }
 
     private static Point RotatePoint(Point point, Point center, double angleDeg)
@@ -1515,17 +1479,19 @@ public class EditorSelectionController
         }
 
         var annotation = balloonControl.Annotation;
-        var balloonRect = GetLogicalRect(balloonControl);
-        var balloonLeft = balloonRect.Left;
-        var balloonTop = balloonRect.Top;
-        var balloonWidth = balloonRect.Width;
-        var balloonHeight = balloonRect.Height;
+        var balloonLeft = Canvas.GetLeft(balloonControl);
+        var balloonTop = Canvas.GetTop(balloonControl);
+        var balloonWidth = balloonControl.Width;
+        var balloonHeight = balloonControl.Height;
 
         // Check if balloon is too small (e.g. user just clicked without dragging)
         if (balloonWidth < 50 || balloonHeight < 30)
         {
             balloonWidth = Math.Max(balloonWidth, 200);
             balloonHeight = Math.Max(balloonHeight, 100);
+
+            balloonControl.Width = balloonWidth;
+            balloonControl.Height = balloonHeight;
 
             annotation.EndPoint = new SKPoint(
                 annotation.StartPoint.X + (float)balloonWidth,
@@ -1540,12 +1506,7 @@ public class EditorSelectionController
                 annotation.SetTailPoint(annotation.GetDefaultTailPoint());
             }
 
-            AnnotationVisualFactory.UpdateVisualControl(
-                balloonControl,
-                annotation,
-                AnnotationVisualMode.Persisted,
-                _view.EditorCore.CanvasSize.Width,
-                _view.EditorCore.CanvasSize.Height);
+            balloonControl.InvalidateVisual();
             UpdateSelectionHandles();
         }
 
@@ -2267,14 +2228,13 @@ public class EditorSelectionController
         _balloonTextEditor.Resources["TextControlBorderBrushFocused"] = Avalonia.Media.Brushes.Transparent;
         _balloonTextEditor.Resources["TextControlBorderBrushPointerOver"] = Avalonia.Media.Brushes.Transparent;
 
-        var bodyBounds = annotation.GetBounds();
         ApplySpeechBalloonTextEditorLayout(
             _balloonTextEditor,
             annotation,
-            bodyBounds.Left,
-            bodyBounds.Top,
-            bodyBounds.Width,
-            bodyBounds.Height);
+            Canvas.GetLeft(balloonControl),
+            Canvas.GetTop(balloonControl),
+            balloonControl.Width,
+            balloonControl.Height);
     }
 
     private static void ApplySpeechBalloonTextEditorLayout(TextBox textBox, SpeechBalloonAnnotation annotation, double left, double top, double width, double height)

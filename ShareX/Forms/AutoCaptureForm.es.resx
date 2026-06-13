@@ -121,37 +121,39 @@
     <value>Iniciar</value>
   </data>
   <data name="btnRegion.Text" xml:space="preserve">
-    <value>Seleccionar región</value>
+    <value>Seleccionar zona...</value>
   </data>
   <data name="gbRegion.Text" xml:space="preserve">
-    <value>Región</value>
+    <value>Zona</value>
   </data>
   <data name="lblRegion.Text" xml:space="preserve">
-    <value>Región</value>
+    <value>Zona</value>
   </data>
   <data name="ssBar.Text" xml:space="preserve">
     <value>Estado</value>
   </data>
   <data name="rbCustomRegion.Text" xml:space="preserve">
-    <value>Región personalizada</value>
+    <value>Zona personalizada</value>
   </data>
   <data name="lblDurationSeconds.Text" xml:space="preserve">
     <value>segundos</value>
   </data>
   <data name="lblDuration.Text" xml:space="preserve">
-    <value>Tiempo de repetición</value>
+    <value>Tiempo de repetición:</value>
   </data>
   <data name="cbWaitUploads.Text" xml:space="preserve">
-    <value>Espere hasta completar las tareas</value>
+    <value>Esperar a que finalicen las tareas</value>
   </data>
   <data name="cbAutoMinimize.Text" xml:space="preserve">
-    <value>Auto-minimizar a la bandeja</value>
+    <value>Minimizar automáticamente a la bandeja del sistema</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>ShareX - Capturar automáticamente</value>
+    <value>ShareX - Ajustes captura</value>
+    <comment>Translation shortened due to space constraints in the GUI</comment>
   </data>
   <data name="niTray.Text" xml:space="preserve">
-    <value>ShareX - Capturar automáticamente</value>
+    <value>ShareX - Ajustes captura</value>
+    <comment>Translation shortened due to space constraints in the GUI</comment>
   </data>
   <data name="rbFullscreen.Text" xml:space="preserve">
     <value>Pantalla completa</value>

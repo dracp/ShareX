@@ -127,12 +127,12 @@
     <value>Mensaje:</value>
   </data>
   <data name="lblSubject.Text" xml:space="preserve">
-    <value>Sujeto:</value>
+    <value>Asunto:</value>
   </data>
   <data name="lblToEmail.Text" xml:space="preserve">
-    <value>Email de destino:</value>
+    <value>Destinatario:</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>ShareX - Enviar Email</value>
+    <value>ShareX - Enviar correo electrónico</value>
   </data>
 </root>

@@ -145,16 +145,16 @@
     <value>Ventana</value>
   </data>
   <data name="tsmiRectangle.Text" xml:space="preserve">
-    <value>Rectángulo</value>
+    <value>Zona</value>
   </data>
   <data name="tsmiRectangleLight.Text" xml:space="preserve">
-    <value>Rectángulo (Ligero)</value>
+    <value>Zona (liviana)</value>
   </data>
   <data name="tsmiRectangleTransparent.Text" xml:space="preserve">
-    <value>Rectángulo (Transparente)</value>
+    <value>Zona (transparente)</value>
   </data>
   <data name="tsmiLastRegion.Text" xml:space="preserve">
-    <value>Ultima región</value>
+    <value>Última zona</value>
   </data>
   <data name="tsmiScreenRecordingFFmpeg.Text" xml:space="preserve">
     <value>Grabación de pantalla (FFmpeg)</value>
@@ -172,16 +172,16 @@
     <value>Subir archivo...</value>
   </data>
   <data name="tsmiUploadFolder.Text" xml:space="preserve">
-    <value>Carpeta de subir...</value>
+    <value>Subir carpeta...</value>
   </data>
   <data name="tsmiUploadClipboard.Text" xml:space="preserve">
-    <value>Subir desde URL...</value>
+    <value>Subir desde el portapapeles...</value>
   </data>
   <data name="tsmiUploadURL.Text" xml:space="preserve">
     <value>Subir desde URL...</value>
   </data>
   <data name="tsmiUploadDragDrop.Text" xml:space="preserve">
-    <value>Arrastrar y soltar upload...</value>
+    <value>Subir al arrastrar y soltar...</value>
   </data>
   <data name="tsddbWorkflows.Text" xml:space="preserve">
     <value>Flujos de trabajo</value>
@@ -193,64 +193,62 @@
     <value>Selector de color...</value>
   </data>
   <data name="tsmiScreenColorPicker.Text" xml:space="preserve">
-    <value>Pantalla de selector de color...</value>
+    <value>Selector de color en pantalla...</value>
   </data>
   <data name="tsmiImageEffects.Text" xml:space="preserve">
     <value>Efectos de imágenes...</value>
   </data>
   <data name="tsmiQRCode.Text" xml:space="preserve">
-    <value>QR código...</value>
+    <value>Código QR...</value>
   </data>
   <data name="tsmiRuler.Text" xml:space="preserve">
     <value>Regla...</value>
   </data>
-  <data name="tsmiIndexFolder.Text" xml:space="preserve">
-    <value>Carpeta de índice...</value>
-  </data>
   <data name="tsmiMonitorTest.Text" xml:space="preserve">
-    <value>Prueba del monitor...</value>
+    <value>Prueba de monitor...</value>
   </data>
   <data name="tsddbAfterCaptureTasks.Text" xml:space="preserve">
-    <value>Tareas después de capturar</value>
+    <value>Tareas después de la captura</value>
   </data>
   <data name="tsddbAfterUploadTasks.Text" xml:space="preserve">
-    <value>Tareas después de subir</value>
+    <value>Tareas después de la subida</value>
   </data>
   <data name="tsddbDestinations.Text" xml:space="preserve">
-    <value>Destinaciones</value>
+    <value>Destinos</value>
   </data>
   <data name="tsmiImageUploaders.Text" xml:space="preserve">
-    <value>Cargadores de imágenes</value>
+    <value>Servidores de imágenes</value>
   </data>
   <data name="tsmiTextUploaders.Text" xml:space="preserve">
-    <value>Cargadores de texto</value>
+    <value>Servidores de texto</value>
   </data>
   <data name="tsmiFileUploaders.Text" xml:space="preserve">
-    <value>Cargadores de archivos</value>
+    <value>Servidores de archivos</value>
   </data>
   <data name="tsmiURLShorteners.Text" xml:space="preserve">
-    <value>Acortadores de url</value>
+    <value>Reductores de URL</value>
+    <comment>'Acortador' is not found in DLE/RAE</comment>
   </data>
   <data name="tsmiURLSharingServices.Text" xml:space="preserve">
     <value>Servicios para compartir URL</value>
   </data>
   <data name="tsbApplicationSettings.Text" xml:space="preserve">
-    <value>Ajustes: Aplicaciones...</value>
+    <value>Configuración de la aplicación...</value>
   </data>
   <data name="tsbTaskSettings.Text" xml:space="preserve">
-    <value>Ajustes: Tareas...</value>
+    <value>Configuración de tareas...</value>
   </data>
   <data name="tsbHotkeySettings.Text" xml:space="preserve">
-    <value>Ajustes: Teclas rápidas...</value>
+    <value>Configuración de atajos de teclado...</value>
   </data>
   <data name="tsbScreenshotsFolder.Text" xml:space="preserve">
-    <value>Carpeta de imágenes...</value>
+    <value>Carpeta de capturas de pantalla...</value>
   </data>
   <data name="tsbHistory.Text" xml:space="preserve">
     <value>Historial...</value>
   </data>
   <data name="tsbImageHistory.Text" xml:space="preserve">
-    <value>Historial de la imagen...</value>
+    <value>Historial de imágenes...</value>
   </data>
   <data name="tsddbDebug.Text" xml:space="preserve">
     <value>Depurar</value>
@@ -259,7 +257,7 @@
     <value>Registro de depuración...</value>
   </data>
   <data name="tsmiTestImageUpload.Text" xml:space="preserve">
-    <value>Prueba de subida de imágen</value>
+    <value>Prueba de subida de imagen</value>
   </data>
   <data name="tsmiTestTextUpload.Text" xml:space="preserve">
     <value>Prueba de subida de texto</value>
@@ -268,28 +266,29 @@
     <value>Prueba de subida de archivo</value>
   </data>
   <data name="tsmiTestURLShortener.Text" xml:space="preserve">
-    <value>Prueba de acortador de URL</value>
+    <value>Prueba de reductor de URL</value>
+    <comment>'Acortador' is not found in DLE/RAE</comment>
   </data>
   <data name="tsmiTestURLSharing.Text" xml:space="preserve">
-    <value>Prueba de compartir URL</value>
+    <value>Prueba para compartir URL</value>
   </data>
   <data name="tsmiShowErrors.Text" xml:space="preserve">
     <value>Mostrar errores</value>
   </data>
   <data name="tsmiStopUpload.Text" xml:space="preserve">
-    <value>Detener upload</value>
+    <value>Detener subida</value>
   </data>
   <data name="tsmiOpen.Text" xml:space="preserve">
     <value>Abrir</value>
   </data>
   <data name="tsmiOpenShortenedURL.Text" xml:space="preserve">
-    <value>URL acortada</value>
+    <value>URL reducida</value>
   </data>
   <data name="tsmiOpenThumbnailURL.Text" xml:space="preserve">
-    <value>URL miniatura</value>
+    <value>URL de la miniatura</value>
   </data>
   <data name="tsmiOpenDeletionURL.Text" xml:space="preserve">
-    <value>Supresión URL</value>
+    <value>URL de eliminación</value>
   </data>
   <data name="tsmiOpenFile.Text" xml:space="preserve">
     <value>Archivo</value>
@@ -298,19 +297,19 @@
     <value>Carpeta</value>
   </data>
   <data name="tsmiOpenThumbnailFile.Text" xml:space="preserve">
-    <value>Archivo de miniatura</value>
+    <value>Archivo de la miniatura</value>
   </data>
   <data name="tsmiCopy.Text" xml:space="preserve">
     <value>Copiar</value>
   </data>
   <data name="tsmiCopyShortenedURL.Text" xml:space="preserve">
-    <value>URL acortada</value>
+    <value>URL reducida</value>
   </data>
   <data name="tsmiCopyThumbnailURL.Text" xml:space="preserve">
-    <value>URL miniatura</value>
+    <value>URL de la miniatura</value>
   </data>
   <data name="tsmiCopyDeletionURL.Text" xml:space="preserve">
-    <value>Supresión URL</value>
+    <value>URL de eliminación</value>
   </data>
   <data name="tsmiCopyFile.Text" xml:space="preserve">
     <value>Archivo</value>
@@ -322,10 +321,10 @@
     <value>Texto</value>
   </data>
   <data name="tsmiCopyThumbnailFile.Text" xml:space="preserve">
-    <value>Archivo de miniatura</value>
+    <value>Archivo de la miniatura</value>
   </data>
   <data name="tsmiCopyThumbnailImage.Text" xml:space="preserve">
-    <value>Imagen de miniatura</value>
+    <value>Imagen en miniatura</value>
   </data>
   <data name="tsmiCopyHTMLLink.Text" xml:space="preserve">
     <value>Enlace HTML</value>
@@ -334,28 +333,29 @@
     <value>Imagen HTML</value>
   </data>
   <data name="tsmiCopyHTMLLinkedImage.Text" xml:space="preserve">
-    <value>Imagen HTML enlazada</value>
+    <value>Imagen enlazada HTML</value>
   </data>
   <data name="tsmiCopyForumLink.Text" xml:space="preserve">
-    <value>Enlace del foro (BBCode)</value>
+    <value>Enlace de foro (BBCode)</value>
   </data>
   <data name="tsmiCopyForumImage.Text" xml:space="preserve">
-    <value>Imagen foro (BBCode)</value>
+    <value>Imagen de foro (BBCode)</value>
   </data>
   <data name="tsmiCopyForumLinkedImage.Text" xml:space="preserve">
-    <value>Imagen enlazada del foro (BBCode)</value>
+    <value>Imagen enlazada de foro (BBCode)</value>
   </data>
   <data name="tsmiCopyFilePath.Text" xml:space="preserve">
-    <value>Ruta de acceso:</value>
+    <value>Ruta del archivo</value>
   </data>
   <data name="tsmiCopyFileName.Text" xml:space="preserve">
-    <value>Nombre de archivo</value>
+    <value>Nombre del archivo</value>
   </data>
   <data name="tsmiCopyFileNameWithExtension.Text" xml:space="preserve">
     <value>Nombre del archivo con extensión</value>
   </data>
   <data name="tsmiCopyFolder.Text" xml:space="preserve">
-    <value>Carpeta</value>
+    <value>Ruta de la carpeta</value>
+    <comment>String error. Does not copy the folder. Copies the folder path.</comment>
   </data>
   <data name="tsmiUploadSelectedFile.Text" xml:space="preserve">
     <value>Subir</value>
@@ -364,16 +364,16 @@
     <value>Editar imagen...</value>
   </data>
   <data name="tsmiDeleteSelectedFile.Text" xml:space="preserve">
-    <value>Eliminar archivo localmente</value>
+    <value>Eliminar el archivo localmente...</value>
   </data>
   <data name="tsmiShortenSelectedURL.Text" xml:space="preserve">
-    <value>Acortar URL</value>
+    <value>Reducir URL</value>
   </data>
   <data name="tsmiShareSelectedURL.Text" xml:space="preserve">
     <value>Compartir URL</value>
   </data>
   <data name="tsmiShowQRCode.Text" xml:space="preserve">
-    <value>Mostrar QR código...</value>
+    <value>Mostrar código QR...</value>
   </data>
   <data name="tsmiShowResponse.Text" xml:space="preserve">
     <value>Mostrar respuesta...</value>
@@ -391,19 +391,19 @@
     <value>Ventana</value>
   </data>
   <data name="tsmiTrayRectangle.Text" xml:space="preserve">
-    <value>Rectángulo</value>
+    <value>Zona</value>
   </data>
   <data name="tsmiTrayRectangleLight.Text" xml:space="preserve">
-    <value>Rectángulo (Ligero)</value>
+    <value>Zona (liviana)</value>
   </data>
   <data name="tsmiTrayRectangleTransparent.Text" xml:space="preserve">
-    <value>Rectángulo (Transparente)</value>
+    <value>Zona (transparente)</value>
   </data>
   <data name="tsmiTrayLastRegion.Text" xml:space="preserve">
-    <value>Ultima región</value>
+    <value>Última zona</value>
   </data>
   <data name="tsmiTrayScreenRecordingFFmpeg.Text" xml:space="preserve">
-    <value>Grabación de pantalla (FFmpeg)</value>
+    <value>Grabación de pantalla</value>
   </data>
   <data name="tsmiTrayScreenRecordingGIF.Text" xml:space="preserve">
     <value>Grabación de pantalla (GIF)</value>
@@ -418,7 +418,7 @@
     <value>Subir archivo...</value>
   </data>
   <data name="tsmiTrayUploadFolder.Text" xml:space="preserve">
-    <value>Carpeta de subir...</value>
+    <value>Subir carpeta...</value>
   </data>
   <data name="tsmiTrayUploadClipboard.Text" xml:space="preserve">
     <value>Subir desde el portapapeles...</value>
@@ -427,7 +427,7 @@
     <value>Subir desde URL...</value>
   </data>
   <data name="tsmiTrayUploadDragDrop.Text" xml:space="preserve">
-    <value>Arrastrar y soltar upload...</value>
+    <value>Subir al arrastrar y soltar...</value>
   </data>
   <data name="tsmiTrayWorkflows.Text" xml:space="preserve">
     <value>Flujos de trabajo</value>
@@ -439,73 +439,74 @@
     <value>Selector de color...</value>
   </data>
   <data name="tsmiTrayScreenColorPicker.Text" xml:space="preserve">
-    <value>Pantalla de selector de color...</value>
+    <value>Selector de color en pantalla...</value>
   </data>
   <data name="tsmiTrayImageEffects.Text" xml:space="preserve">
     <value>Efectos de imágenes...</value>
   </data>
   <data name="tsmiTrayQRCode.Text" xml:space="preserve">
-    <value>QR código...</value>
+    <value>Código QR...</value>
   </data>
   <data name="tsmiTrayRuler.Text" xml:space="preserve">
     <value>Regla...</value>
   </data>
   <data name="tsmiTrayIndexFolder.Text" xml:space="preserve">
-    <value>Carpeta de índice...</value>
+    <value>Indexador de carpetas...</value>
   </data>
   <data name="tsmiTrayMonitorTest.Text" xml:space="preserve">
-    <value>Prueba del monitor...</value>
+    <value>Prueba de monitor...</value>
   </data>
   <data name="tsmiTrayAfterCaptureTasks.Text" xml:space="preserve">
-    <value>Después de capturar</value>
+    <value>Tareas después de la captura</value>
   </data>
   <data name="tsmiTrayAfterUploadTasks.Text" xml:space="preserve">
-    <value>Después de subir</value>
+    <value>Tareas después de la subida</value>
   </data>
   <data name="tsmiTrayDestinations.Text" xml:space="preserve">
-    <value>Destinaciones</value>
+    <value>Destinos</value>
   </data>
   <data name="tsmiTrayImageUploaders.Text" xml:space="preserve">
-    <value>Cargadores de imágenes</value>
+    <value>Servidores de imágenes</value>
   </data>
   <data name="tsmiTrayTextUploaders.Text" xml:space="preserve">
-    <value>Cargadores de texto</value>
+    <value>Servidores de texto</value>
   </data>
   <data name="tsmiTrayFileUploaders.Text" xml:space="preserve">
-    <value>Cargadores de archivos</value>
+    <value>Servidore de archivos</value>
   </data>
   <data name="tsmiTrayURLShorteners.Text" xml:space="preserve">
-    <value>Acortadores de URL</value>
+    <value>Reductores de URL</value>
+    <comment>'Acortador' is not found in DLE/RAE</comment>
   </data>
   <data name="tsmiTrayURLSharingServices.Text" xml:space="preserve">
     <value>Servicios para compartir URL</value>
   </data>
   <data name="tsmiTrayDestinationSettings.Text" xml:space="preserve">
-    <value>Configuración de destinacion...</value>
+    <value>Configuración de destinos...</value>
   </data>
   <data name="tsmiTrayApplicationSettings.Text" xml:space="preserve">
-    <value>Ajustes: Aplicaciones...</value>
+    <value>Configuración de la aplicación...</value>
   </data>
   <data name="tsmiTrayTaskSettings.Text" xml:space="preserve">
-    <value>Ajustes: Tareas...</value>
+    <value>Configuración de tareas...</value>
   </data>
   <data name="tsmiTrayHotkeySettings.Text" xml:space="preserve">
-    <value>Ajustes: Teclas rápidas...</value>
+    <value>Configuración de atajos de teclado...</value>
   </data>
   <data name="tsmiTrayRecentItems.Text" xml:space="preserve">
     <value>Enlaces recientes</value>
   </data>
   <data name="tsmiScreenshotsFolder.Text" xml:space="preserve">
-    <value>Carpeta de imágenes...</value>
+    <value>Carpeta de capturas de pantalla...</value>
   </data>
   <data name="tsmiTrayHistory.Text" xml:space="preserve">
     <value>Historial...</value>
   </data>
   <data name="tsmiTrayImageHistory.Text" xml:space="preserve">
-    <value>Historial de la imagen...</value>
+    <value>Historial de imágenes...</value>
   </data>
   <data name="tsmiTrayShow.Text" xml:space="preserve">
-    <value>Mostrar la ventana ShareX</value>
+    <value>Mostrar ventana ShareX</value>
   </data>
   <data name="tsmiTrayExit.Text" xml:space="preserve">
     <value>Salir</value>
@@ -524,5 +525,304 @@
   </data>
   <data name="tsmiTrayMonitor.Text" xml:space="preserve">
     <value>Monitor</value>
+  </data>
+  <data name="cHotkey.HeaderText" xml:space="preserve">
+    <value>Atajo de teclado</value>
+  </data>
+  <data name="tsmiTrayToggleHotkeys.Text" xml:space="preserve">
+    <value>Desactivar los atajos de teclado</value>
+  </data>
+  <data name="tsmiScrollingCapture.Text" xml:space="preserve">
+    <value>Captura por desplazamiento...</value>
+  </data>
+  <data name="tsmiShowCursor.Text" xml:space="preserve">
+    <value>Incluir cursor</value>
+  </data>
+  <data name="tsmiScreenshotDelay0.Text" xml:space="preserve">
+    <value>Sin demora</value>
+  </data>
+  <data name="tsmiScreenshotDelay1.Text" xml:space="preserve">
+    <value>1 segundo</value>
+  </data>
+  <data name="tsmiScreenshotDelay2.Text" xml:space="preserve">
+    <value>2 segundos</value>
+  </data>
+  <data name="tsmiScreenshotDelay3.Text" xml:space="preserve">
+    <value>3 segundos</value>
+  </data>
+  <data name="tsmiScreenshotDelay4.Text" xml:space="preserve">
+    <value>4 segundos</value>
+  </data>
+  <data name="tsmiScreenshotDelay5.Text" xml:space="preserve">
+    <value>5 segundos</value>
+  </data>
+  <data name="tsmiScreenshotDelay.Text" xml:space="preserve">
+    <value>Demora de captura de pantalla</value>
+  </data>
+  <data name="tsmiUploadText.Text" xml:space="preserve">
+    <value>Subir texto...</value>
+  </data>
+  <data name="tsmiShortenURL.Text" xml:space="preserve">
+    <value>Reducir URL...</value>
+  </data>
+  <data name="tsmiPinToScreen.Text" xml:space="preserve">
+    <value>Anclar a la pantalla...</value>
+  </data>
+  <data name="tsmiImageEditor.Text" xml:space="preserve">
+    <value>Editor de imágenes...</value>
+  </data>
+  <data name="tsmiImageBeautifier.Text" xml:space="preserve">
+    <value>Embellecedor de imágenes...</value>
+  </data>
+  <data name="tsmiImageViewer.Text" xml:space="preserve">
+    <value>Visor de imágenes...</value>
+  </data>
+  <data name="tsmiImageCombiner.Text" xml:space="preserve">
+    <value>Generador de combinación de imágenes...</value>
+    <comment>'Combinador' is not found in DLE/RAE</comment>
+  </data>
+  <data name="tsmiImageSplitter.Text" xml:space="preserve">
+    <value>Divisor de imágenes...</value>
+  </data>
+  <data name="tsmiImageThumbnailer.Text" xml:space="preserve">
+    <value>Generador de miniaturas de imagen...</value>
+  </data>
+  <data name="tsmiVideoConverter.Text" xml:space="preserve">
+    <value>Convertidor de vídeo...</value>
+  </data>
+  <data name="tsmiVideoThumbnailer.Text" xml:space="preserve">
+    <value>Generador de miniaturas de vídeo...</value>
+  </data>
+  <data name="tsmiOCR.Text" xml:space="preserve">
+    <value>OCR...</value>
+  </data>
+  <data name="tsmiAI.Text" xml:space="preserve">
+    <value>Analizar imagen...</value>
+  </data>
+  <data name="tsmiHashChecker.Text" xml:space="preserve">
+    <value>Comprobador de 'hash'...</value>
+  </data>
+  <data name="tsmiMetadata.Text" xml:space="preserve">
+    <value>Metadatos...</value>
+  </data>
+  <data name="tsmiIndexFolder.Text" xml:space="preserve">
+    <value>Indexador de carpetas...</value>
+  </data>
+  <data name="tsmiClipboardViewer.Text" xml:space="preserve">
+    <value>Visor del portapapeles...</value>
+  </data>
+  <data name="tsmiBorderlessWindow.Text" xml:space="preserve">
+    <value>Ventana sin contorno...</value>
+  </data>
+  <data name="tsmiInspectWindow.Text" xml:space="preserve">
+    <value>Inspeccionar ventana...</value>
+  </data>
+  <data name="tsbDestinationSettings.Text" xml:space="preserve">
+    <value>Configuración de destinos...</value>
+  </data>
+  <data name="tsbCustomUploaderSettings.Text" xml:space="preserve">
+    <value>Configuración del servidor personalizado...</value>
+  </data>
+  <data name="tsbDonate.Text" xml:space="preserve">
+    <value>Donar...</value>
+  </data>
+  <data name="tsbX.Text" xml:space="preserve">
+    <value>Seguir @ShareX...</value>
+  </data>
+  <data name="tsbDiscord.Text" xml:space="preserve">
+    <value>Discord...</value>
+  </data>
+  <data name="tsbAbout.Text" xml:space="preserve">
+    <value>Acerca de...</value>
+  </data>
+  <data name="tsmiTrayInspectWindow.Text" xml:space="preserve">
+    <value>Inspeccionar ventana...</value>
+  </data>
+  <data name="tsmiTrayUploadText.Text" xml:space="preserve">
+    <value>Subir texto...</value>
+  </data>
+  <data name="tsmiTrayCustomUploaderSettings.Text" xml:space="preserve">
+    <value>Configuración del servidor personalizado...</value>
+  </data>
+  <data name="tsmiOpenURL.ShortcutKeyDisplayString" xml:space="preserve">
+    <value>Entrar</value>
+  </data>
+  <data name="tsmiOpenFile.ShortcutKeyDisplayString" xml:space="preserve">
+    <value>Ctrl+Entrar</value>
+  </data>
+  <data name="tsmiOpenFolder.ShortcutKeyDisplayString" xml:space="preserve">
+    <value>Mayús+Entrar</value>
+  </data>
+  <data name="tsmiCopyURL.ShortcutKeyDisplayString" xml:space="preserve">
+    <value>Ctrl+C</value>
+  </data>
+  <data name="tsmiCopyFile.ShortcutKeyDisplayString" xml:space="preserve">
+    <value>Mayús+C</value>
+  </data>
+  <data name="tsmiCopyImage.ShortcutKeyDisplayString" xml:space="preserve">
+    <value>Alt+C</value>
+  </data>
+  <data name="tsmiCopyImageDimensions.Text" xml:space="preserve">
+    <value>Dimensiones de la imagen</value>
+  </data>
+  <data name="tsmiCopyMarkdownLink.Text" xml:space="preserve">
+    <value>Enlace Markdown</value>
+  </data>
+  <data name="tsmiCopyMarkdownImage.Text" xml:space="preserve">
+    <value>Imagen Markdown</value>
+  </data>
+  <data name="tsmiCopyMarkdownLinkedImage.Text" xml:space="preserve">
+    <value>Imagen enlazada Markdown</value>
+  </data>
+  <data name="tsmiCopyFilePath.ShortcutKeyDisplayString" xml:space="preserve">
+    <value>Ctrl+Mayús+C</value>
+  </data>
+  <data name="tsmiUploadSelectedFile.ShortcutKeyDisplayString" xml:space="preserve">
+    <value>Ctrl+U</value>
+  </data>
+  <data name="tsmiDownloadSelectedURL.ShortcutKeyDisplayString" xml:space="preserve">
+    <value>Ctrl+D</value>
+  </data>
+  <data name="tsmiDownloadSelectedURL.Text" xml:space="preserve">
+    <value>Descargar</value>
+  </data>
+  <data name="tsmiEditSelectedFile.ShortcutKeyDisplayString" xml:space="preserve">
+    <value>Ctrl+E</value>
+  </data>
+  <data name="tsmiBeautifyImage.Text" xml:space="preserve">
+    <value>Embellecer imagen...</value>
+  </data>
+  <data name="tsmiAddImageEffects.Text" xml:space="preserve">
+    <value>Añadir efectos a la imagen...</value>
+  </data>
+  <data name="tsmiPinSelectedFile.ShortcutKeyDisplayString" xml:space="preserve">
+    <value>Ctrl+P</value>
+  </data>
+  <data name="tsmiPinSelectedFile.Text" xml:space="preserve">
+    <value>Anclar a la pantalla</value>
+  </data>
+  <data name="tsmiRunAction.Text" xml:space="preserve">
+    <value>Ejecutar acción</value>
+  </data>
+  <data name="tsmiDeleteSelectedItem.ShortcutKeyDisplayString" xml:space="preserve">
+    <value>Supr</value>
+  </data>
+  <data name="tsmiDeleteSelectedFile.ShortcutKeyDisplayString" xml:space="preserve">
+    <value>Mayús+Supr</value>
+  </data>
+  <data name="tsmiDeleteSelectedItem.Text" xml:space="preserve">
+    <value>Eliminar tarea de la lista</value>
+  </data>
+  <data name="tsmiAnalyzeImage.Text" xml:space="preserve">
+    <value>Analizar imagen...</value>
+  </data>
+  <data name="tsmiGoogleLens.Text" xml:space="preserve">
+    <value>Google Lens...</value>
+  </data>
+  <data name="tsmiBingVisualSearch.Text" xml:space="preserve">
+    <value>Búsqueda visual de Bing...</value>
+  </data>
+  <data name="tsmiOCRImage.Text" xml:space="preserve">
+    <value>Imagen OCR...</value>
+  </data>
+  <data name="tsmiCombineImagesHorizontally.Text" xml:space="preserve">
+    <value>Combinar horizontalmente</value>
+  </data>
+  <data name="tsmiCombineImagesVertically.Text" xml:space="preserve">
+    <value>Combinar verticalmente</value>
+  </data>
+  <data name="tsmiCombineImages.Text" xml:space="preserve">
+    <value>Combinar imágenes...</value>
+  </data>
+  <data name="tsmiTrayImageCombiner.Text" xml:space="preserve">
+    <value>Generador de combinación de imágenes...</value>
+    <comment>'Combinador' is not found in DLE/RAE</comment>
+  </data>
+  <data name="tsmiSwitchTaskViewMode.Text" xml:space="preserve">
+    <value>Cambiar a vista de miniatura</value>
+  </data>
+  <data name="tsmiTrayScrollingCapture.Text" xml:space="preserve">
+    <value>Captura por desplazamiento...</value>
+  </data>
+  <data name="tsmiTrayShowCursor.Text" xml:space="preserve">
+    <value>Incluir cursor</value>
+  </data>
+  <data name="tsmiTrayScreenshotDelay0.Text" xml:space="preserve">
+    <value>Sin demora</value>
+  </data>
+  <data name="tsmiTrayScreenshotDelay1.Text" xml:space="preserve">
+    <value>1 segundo</value>
+  </data>
+  <data name="tsmiTrayScreenshotDelay2.Text" xml:space="preserve">
+    <value>2 segundos</value>
+  </data>
+  <data name="tsmiTrayScreenshotDelay3.Text" xml:space="preserve">
+    <value>3 segundos</value>
+  </data>
+  <data name="tsmiTrayScreenshotDelay4.Text" xml:space="preserve">
+    <value>4 segundos</value>
+  </data>
+  <data name="tsmiTrayScreenshotDelay5.Text" xml:space="preserve">
+    <value>5 segundos</value>
+  </data>
+  <data name="tsmiTrayScreenshotDelay.Text" xml:space="preserve">
+    <value>Demora de captura de pantalla</value>
+  </data>
+  <data name="tsmiTrayShortenURL.Text" xml:space="preserve">
+    <value>Reducir URL...</value>
+  </data>
+  <data name="tsmiTrayPinToScreen.Text" xml:space="preserve">
+    <value>Anclar a la pantalla...</value>
+  </data>
+  <data name="tsmiTrayImageEditor.Text" xml:space="preserve">
+    <value>Editor de imágenes...</value>
+  </data>
+  <data name="tsmiTrayImageBeautifier.Text" xml:space="preserve">
+    <value>Embellecedor de imágenes...</value>
+  </data>
+  <data name="tsmiTrayImageViewer.Text" xml:space="preserve">
+    <value>Visor de imágenes...</value>
+  </data>
+  <data name="tsmiTrayImageSplitter.Text" xml:space="preserve">
+    <value>Divisor de imágenes...</value>
+  </data>
+  <data name="tsmiTrayImageThumbnailer.Text" xml:space="preserve">
+    <value>Generador de miniaturas de imagen...</value>
+  </data>
+  <data name="tsmiTrayVideoConverter.Text" xml:space="preserve">
+    <value>Convertidor de vídeo...</value>
+  </data>
+  <data name="tsmiTrayVideoThumbnailer.Text" xml:space="preserve">
+    <value>Generador de miniaturas de vídeo...</value>
+  </data>
+  <data name="tsmiTrayAI.Text" xml:space="preserve">
+    <value>Analizar de imagen...</value>
+  </data>
+  <data name="tsmiTrayOCR.Text" xml:space="preserve">
+    <value>OCR...</value>
+  </data>
+  <data name="tsmiTrayHashChecker.Text" xml:space="preserve">
+    <value>Comprobador de 'hash'...</value>
+  </data>
+  <data name="tsmiTrayMetadata.Text" xml:space="preserve">
+    <value>Metadatos...</value>
+  </data>
+  <data name="tsmiTrayClipboardViewer.Text" xml:space="preserve">
+    <value>Visor del portapapeles...</value>
+  </data>
+  <data name="tsmiTrayBorderlessWindow.Text" xml:space="preserve">
+    <value>Ventana sin contorno...</value>
+  </data>
+  <data name="tsmiRestartAsAdmin.Text" xml:space="preserve">
+    <value>Reiniciar ShareX como administrador</value>
+  </data>
+  <data name="tsmiOpenActionsToolbar.Text" xml:space="preserve">
+    <value>Activar/Desactivar la barra de herramientas de acciones</value>
+  </data>
+  <data name="niTray.Text" xml:space="preserve">
+    <value>ShareX</value>
+  </data>
+  <data name="cDescription.HeaderText" xml:space="preserve">
+    <value>Descripción</value>
   </data>
 </root>

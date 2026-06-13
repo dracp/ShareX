@@ -118,6 +118,35 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="$this.Text" xml:space="preserve">
-    <value>ShareX - QR código</value>
+    <value>ShareX - Código QR</value>
+  </data>
+  <data name="btnScanRegion.Text" xml:space="preserve">
+    <value>Examinar zona...</value>
+  </data>
+  <data name="btnUploadImage.Text" xml:space="preserve">
+    <value>Subir imagen</value>
+  </data>
+  <data name="lblQRCodeSize.Text" xml:space="preserve">
+    <value>Tamaño del código:</value>
+    <comment>Translation shortened due to space constraints in the GUI</comment>
+  </data>
+  <data name="lblQRCode.Text" xml:space="preserve">
+    <value>Código QR:</value>
+  </data>
+  <data name="lblText.Text" xml:space="preserve">
+    <value>Texto:</value>
+  </data>
+  <data name="btnCopyImage.Text" xml:space="preserve">
+    <value>Copiar imagen</value>
+  </data>
+  <data name="btnSaveImage.Text" xml:space="preserve">
+    <value>Guardar imagen...</value>
+  </data>
+  <data name="btnScanScreen.Text" xml:space="preserve">
+    <value>Examinar pantalla</value>
+  </data>
+  <data name="btnScanImageFile.Text" xml:space="preserve">
+    <value>Examinar archivo...</value>
+    <comment>Translation shortened due to space constraints in the GUI</comment>
   </data>
 </root>

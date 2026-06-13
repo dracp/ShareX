@@ -752,7 +752,7 @@ You can later disable it from "After capture tasks" menu.</value>
     <value>..\Resources\question.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="ActionsToolbar_Close" xml:space="preserve">
-    <value>Close</value>
+    <value>Close TEST</value>
   </data>
   <data name="ShareXNeedsToBeRestartedForThePersonalFolderChangesToApply" xml:space="preserve">
     <value>ShareX needs to be restarted for the personal folder changes to apply.

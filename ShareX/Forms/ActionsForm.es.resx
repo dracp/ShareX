@@ -124,7 +124,7 @@
     <value>Cancelar</value>
   </data>
   <data name="btnOK.Text" xml:space="preserve">
-    <value>OK</value>
+    <value>Aceptar</value>
   </data>
   <data name="lblArgs.Text" xml:space="preserve">
     <value>Argumentos:</value>
@@ -136,9 +136,15 @@
     <value>Filtro de extensión: (Ejemplo: mp4 jpg png)</value>
   </data>
   <data name="lblPath.Text" xml:space="preserve">
-    <value>Ruta de acceso:</value>
+    <value>Ruta del archivo:</value>
   </data>
   <data name="lblOutputExtension.Text" xml:space="preserve">
-    <value>Extensión de nombre de archivo de salida: (Vacío = Usar el mismo nombre)</value>
+    <value>Extensión de salida: (Vacío = mismo nombre de archivo)</value>
+  </data>
+  <data name="cbHiddenWindow.Text" xml:space="preserve">
+    <value>Ventana oculta</value>
+  </data>
+  <data name="cbDeleteInputFile.Text" xml:space="preserve">
+    <value>Eliminar el archivo de entrada</value>
   </data>
 </root>

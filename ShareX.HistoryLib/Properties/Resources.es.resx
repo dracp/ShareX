@@ -118,16 +118,17 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="HistoryItemManager_InitializeComponent_Thumbnail_URL" xml:space="preserve">
-    <value>URL miniatura</value>
+    <value>URL de la miniatura</value>
   </data>
   <data name="HistoryItemManager_InitializeComponent_File_path" xml:space="preserve">
-    <value>Ruta de archivo</value>
+    <value>Ruta del archivo</value>
   </data>
   <data name="HistoryItemManager_InitializeComponent_Forum__BBCode__image" xml:space="preserve">
-    <value>Imagen foro (BBCode)</value>
+    <value>Imagen de foro (BBCode)</value>
   </data>
   <data name="HistoryItemManager_InitializeComponent_Image_preview" xml:space="preserve">
-    <value>Previsualización de imagen</value>
+    <value>Vista previa...</value>
+    <comment>Translation shortened due to space constraints in the GUI</comment>
   </data>
   <data name="HistoryItemManager_InitializeComponent_File" xml:space="preserve">
     <value>Archivo</value>
@@ -136,10 +137,11 @@
     <value>Total: {0}</value>
   </data>
   <data name="HistoryItemManager_InitializeComponent_Shortened_URL" xml:space="preserve">
-    <value>URL acortada</value>
+    <value>URL reducida</value>
   </data>
   <data name="HistoryItemManager_InitializeComponent_Folder" xml:space="preserve">
-    <value>Carpeta</value>
+    <value>Ruta de la carpeta</value>
+    <comment>String error. Does not copy the folder. Copies the folder path.</comment>
   </data>
   <data name="HistoryItemManager_InitializeComponent_File_name" xml:space="preserve">
     <value>Nombre del archivo</value>
@@ -163,13 +165,13 @@
     <value>Enlace HTML</value>
   </data>
   <data name="HistoryItemManager_InitializeComponent_HTML_linked_image" xml:space="preserve">
-    <value>Imagen enlazada HTML</value>
+    <value>Imagen con enlace HTML</value>
   </data>
   <data name="HistoryItemManager_InitializeComponent_Forum__BBCode__linked_image" xml:space="preserve">
-    <value>Foro vinculado (BBCode)</value>
+    <value>Imagen enlazada de foro (BBCode)</value>
   </data>
   <data name="HistoryItemManager_InitializeComponent_Deletion_URL" xml:space="preserve">
-    <value>Supresión URL</value>
+    <value>URL de eliminación</value>
   </data>
   <data name="HistoryItemManager_InitializeComponent_Text" xml:space="preserve">
     <value>Texto</value>
@@ -181,9 +183,61 @@
     <value>URL</value>
   </data>
   <data name="HistoryItemManager_InitializeComponent_Forum__BBCode__link" xml:space="preserve">
-    <value>Enlace del foro (BBCode)</value>
+    <value>Enlace de foro (BBCode)</value>
   </data>
-  <data name="HistoryItemManager_InitializeComponent_More_info" xml:space="preserve">
-    <value>Más información</value>
+  <data name="HistoryItemManager_InitializeComponent_UploadFile" xml:space="preserve">
+    <value>Subir archivo</value>
+  </data>
+  <data name="HistoryStats_FileExtensions" xml:space="preserve">
+    <value>Extensiones de archivo:</value>
+  </data>
+  <data name="PinToScreen" xml:space="preserve">
+    <value>Anclar a la pantalla</value>
+  </data>
+  <data name="HistoryItemCounts" xml:space="preserve">
+    <value>Número de elementos del historial:</value>
+  </data>
+  <data name="ErrorOccuredWhileReadingHistoryFile" xml:space="preserve">
+    <value>Error al leer el archivo del historial:</value>
+  </data>
+  <data name="HistoryItemManager_InitializeComponent_Markdown__link" xml:space="preserve">
+    <value>Enlace Markdown</value>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="Filtered" xml:space="preserve">
+    <value>Filtrado</value>
+  </data>
+  <data name="HistoryItemManager_InitializeComponent_Markdown__image" xml:space="preserve">
+    <value>Imagen Markdown</value>
+  </data>
+  <data name="HistoryForm_Search_Watermark" xml:space="preserve">
+    <value>Nombre del archivo, título de ventana, proceso, etc.</value>
+    <comment>Translation shortened due to space constraints in the GUI</comment>
+  </data>
+  <data name="HistoryStats_Hosts" xml:space="preserve">
+    <value>Hosts:</value>
+  </data>
+  <data name="HistoryStats_YearlyUsages" xml:space="preserve">
+    <value>Consumo anual:</value>
+  </data>
+  <data name="HistoryItemManager_InitializeComponent_EditImage" xml:space="preserve">
+    <value>Editar imagen...</value>
+  </data>
+  <data name="HistoryManager_GetHistoryItems_Error" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="ProcessNames" xml:space="preserve">
+    <value>Nombres de los procesos:</value>
+  </data>
+  <data name="HistoryStats" xml:space="preserve">
+    <value>Estadísticas del historial</value>
+  </data>
+  <data name="HistoryStats_Total" xml:space="preserve">
+    <value>Total:</value>
+  </data>
+  <data name="HistoryItemManager_InitializeComponent_Markdown__linked_image" xml:space="preserve">
+    <value>Imagen enlazada Markdown</value>
   </data>
 </root>

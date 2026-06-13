@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="$this.Text" xml:space="preserve">
-    <value>Historial</value>
+    <value>ShareX - Historial</value>
   </data>
   <data name="chDateTime.Text" xml:space="preserve">
     <value>Fecha y hora</value>
@@ -127,18 +127,57 @@
     <value>Nombre del archivo</value>
   </data>
   <data name="cbHostFilter.Text" xml:space="preserve">
-    <value>Filtro de host:</value>
+    <value>Host:</value>
   </data>
   <data name="lblFilterTo.Text" xml:space="preserve">
     <value>Para:</value>
   </data>
   <data name="cbDateFilter.Text" xml:space="preserve">
-    <value>Filtro de fecha:</value>
+    <value>Fecha:</value>
   </data>
   <data name="cbTypeFilter.Text" xml:space="preserve">
-    <value>Filtro de tipo de archivo:</value>
+    <value>Tipo:</value>
   </data>
   <data name="lblFilterFrom.Text" xml:space="preserve">
     <value>Desde:</value>
+  </data>
+  <data name="btnAdvancedSearchClose.Text" xml:space="preserve">
+    <value>Cerrar</value>
+  </data>
+  <data name="btnAdvancedSearchReset.Text" xml:space="preserve">
+    <value>Restablecer</value>
+  </data>
+  <data name="tslSearch.Text" xml:space="preserve">
+    <value>Buscar:</value>
+  </data>
+  <data name="chURL.Text" xml:space="preserve">
+    <value>URL</value>
+  </data>
+  <data name="tsbFavorites.Text" xml:space="preserve">
+    <value>Favoritos</value>
+  </data>
+  <data name="tsbSettings.Text" xml:space="preserve">
+    <value>Configuración...</value>
+  </data>
+  <data name="tsbSearch.Text" xml:space="preserve">
+    <value>Buscar</value>
+  </data>
+  <data name="tsbAdvancedSearch.Text" xml:space="preserve">
+    <value>Búsqueda avanzada...</value>
+  </data>
+  <data name="tsbShowStats.Text" xml:space="preserve">
+    <value>Mostrar estadísticas...</value>
+  </data>
+  <data name="tsbImportFolder.Text" xml:space="preserve">
+    <value>Importar carpeta...</value>
+  </data>
+  <data name="lblURLFilter.Text" xml:space="preserve">
+    <value>URL:</value>
+  </data>
+  <data name="lblFilenameFilter.Text" xml:space="preserve">
+    <value>Nombre del archivo:</value>
+  </data>
+  <data name="gbAdvancedSearch.Text" xml:space="preserve">
+    <value>Búsqueda avanzada</value>
   </data>
 </root>

@@ -124,13 +124,13 @@
     <value>Imprimir...</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>Opciones de impresión</value>
+    <value>ShareX - Opciones de impresión</value>
   </data>
   <data name="btnShowPreview.Text" xml:space="preserve">
     <value>Vista previa...</value>
   </data>
   <data name="lblMargin.Text" xml:space="preserve">
-    <value>Márgen:</value>
+    <value>Margen:</value>
   </data>
   <data name="cbAutoScale.Text" xml:space="preserve">
     <value>Escalar la imagen automáticamente</value>
@@ -139,7 +139,7 @@
     <value>Girar imagen automáticamente</value>
   </data>
   <data name="cbAllowEnlarge.Text" xml:space="preserve">
-    <value>Permitir la imagen para ampliar</value>
+    <value>Permitir ampliar la imagen</value>
   </data>
   <data name="cbCenterImage.Text" xml:space="preserve">
     <value>Centrar posición de la imagen</value>
