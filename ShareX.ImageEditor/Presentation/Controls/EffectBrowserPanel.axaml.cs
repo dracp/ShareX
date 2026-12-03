@@ -1,4 +1,4 @@
-﻿#region License Information (GPL v3)
+#region License Information (GPL v3)
 
 /*
     ShareX - A program that allows you to take screenshots and share any file type
@@ -26,15 +26,15 @@
 using Avalonia.Controls;
 using Avalonia.Input;
 using Avalonia.Markup.Xaml;
-using Avalonia.Media;
 using Avalonia.Threading;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
+using ShareX.AvaloniaUI.Controls;
 using ShareX.ImageEditor.Core.ImageEffects;
-using ShareX.ImageEditor.Hosting;
+using ShareX.ImageEditor.Integration;
+using ShareX.ImageEditor.Localization;
 using ShareX.ImageEditor.Presentation.Effects;
 using System.Collections.ObjectModel;
-using System.Linq;
 using System.Text;
 
 namespace ShareX.ImageEditor.Presentation.Controls
@@ -61,6 +61,8 @@ namespace ShareX.ImageEditor.Presentation.Controls
 
         [ObservableProperty]
         private bool _isVisible = true;
+
+        public int BestScore { get; private set; }
 
         public EffectCategory(string name, bool showCount = true, bool keepVisibleWhenEmpty = false, string? headerHint = null)
         {
@@ -156,24 +158,81 @@ namespace ShareX.ImageEditor.Presentation.Controls
 
         public void Filter(string searchText)
         {
-            VisibleEffects.Clear();
             if (string.IsNullOrWhiteSpace(searchText))
             {
-                foreach (var effect in AllEffects) VisibleEffects.Add(effect);
+                BestScore = 0;
+                SyncVisibleEffects(AllEffects);
             }
             else
             {
-                foreach (var effect in AllEffects)
-                {
-                    if (effect.Name.Contains(searchText, StringComparison.OrdinalIgnoreCase) ||
-                        effect.Description.Contains(searchText, StringComparison.OrdinalIgnoreCase))
-                    {
-                        VisibleEffects.Add(effect);
-                    }
-                }
+                var matches = AllEffects
+                    .Select(effect => (Effect: effect, Score: EffectSearch.Score(searchText, effect.Name, effect.Description, effect.EffectId)))
+                    .Where(match => match.Score > 0)
+                    .OrderByDescending(match => match.Score)
+                    .ThenBy(match => match.Effect.Name.Length)
+                    .ThenBy(match => match.Effect.Name, StringComparer.OrdinalIgnoreCase)
+                    .ToList();
+
+                BestScore = matches.Count > 0 ? matches[0].Score : 0;
+                SyncVisibleEffects(matches.Select(match => match.Effect).ToList());
             }
 
             IsVisible = VisibleEffects.Count > 0 || (_keepVisibleWhenEmpty && string.IsNullOrWhiteSpace(searchText));
+        }
+
+        // Updates the list in place so effects that stay visible keep their buttons instead of all being rebuilt on every key press.
+        private void SyncVisibleEffects(IReadOnlyList<EffectItem> desired)
+        {
+            Dictionary<EffectItem, int> desiredIndex = new();
+            for (int i = 0; i < desired.Count; i++) desiredIndex[desired[i]] = i;
+
+            for (int i = VisibleEffects.Count - 1; i >= 0; i--)
+            {
+                if (!desiredIndex.ContainsKey(VisibleEffects[i])) VisibleEffects.RemoveAt(i);
+            }
+
+            HashSet<EffectItem> inOrder = LongestInOrderRun(VisibleEffects, desiredIndex);
+            for (int i = VisibleEffects.Count - 1; i >= 0; i--)
+            {
+                if (!inOrder.Contains(VisibleEffects[i])) VisibleEffects.RemoveAt(i);
+            }
+
+            for (int i = 0; i < desired.Count; i++)
+            {
+                if (i >= VisibleEffects.Count || !ReferenceEquals(VisibleEffects[i], desired[i]))
+                {
+                    VisibleEffects.Insert(i, desired[i]);
+                }
+            }
+        }
+
+        // The largest set of shown effects that is already in the wanted order; only the others need to move.
+        private static HashSet<EffectItem> LongestInOrderRun(IList<EffectItem> items, Dictionary<EffectItem, int> desiredIndex)
+        {
+            int count = items.Count;
+            int[] tails = new int[count];
+            int[] previous = new int[count];
+            int length = 0;
+
+            for (int i = 0; i < count; i++)
+            {
+                int value = desiredIndex[items[i]];
+                int low = 0, high = length;
+                while (low < high)
+                {
+                    int mid = (low + high) / 2;
+                    if (desiredIndex[items[tails[mid]]] < value) low = mid + 1;
+                    else high = mid;
+                }
+
+                previous[i] = low > 0 ? tails[low - 1] : -1;
+                tails[low] = i;
+                if (low == length) length++;
+            }
+
+            HashSet<EffectItem> result = new();
+            for (int i = length > 0 ? tails[length - 1] : -1; i >= 0; i = previous[i]) result.Add(items[i]);
+            return result;
         }
     }
 
@@ -258,11 +317,7 @@ namespace ShareX.ImageEditor.Presentation.Controls
 
     public partial class EffectBrowserPanel : UserControl
     {
-        private const string RecentHeaderHint = "Right-click an effect item to remove it from Recent.";
-        private const string FavoritesHeaderHint = "Right-click an effect item to add or remove it from Favorites.";
         private const int MaxRecentEffects = 10;
-        private const string SearchWatermarkFormat = "Search image effects... ({0})";
-        private static readonly FontFamily IconFontFamily = new("avares://ShareX.ImageEditor/Assets#lucide");
 
         private static readonly Dictionary<string, string> EffectAliases = new(StringComparer.OrdinalIgnoreCase)
         {
@@ -281,8 +336,10 @@ namespace ShareX.ImageEditor.Presentation.Controls
 
         public ObservableCollection<EffectCategory> Categories { get; } = new();
 
-        private readonly EffectCategory _recentCategory = new("Recent", headerHint: RecentHeaderHint);
-        private readonly EffectCategory _favoritesCategory = new("Favorites", headerHint: FavoritesHeaderHint);
+        private List<EffectCategory>? _defaultCategoryOrder;
+
+        private readonly EffectCategory _recentCategory = new(Strings.EffectBrowserPanel_Recent, headerHint: Strings.EffectBrowserPanel_RecentHint);
+        private readonly EffectCategory _favoritesCategory = new(Strings.EffectBrowserPanel_Favorites, headerHint: Strings.EffectBrowserPanel_FavoritesHint);
         private readonly Dictionary<string, EffectItem> _allEffectsById = new(StringComparer.OrdinalIgnoreCase);
         private readonly List<string> _recentEffectIds = new();
         private readonly HashSet<string> _favoriteEffectIds = new(StringComparer.OrdinalIgnoreCase);
@@ -355,12 +412,10 @@ namespace ShareX.ImageEditor.Presentation.Controls
 
             if (!string.IsNullOrWhiteSpace(effect.Icon))
             {
-                var iconBlock = new TextBlock
+                var iconBlock = new IconPresenter
                 {
-                    Text = effect.Icon,
-                    FontFamily = IconFontFamily,
-                    FontSize = 16,
-                    FontWeight = FontWeight.Normal
+                    Icon = effect.Icon,
+                    FontSize = 16
                 };
 
                 menuItem.Icon = iconBlock;
@@ -600,6 +655,29 @@ namespace ShareX.ImageEditor.Presentation.Controls
             {
                 category.Filter(searchText);
             }
+
+            OrderCategoriesByBestMatch(!string.IsNullOrWhiteSpace(searchText));
+        }
+
+        // While searching, the category with the best match comes first. Recent and favorites stay on top.
+        private void OrderCategoriesByBestMatch(bool searching)
+        {
+            _defaultCategoryOrder ??= Categories.ToList();
+
+            List<EffectCategory> order = searching
+                ? _defaultCategoryOrder.Where(IsPinnedCategory)
+                    .Concat(_defaultCategoryOrder.Where(category => !IsPinnedCategory(category)).OrderByDescending(category => category.BestScore))
+                    .ToList()
+                : _defaultCategoryOrder;
+
+            for (int i = 0; i < order.Count; i++)
+            {
+                int current = Categories.IndexOf(order[i]);
+                if (current >= 0 && current != i)
+                {
+                    Categories.Move(current, i);
+                }
+            }
         }
 
         private void UpdateSearchWatermark()
@@ -614,7 +692,7 @@ namespace ShareX.ImageEditor.Presentation.Controls
                 .Where(category => !IsPinnedCategory(category))
                 .Sum(category => category.AllEffects.Count);
 
-            searchBox.PlaceholderText = string.Format(SearchWatermarkFormat, totalEffectCount);
+            searchBox.PlaceholderText = string.Format(Strings.EffectBrowserPanel_SearchCount, totalEffectCount);
         }
 
         private void PersistRecentToOptions()
@@ -647,7 +725,7 @@ namespace ShareX.ImageEditor.Presentation.Controls
 
             foreach (ImageEffectCategory categoryEnum in Enum.GetValues<ImageEffectCategory>())
             {
-                var category = new EffectCategory(categoryEnum.ToString());
+                var category = new EffectCategory(EffectBrowserLocalization.GetCategoryName(categoryEnum));
                 AddCatalogDrivenEffects(category, categoryEnum);
                 AddEditorOperations(category, categoryEnum);
                 Categories.Add(category);
@@ -659,7 +737,7 @@ namespace ShareX.ImageEditor.Presentation.Controls
             foreach (EditorOperationDefinition operation in EditorOperationCatalog.GetByCategory(targetCategory))
             {
                 category.AddEffect(
-                    operation.BrowserLabel,
+                    EffectBrowserLocalization.GetEffectBrowserLabel(operation.Id, operation.BrowserLabel),
                     operation.Icon,
                     operation.Description,
                     () => RaiseDialog(operation.Id),
@@ -678,7 +756,7 @@ namespace ShareX.ImageEditor.Presentation.Controls
                 }
 
                 category.AddEffect(
-                    definition.BrowserLabel,
+                    EffectBrowserLocalization.GetEffectBrowserLabel(definition.Id, definition.BrowserLabel),
                     definition.Icon,
                     definition.Description,
                     () => RaiseDialog(definition.Id),

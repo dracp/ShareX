@@ -79,7 +79,8 @@ public partial class BlurAnnotation : BaseEffectAnnotation
 
         using (var extendedImage = extendedSurface.Snapshot())
         using (var extendedBitmap = SKBitmap.FromImage(extendedImage))
-        using (var blurPaint = new SKPaint { ImageFilter = SKImageFilter.CreateBlur(blurSigma, blurSigma) })
+        using (var ownedImageFilter1 = SKImageFilter.CreateBlur(blurSigma, blurSigma))
+        using (var blurPaint = new SKPaint { ImageFilter = ownedImageFilter1 })
         {
             blurSurface.Canvas.DrawBitmap(extendedBitmap, 0, 0, blurPaint);
         }
@@ -106,6 +107,12 @@ public partial class BlurAnnotation : BaseEffectAnnotation
 
     internal override void UpdateEffectFromInteractionCache(SKBitmap source, SKBitmap cachedEffectBitmap)
     {
+        if (RotationAngle != 0)
+        {
+            UpdateEffectFromProcessedSource(source, cachedEffectBitmap);
+            return;
+        }
+
         UpdateEffectFromAlignedCache(source, cachedEffectBitmap);
     }
 
@@ -117,13 +124,20 @@ public partial class BlurAnnotation : BaseEffectAnnotation
     {
         if (source == null) return;
 
-        var rect = GetBounds();
-        int fullW = (int)rect.Width;
-        int fullH = (int)rect.Height;
-        if (fullW <= 0 || fullH <= 0) return;
+        if (RotationAngle != 0)
+        {
+            using var blurredSource = CreateBlurredSourceCache(source, Amount);
+            if (blurredSource == null) return;
 
-        // Convert annotation bounds to integer rect
-        var annotationRect = new SKRectI((int)rect.Left, (int)rect.Top, (int)rect.Right, (int)rect.Bottom);
+            UpdateEffectFromProcessedSource(source, blurredSource);
+            return;
+        }
+
+        // Cover every image pixel the annotation touches
+        var annotationRect = GetEffectPixelBounds();
+        int fullW = annotationRect.Width;
+        int fullH = annotationRect.Height;
+        if (fullW <= 0 || fullH <= 0) return;
 
         // Find intersection with source image bounds
         var validRect = annotationRect;
@@ -136,8 +150,7 @@ public partial class BlurAnnotation : BaseEffectAnnotation
         // If no valid intersection, return empty bitmap
         if (validRect.Width <= 0 || validRect.Height <= 0)
         {
-            EffectBitmap?.Dispose();
-            EffectBitmap = result;
+            SetEffectBitmap(result, annotationRect);
             return;
         }
 
@@ -159,8 +172,7 @@ public partial class BlurAnnotation : BaseEffectAnnotation
 
         if (actualPaddedRect.Width <= 0 || actualPaddedRect.Height <= 0)
         {
-            EffectBitmap?.Dispose();
-            EffectBitmap = result;
+            SetEffectBitmap(result, annotationRect);
             return;
         }
 
@@ -168,8 +180,7 @@ public partial class BlurAnnotation : BaseEffectAnnotation
         using var paddedCrop = new SKBitmap(actualPaddedRect.Width, actualPaddedRect.Height);
         if (!source.ExtractSubset(paddedCrop, actualPaddedRect))
         {
-            EffectBitmap?.Dispose();
-            EffectBitmap = result;
+            SetEffectBitmap(result, annotationRect);
             return;
         }
 
@@ -197,7 +208,8 @@ public partial class BlurAnnotation : BaseEffectAnnotation
         var blurCanvas = blurSurface.Canvas;
 
         using var blurPaint = new SKPaint();
-        blurPaint.ImageFilter = SKImageFilter.CreateBlur(blurSigma, blurSigma);
+        using var ownedImageFilter2 = SKImageFilter.CreateBlur(blurSigma, blurSigma);
+        blurPaint.ImageFilter = ownedImageFilter2;
         blurCanvas.DrawBitmap(extendedBitmap, 0, 0, blurPaint);
 
         // Step 3: Extract the valid region from blurred result
@@ -215,16 +227,14 @@ public partial class BlurAnnotation : BaseEffectAnnotation
 
         if (validInBlurred.Width <= 0 || validInBlurred.Height <= 0)
         {
-            EffectBitmap?.Dispose();
-            EffectBitmap = result;
+            SetEffectBitmap(result, annotationRect);
             return;
         }
 
         using var blurredRegion = new SKBitmap(validInBlurred.Width, validInBlurred.Height);
         if (!blurredBitmap.ExtractSubset(blurredRegion, validInBlurred))
         {
-            EffectBitmap?.Dispose();
-            EffectBitmap = result;
+            SetEffectBitmap(result, annotationRect);
             return;
         }
 
@@ -238,7 +248,6 @@ public partial class BlurAnnotation : BaseEffectAnnotation
             resultCanvas.DrawBitmap(blurredRegion, drawX, drawY);
         }
 
-        EffectBitmap?.Dispose();
-        EffectBitmap = result;
+        SetEffectBitmap(result, annotationRect);
     }
 }

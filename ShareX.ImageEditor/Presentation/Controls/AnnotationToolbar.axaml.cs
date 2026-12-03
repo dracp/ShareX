@@ -25,34 +25,55 @@
 
 using Avalonia;
 using Avalonia.Controls;
+using Avalonia.Controls.Primitives;
 using Avalonia.Input;
 using Avalonia.Interactivity;
 using Avalonia.Markup.Xaml;
 using Avalonia.Media;
-using Avalonia.Platform;
 using Avalonia.Threading;
 using Avalonia.VisualTree;
 using ShareX.ImageEditor.Core.Abstractions;
 using ShareX.ImageEditor.Core.Annotations;
-using ShareX.ImageEditor.Presentation.Theming;
 using ShareX.ImageEditor.Presentation.ViewModels;
-using ShareX.ImageEditor.Presentation.Views;
+using System.ComponentModel;
 
 namespace ShareX.ImageEditor.Presentation.Controls;
 
 public partial class AnnotationToolbar : UserControl
 {
-    private const double AccentForegroundDarkSwitchRatio = 1.75;
-
     public static readonly StyledProperty<bool> ShowEditingActionsProperty =
         AvaloniaProperty.Register<AnnotationToolbar, bool>(nameof(ShowEditingActions), true);
 
-    public static readonly StyledProperty<bool> ShowTrailingActionsProperty =
-        AvaloniaProperty.Register<AnnotationToolbar, bool>(nameof(ShowTrailingActions), true);
+    public static readonly StyledProperty<bool> ShowToolOptionsProperty =
+        AvaloniaProperty.Register<AnnotationToolbar, bool>(nameof(ShowToolOptions), true);
 
-    private readonly SolidColorBrush? _activeBrush;
-    private readonly SolidColorBrush? _activeForegroundBrush;
-    private IPlatformSettings? _platformSettings;
+    public static readonly StyledProperty<Thickness> MainToolbarBorderThicknessProperty =
+        AvaloniaProperty.Register<AnnotationToolbar, Thickness>(nameof(MainToolbarBorderThickness), new Thickness(1));
+
+    public static readonly StyledProperty<CornerRadius> MainToolbarCornerRadiusProperty =
+        AvaloniaProperty.Register<AnnotationToolbar, CornerRadius>(nameof(MainToolbarCornerRadius), new CornerRadius(0, 0, 4, 4));
+
+    public static readonly StyledProperty<bool> IsCompactProperty =
+        AvaloniaProperty.Register<AnnotationToolbar, bool>(nameof(IsCompact));
+
+    public static readonly StyledProperty<bool> InlineToolOptionsProperty =
+        AvaloniaProperty.Register<AnnotationToolbar, bool>(nameof(InlineToolOptions));
+
+    private IAnnotationToolbarAdapter? _toolbarAdapter;
+    private ContentControl _mainToolbarLeadingContentHost = null!;
+    // Room the single row needs beyond its contents: the separator before the tool options and the toolbar padding.
+    private const double InlineToolOptionsExtraWidth = 12;
+    // Moving back to a single row needs this much spare room, so a toolbar right at the limit does not flip back and forth.
+    private const double InlineToolOptionsHysteresis = 8;
+
+    private readonly StackPanel _mainToolbarRow;
+    private readonly Panel _inlineToolOptionsArea;
+    private readonly ContentControl _inlineToolOptionsHost;
+    private readonly ScrollViewer _toolOptionsScrollViewer;
+    private readonly Control _toolOptionsPanel;
+    private readonly ContentControl _toolOptionsOverflowHost;
+    private readonly Popup _toolOptionsOverflowPopup;
+    private bool _inlineToolOptionsFit = true;
 
     public event EventHandler<IBrush>? ColorChanged;
     public event EventHandler<IBrush>? FillColorChanged;
@@ -69,15 +90,27 @@ public partial class AnnotationToolbar : UserControl
     public event EventHandler<bool>? TextBoldChanged;
     public event EventHandler<bool>? TextItalicChanged;
     public event EventHandler<bool>? ShadowChanged;
+    public event EventHandler? ShadowSettingsChanged;
+    public event EventHandler<bool>? ArrowRoundedCornersChanged;
+    public event EventHandler<bool>? FreehandArrowChanged;
     public event EventHandler<bool>? SpeechBalloonTailChanged;
+    public event EventHandler<bool>? SpeechBalloonAutoSizeChanged;
+    public event EventHandler<bool>? EffectEllipseChanged;
     public event EventHandler<Control>? FavoriteEffectsMenuRequested;
 
     public AnnotationToolbar()
     {
         InitializeComponent();
-        _activeBrush = Resources["AnnotationToolbarActiveBrush"] as SolidColorBrush;
-        _activeForegroundBrush = Resources["AnnotationToolbarActiveForegroundBrush"] as SolidColorBrush;
+        _mainToolbarLeadingContentHost = this.FindControl<ContentControl>("MainToolbarLeadingContentHost")!;
+        _mainToolbarRow = this.FindControl<StackPanel>("MainToolbarRow")!;
+        _inlineToolOptionsArea = this.FindControl<Panel>("InlineToolOptionsArea")!;
+        _inlineToolOptionsHost = this.FindControl<ContentControl>("InlineToolOptionsHost")!;
+        _toolOptionsScrollViewer = this.FindControl<ScrollViewer>("ToolOptionsScrollViewer")!;
+        _toolOptionsPanel = this.FindControl<StackPanel>("ToolOptionsPanel")!;
+        _toolOptionsOverflowHost = this.FindControl<ContentControl>("ToolOptionsOverflowHost")!;
+        _toolOptionsOverflowPopup = this.FindControl<Popup>("ToolOptionsOverflowPopup")!;
         WireCompatibilityEvents();
+        LayoutUpdated += OnLayoutUpdated;
         DataContextChanged += OnDataContextChanged;
         Loaded += OnLoaded;
         Unloaded += OnUnloaded;
@@ -89,10 +122,155 @@ public partial class AnnotationToolbar : UserControl
         set => SetValue(ShowEditingActionsProperty, value);
     }
 
-    public bool ShowTrailingActions
+    public bool ShowToolOptions
     {
-        get => GetValue(ShowTrailingActionsProperty);
-        set => SetValue(ShowTrailingActionsProperty, value);
+        get => GetValue(ShowToolOptionsProperty);
+        set => SetValue(ShowToolOptionsProperty, value);
+    }
+
+    public Thickness MainToolbarBorderThickness
+    {
+        get => GetValue(MainToolbarBorderThicknessProperty);
+        set => SetValue(MainToolbarBorderThicknessProperty, value);
+    }
+
+    public CornerRadius MainToolbarCornerRadius
+    {
+        get => GetValue(MainToolbarCornerRadiusProperty);
+        set => SetValue(MainToolbarCornerRadiusProperty, value);
+    }
+
+    /// <summary>
+    /// Uses the dense layout of the ShareX 21 region capture toolbar:
+    /// small flat buttons, square corners and tight spacing.
+    /// </summary>
+    public bool IsCompact
+    {
+        get => GetValue(IsCompactProperty);
+        set => SetValue(IsCompactProperty, value);
+    }
+
+    /// <summary>
+    /// Shows the tool options at the end of the main toolbar row instead of in a second row below it,
+    /// like the single toolbar strip of the ShareX 21 image editor. When they do not fit, a button at the
+    /// end of the row opens them in a popup, so the toolbar stays one row high.
+    /// </summary>
+    public bool InlineToolOptions
+    {
+        get => GetValue(InlineToolOptionsProperty);
+        set => SetValue(InlineToolOptionsProperty, value);
+    }
+
+    public Control? MainToolbarLeadingContent
+    {
+        get => _mainToolbarLeadingContentHost.Content as Control;
+        set
+        {
+            _mainToolbarLeadingContentHost.Content = value;
+            _mainToolbarLeadingContentHost.IsVisible = value != null;
+        }
+    }
+
+    public void OpenFileMenu()
+    {
+        Button? fileButton = this.GetVisualDescendants()
+            .OfType<Button>()
+            .FirstOrDefault(button => button.DataContext is ToolbarCustomizationItemViewModel item && item.IsFileMenu);
+
+        if (fileButton?.Flyout is FlyoutBase flyout)
+        {
+            flyout.ShowAt(fileButton);
+        }
+    }
+
+    protected override void OnPropertyChanged(AvaloniaPropertyChangedEventArgs change)
+    {
+        base.OnPropertyChanged(change);
+
+        if (change.Property == IsCompactProperty)
+        {
+            PseudoClasses.Set(":compact", change.GetNewValue<bool>());
+        }
+        else if (change.Property == InlineToolOptionsProperty || change.Property == ShowToolOptionsProperty)
+        {
+            UpdateToolOptionsPlacement();
+        }
+    }
+
+    private void OnLayoutUpdated(object? sender, EventArgs e)
+    {
+        CheckInlineToolOptionsFit();
+    }
+
+    private void CheckInlineToolOptionsFit()
+    {
+        if (!InlineToolOptions || !ShowToolOptions)
+        {
+            return;
+        }
+
+        bool isInline = _inlineToolOptionsHost.Content == _toolOptionsPanel;
+        bool isInPopup = _toolOptionsOverflowHost.Content == _toolOptionsPanel;
+
+        // Without visible tool options there is nothing to measure, so keep the current placement.
+        if (DataContext is not IAnnotationToolbarAdapter { ShowToolOptionsSeparator: true } ||
+            (!isInPopup && !_toolOptionsPanel.IsEffectivelyVisible))
+        {
+            return;
+        }
+
+        double available = double.IsFinite(MaxWidth) ? MaxWidth : (Parent as Control)?.Bounds.Width ?? double.PositiveInfinity;
+        if (!double.IsFinite(available) || available <= 0)
+        {
+            return;
+        }
+
+        // A closed popup does not lay out its content, so measure the options here to get their width.
+        if (isInPopup && !_toolOptionsPanel.IsAttachedToVisualTree())
+        {
+            _toolOptionsPanel.Measure(Size.Infinity);
+        }
+
+        // The main row measures its contents at full width inside its scroll viewer, so these are the natural widths
+        // wherever the tool options currently are.
+        double mainRowWidth = _mainToolbarRow.DesiredSize.Width - (isInline ? _inlineToolOptionsArea.DesiredSize.Width : 0);
+        double needed = mainRowWidth + _toolOptionsPanel.DesiredSize.Width + InlineToolOptionsExtraWidth;
+        bool fits = isInline ? needed <= available : needed + InlineToolOptionsHysteresis <= available;
+
+        if (fits != _inlineToolOptionsFit)
+        {
+            _inlineToolOptionsFit = fits;
+            // Moving the panel during a layout pass would start another one, so do it afterwards.
+            Dispatcher.UIThread.Post(UpdateToolOptionsPlacement);
+        }
+    }
+
+    private void UpdateToolOptionsPlacement()
+    {
+        bool inline = InlineToolOptions && ShowToolOptions && _inlineToolOptionsFit;
+        bool overflow = InlineToolOptions && ShowToolOptions && !_inlineToolOptionsFit;
+        PseudoClasses.Set(":inline-options", inline);
+        PseudoClasses.Set(":overflow-options", overflow);
+
+        if (!overflow)
+        {
+            _toolOptionsOverflowPopup.IsOpen = false;
+        }
+
+        // The same panel moves between its hosts, so its named pickers and their event wiring stay as they are.
+        ContentControl target = inline ? _inlineToolOptionsHost : overflow ? _toolOptionsOverflowHost : _toolOptionsScrollViewer;
+        if (target.Content != _toolOptionsPanel)
+        {
+            _inlineToolOptionsHost.Content = null;
+            _toolOptionsOverflowHost.Content = null;
+            _toolOptionsScrollViewer.Content = null;
+            target.Content = _toolOptionsPanel;
+        }
+    }
+
+    private void OnToolOptionsOverflowClick(object? sender, RoutedEventArgs e)
+    {
+        _toolOptionsOverflowPopup.IsOpen = !_toolOptionsOverflowPopup.IsOpen;
     }
 
     private void InitializeComponent()
@@ -165,66 +343,56 @@ public partial class AnnotationToolbar : UserControl
 
     private void OnLoaded(object? sender, RoutedEventArgs e)
     {
-        ThemeManager.ThemeChanged += OnThemeChanged;
-        RefreshPlatformColorTracking();
+        SetToolbarAdapter(DataContext as IAnnotationToolbarAdapter);
     }
 
     private void OnUnloaded(object? sender, RoutedEventArgs e)
     {
-        ThemeManager.ThemeChanged -= OnThemeChanged;
-        SetPlatformSettings(null);
+        SetToolbarAdapter(null);
     }
 
     private void OnDataContextChanged(object? sender, EventArgs e)
     {
-        if (IsLoaded)
-        {
-            RefreshPlatformColorTracking();
-        }
+        SetToolbarAdapter(DataContext as IAnnotationToolbarAdapter);
     }
 
-    private void OnThemeChanged(object? sender, Avalonia.Styling.ThemeVariant theme)
+    private void SetToolbarAdapter(IAnnotationToolbarAdapter? toolbarAdapter)
     {
-        Dispatcher.UIThread.Post(() => UpdateAccentBrushes());
-    }
-
-    public void RefreshAccentBrushes()
-    {
-        UpdateAccentBrushes(_platformSettings?.GetColorValues());
-    }
-
-    private void RefreshPlatformColorTracking()
-    {
-        SetPlatformSettings(ShouldUseSystemAccentColor()
-            ? this.GetPlatformSettings() ?? Application.Current?.PlatformSettings
-            : null);
-
-        UpdateAccentBrushes(_platformSettings?.GetColorValues());
-    }
-
-    private void SetPlatformSettings(IPlatformSettings? platformSettings)
-    {
-        if (ReferenceEquals(_platformSettings, platformSettings))
+        if (ReferenceEquals(_toolbarAdapter, toolbarAdapter))
         {
             return;
         }
 
-        if (_platformSettings != null)
+        if (_toolbarAdapter != null)
         {
-            _platformSettings.ColorValuesChanged -= OnPlatformColorValuesChanged;
+            _toolbarAdapter.PropertyChanged -= OnToolbarAdapterPropertyChanged;
         }
 
-        _platformSettings = platformSettings;
+        _toolbarAdapter = toolbarAdapter;
 
-        if (_platformSettings != null)
+        if (_toolbarAdapter != null)
         {
-            _platformSettings.ColorValuesChanged += OnPlatformColorValuesChanged;
+            _toolbarAdapter.PropertyChanged += OnToolbarAdapterPropertyChanged;
         }
     }
 
-    private void OnPlatformColorValuesChanged(object? sender, PlatformColorValues colorValues)
+    private void OnToolbarAdapterPropertyChanged(object? sender, PropertyChangedEventArgs e)
     {
-        Dispatcher.UIThread.Post(() => UpdateAccentBrushes(colorValues));
+        // A different tool or option can change how wide the options are, and options in a closed popup
+        // do not cause a layout pass that would check again.
+        if (_toolOptionsOverflowHost.Content == _toolOptionsPanel)
+        {
+            Dispatcher.UIThread.Post(CheckInlineToolOptionsFit);
+        }
+
+        if (e.PropertyName is nameof(IAnnotationToolbarAdapter.ShadowColorBrush)
+            or nameof(IAnnotationToolbarAdapter.ShadowBlurRadius)
+            or nameof(IAnnotationToolbarAdapter.ShadowOpacity)
+            or nameof(IAnnotationToolbarAdapter.ShadowOffsetX)
+            or nameof(IAnnotationToolbarAdapter.ShadowOffsetY))
+        {
+            ShadowSettingsChanged?.Invoke(this, EventArgs.Empty);
+        }
     }
 
     private void OnSelectToolClick(object? sender, RoutedEventArgs e)
@@ -232,6 +400,16 @@ public partial class AnnotationToolbar : UserControl
         if (sender is Button { Tag: EditorTool tool } && DataContext is IAnnotationToolbarAdapter toolbar)
         {
             toolbar.SelectTool(tool);
+        }
+    }
+
+    private void OnToolbarItemClick(object? sender, RoutedEventArgs e)
+    {
+        if (sender is Button { Tag: ToolbarCustomizationItemViewModel item } &&
+            DataContext is EditorToolbarAdapter toolbar)
+        {
+            toolbar.ExecuteToolbarItem(item);
+            e.Handled = true;
         }
     }
 
@@ -267,9 +445,10 @@ public partial class AnnotationToolbar : UserControl
         }
     }
 
-    private void OnImageEffectsButtonPointerPressed(object? sender, PointerPressedEventArgs e)
+    private void OnToolbarItemPointerPressed(object? sender, PointerPressedEventArgs e)
     {
-        if (sender is not Control control)
+        if (sender is not Control { DataContext: ToolbarCustomizationItemViewModel item } control ||
+            item.Id != ToolbarCustomizationItemViewModel.ImageEffectsItemId)
         {
             return;
         }
@@ -282,16 +461,6 @@ public partial class AnnotationToolbar : UserControl
 
         FavoriteEffectsMenuRequested?.Invoke(this, control);
         e.Handled = true;
-    }
-
-    private void OnOpenOptionsClick(object? sender, RoutedEventArgs e)
-    {
-        if (DataContext is IAnnotationToolbarAdapter toolbar &&
-            toolbar.OpenOptionsPanelCommand.CanExecute(null))
-        {
-            toolbar.OpenOptionsPanelCommand.Execute(null);
-            e.Handled = true;
-        }
     }
 
     private void OnTextBoldClick(object? sender, RoutedEventArgs e)
@@ -321,6 +490,44 @@ public partial class AnnotationToolbar : UserControl
         }
     }
 
+    private void OnShadowPointerPressed(object? sender, PointerPressedEventArgs e)
+    {
+        if (sender is not Control control)
+        {
+            return;
+        }
+
+        PointerPointProperties properties = e.GetCurrentPoint(control).Properties;
+        if (!properties.IsRightButtonPressed)
+        {
+            return;
+        }
+
+        if (this.FindControl<Popup>("ShadowOptionsPopup") is Popup popup)
+        {
+            popup.IsOpen = true;
+            e.Handled = true;
+        }
+    }
+
+    private void OnArrowRoundedCornersClick(object? sender, RoutedEventArgs e)
+    {
+        if (DataContext is IAnnotationToolbarAdapter toolbar)
+        {
+            toolbar.ArrowRoundedCorners = !toolbar.ArrowRoundedCorners;
+            ArrowRoundedCornersChanged?.Invoke(this, toolbar.ArrowRoundedCorners);
+        }
+    }
+
+    private void OnFreehandArrowClick(object? sender, RoutedEventArgs e)
+    {
+        if (DataContext is IAnnotationToolbarAdapter toolbar)
+        {
+            toolbar.FreehandArrow = !toolbar.FreehandArrow;
+            FreehandArrowChanged?.Invoke(this, toolbar.FreehandArrow);
+        }
+    }
+
     private void OnSpeechBalloonTailClick(object? sender, RoutedEventArgs e)
     {
         if (DataContext is IAnnotationToolbarAdapter toolbar)
@@ -330,164 +537,22 @@ public partial class AnnotationToolbar : UserControl
         }
     }
 
-    private void UpdateAccentBrushes(PlatformColorValues? colorValues = null)
+    private void OnSpeechBalloonAutoSizeClick(object? sender, RoutedEventArgs e)
     {
-        if (_activeBrush == null || _activeForegroundBrush == null)
+        if (DataContext is IAnnotationToolbarAdapter toolbar)
         {
-            return;
+            toolbar.SpeechBalloonAutoSize = !toolbar.SpeechBalloonAutoSize;
+            SpeechBalloonAutoSizeChanged?.Invoke(this, toolbar.SpeechBalloonAutoSize);
         }
+    }
 
-        Color accentColor = ResolveAccentColor(colorValues);
-        if (accentColor.A == 0)
+    private void OnEffectEllipseClick(object? sender, RoutedEventArgs e)
+    {
+        if (DataContext is IAnnotationToolbarAdapter toolbar)
         {
-            return;
+            toolbar.EffectEllipse = !toolbar.EffectEllipse;
+            EffectEllipseChanged?.Invoke(this, toolbar.EffectEllipse);
         }
-
-        _activeBrush.Color = accentColor;
-        _activeForegroundBrush.Color = GetAccentForegroundColor(accentColor);
     }
 
-    private Color ResolveAccentColor(PlatformColorValues? colorValues)
-    {
-        if (TryGetConfiguredAccentColor(out Color configuredAccentColor))
-        {
-            return configuredAccentColor;
-        }
-
-        Color accentColor = default;
-
-        if (ShouldUseSystemAccentColor())
-        {
-            accentColor = colorValues?.AccentColor1 ?? default;
-            if (accentColor.A == 0 &&
-                Application.Current?.TryGetResource("SystemAccentColor", ActualThemeVariant, out object? resourceValue) == true)
-            {
-                accentColor = resourceValue switch
-                {
-                    Color color => color,
-                    SolidColorBrush brush => brush.Color,
-                    _ => default
-                };
-            }
-
-            if (accentColor.A != 0)
-            {
-                return accentColor;
-            }
-        }
-
-        if (TryGetResourceColor("ShareX.Color.Accent.Start", out Color resourceAccentColor))
-        {
-            return resourceAccentColor;
-        }
-
-        return accentColor;
-    }
-
-    private bool ShouldUseSystemAccentColor()
-    {
-        return GetOwnerViewModel()?.Options.UseSystemAccentColor ?? true;
-    }
-
-    private bool TryGetConfiguredAccentColor(out Color accentColor)
-    {
-        if (!ShouldUseSystemAccentColor() &&
-            GetOwnerViewModel() is MainViewModel { Options.AccentColorHex: var accentColorHex } &&
-            Color.TryParse(accentColorHex, out accentColor) &&
-            accentColor.A != 0)
-        {
-            return true;
-        }
-
-        accentColor = default;
-        return false;
-    }
-
-    private MainViewModel? GetOwnerViewModel()
-    {
-        return this.FindAncestorOfType<EditorView>()?.DataContext as MainViewModel;
-    }
-
-    private bool TryGetResourceColor(string resourceKey, out Color color)
-    {
-        if (TryGetResource(resourceKey, ActualThemeVariant, out object? resourceValue))
-        {
-            switch (resourceValue)
-            {
-                case Color resourceColor when resourceColor.A != 0:
-                    color = resourceColor;
-                    return true;
-                case SolidColorBrush brush when brush.Color.A != 0:
-                    color = brush.Color;
-                    return true;
-            }
-        }
-
-        color = default;
-        return false;
-    }
-
-    private Color GetAccentForegroundColor(Color accentColor)
-    {
-        Color lightForeground = GetThemeColor(
-            ThemeManager.ShareXDark,
-            "ShareX.Color.Text",
-            Color.Parse("#D8DADB"));
-
-        Color darkForeground = GetThemeColor(
-            ThemeManager.ShareXLight,
-            "ShareX.Color.Text",
-            Color.Parse("#4E4E4E"));
-
-        double lightContrast = GetContrastRatio(lightForeground, accentColor);
-        double darkContrast = GetContrastRatio(darkForeground, accentColor);
-
-        return darkContrast >= lightContrast * AccentForegroundDarkSwitchRatio
-            ? darkForeground
-            : lightForeground;
-    }
-
-    private Color GetThemeColor(Avalonia.Styling.ThemeVariant theme, string resourceKey, Color fallback)
-    {
-        if (!Resources.TryGetResource(resourceKey, theme, out object? resourceValue))
-        {
-            return fallback;
-        }
-
-        return resourceValue switch
-        {
-            Color color => color,
-            SolidColorBrush brush => brush.Color,
-            _ => fallback
-        };
-    }
-
-    private static double GetContrastRatio(Color firstColor, Color secondColor)
-    {
-        double firstLuminance = GetRelativeLuminance(firstColor);
-        double secondLuminance = GetRelativeLuminance(secondColor);
-
-        double lighter = Math.Max(firstLuminance, secondLuminance);
-        double darker = Math.Min(firstLuminance, secondLuminance);
-
-        return (lighter + 0.05) / (darker + 0.05);
-    }
-
-    private static double GetRelativeLuminance(Color color)
-    {
-        double red = LinearizeColorChannel(color.R);
-        double green = LinearizeColorChannel(color.G);
-        double blue = LinearizeColorChannel(color.B);
-
-        return (0.2126 * red) + (0.7152 * green) + (0.0722 * blue);
-    }
-
-    private static double LinearizeColorChannel(byte channel)
-    {
-        double normalized = channel / 255.0;
-
-        return normalized <= 0.03928
-            ? normalized / 12.92
-            : Math.Pow((normalized + 0.055) / 1.055, 2.4);
-    }
 }

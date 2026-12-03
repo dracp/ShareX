@@ -1,4 +1,4 @@
-﻿#region License Information (GPL v3)
+#region License Information (GPL v3)
 
 /*
     ShareX - A program that allows you to take screenshots and share any file type
@@ -26,11 +26,9 @@
 using Avalonia.Media;
 using CommunityToolkit.Mvvm.ComponentModel;
 using ShareX.ImageEditor.Core.Annotations;
-using ShareX.ImageEditor.Hosting;
-using ShareX.ImageEditor.Presentation.Theming;
-using System;
-using System.Collections.Generic;
-using System.Linq;
+using ShareX.ImageEditor.Integration;
+using ShareX.ImageEditor.Localization;
+using ShareX.ImageEditor.Presentation.Helpers;
 using System.Reflection;
 
 namespace ShareX.ImageEditor.Presentation.ViewModels
@@ -123,6 +121,9 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
                 case EditorTool.Text:
                     Options.TextBorderColor = color;
                     break;
+                case EditorTool.Magnify:
+                    Options.MagnifierBorderColor = color;
+                    break;
                 default:
                     Options.BorderColor = color;
                     break;
@@ -146,11 +147,16 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
             {
                 Options.TextThickness = value;
             }
+            else if (ActiveTool == EditorTool.Magnify)
+            {
+                Options.MagnifierThickness = value;
+            }
             else if (ActiveTool == EditorTool.Select && SelectedAnnotation != null)
             {
                 if (SelectedAnnotation is NumberAnnotation) Options.StepThickness = value;
                 else if (SelectedAnnotation is SpeechBalloonAnnotation) Options.SpeechBalloonThickness = value;
                 else if (SelectedAnnotation is TextAnnotation) Options.TextThickness = value;
+                else if (SelectedAnnotation is MagnifyAnnotation) Options.MagnifierThickness = value;
                 else if (SelectedAnnotation is SmartEraserAnnotation) return;
                 else Options.Thickness = value;
             }
@@ -436,16 +442,15 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
                 return;
             }
 
-            bool supportsBorderStyle = ActiveTool is EditorTool.Rectangle or EditorTool.Ellipse or EditorTool.Line or EditorTool.Freehand;
+            EditorTool tool = ActiveTool == EditorTool.Select && SelectedAnnotation != null ? SelectedAnnotation.ToolType : ActiveTool;
 
-            if (ActiveTool == EditorTool.Select && SelectedAnnotation != null)
-            {
-                supportsBorderStyle = SelectedAnnotation.ToolType is EditorTool.Rectangle or EditorTool.Ellipse or EditorTool.Line or EditorTool.Freehand;
-            }
-
-            if (supportsBorderStyle)
+            if (tool is EditorTool.Rectangle or EditorTool.Ellipse or EditorTool.Line or EditorTool.Freehand)
             {
                 Options.BorderStyle = normalizedBorderStyle;
+            }
+            else if (tool == EditorTool.Magnify)
+            {
+                Options.MagnifierBorderStyle = normalizedBorderStyle;
             }
         }
 
@@ -625,6 +630,30 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
         }
 
         [ObservableProperty]
+        private bool _effectEllipse;
+
+        partial void OnEffectEllipseChanged(bool value)
+        {
+            bool isMagnify = ActiveTool == EditorTool.Magnify;
+            bool isSpotlight = ActiveTool == EditorTool.Spotlight;
+
+            if (ActiveTool == EditorTool.Select && SelectedAnnotation != null)
+            {
+                isMagnify = SelectedAnnotation is MagnifyAnnotation;
+                isSpotlight = SelectedAnnotation is SpotlightAnnotation;
+            }
+
+            if (isMagnify)
+            {
+                Options.MagnifierEllipse = value;
+            }
+            else if (isSpotlight)
+            {
+                Options.SpotlightEllipse = value;
+            }
+        }
+
+        [ObservableProperty]
         private bool _shadowEnabled = true;
 
         partial void OnShadowEnabledChanged(bool value)
@@ -633,20 +662,152 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
         }
 
         [ObservableProperty]
+        private string _shadowColor = Annotation.DefaultShadowColorHex;
+
+        public IBrush ShadowColorBrush
+        {
+            get => new SolidColorBrush(Color.Parse(ShadowColor));
+            set
+            {
+                if (value is SolidColorBrush solidBrush)
+                {
+                    ShadowColor = $"#{solidBrush.Color.A:X2}{solidBrush.Color.R:X2}{solidBrush.Color.G:X2}{solidBrush.Color.B:X2}";
+                }
+            }
+        }
+
+        public Color ShadowColorValue
+        {
+            get => Color.Parse(ShadowColor);
+            set => ShadowColor = $"#{value.A:X2}{value.R:X2}{value.G:X2}{value.B:X2}";
+        }
+
+        partial void OnShadowColorChanged(string value)
+        {
+            OnPropertyChanged(nameof(ShadowColorBrush));
+            OnPropertyChanged(nameof(ShadowColorValue));
+
+            if (Color.TryParse(value, out Color color))
+            {
+                Options.ShadowColor = color;
+            }
+        }
+
+        [ObservableProperty]
+        private double _shadowBlurRadius = Annotation.DefaultShadowBlurRadius;
+
+        partial void OnShadowBlurRadiusChanged(double value)
+        {
+            double clamped = Math.Max(0, value);
+            if (Math.Abs(clamped - value) > double.Epsilon)
+            {
+                ShadowBlurRadius = clamped;
+                return;
+            }
+
+            Options.ShadowBlurRadius = clamped;
+        }
+
+        [ObservableProperty]
+        private double _shadowOpacity = Annotation.DefaultShadowOpacity;
+
+        partial void OnShadowOpacityChanged(double value)
+        {
+            double clamped = Math.Clamp(value, 0, 1);
+            if (Math.Abs(clamped - value) > double.Epsilon)
+            {
+                ShadowOpacity = clamped;
+                return;
+            }
+
+            Options.ShadowOpacity = clamped;
+        }
+
+        [ObservableProperty]
+        private double _shadowOffsetX = Annotation.DefaultShadowOffsetX;
+
+        partial void OnShadowOffsetXChanged(double value)
+        {
+            Options.ShadowOffsetX = value;
+        }
+
+        [ObservableProperty]
+        private double _shadowOffsetY = Annotation.DefaultShadowOffsetY;
+
+        partial void OnShadowOffsetYChanged(double value)
+        {
+            Options.ShadowOffsetY = value;
+        }
+
+        [ObservableProperty]
+        private bool _arrowRoundedCorners = true;
+
+        partial void OnArrowRoundedCornersChanged(bool value)
+        {
+            bool isArrow = ActiveTool == EditorTool.Arrow;
+
+            if (ActiveTool == EditorTool.Select && SelectedAnnotation != null)
+            {
+                isArrow = SelectedAnnotation is ArrowAnnotation;
+            }
+
+            if (isArrow)
+            {
+                Options.ArrowRoundedCorners = value;
+            }
+        }
+
+        [ObservableProperty]
+        private bool _freehandArrow;
+
+        partial void OnFreehandArrowChanged(bool value)
+        {
+            bool isFreehand = ActiveTool == EditorTool.Freehand;
+
+            if (ActiveTool == EditorTool.Select && SelectedAnnotation != null)
+            {
+                isFreehand = SelectedAnnotation is FreehandAnnotation;
+            }
+
+            if (isFreehand)
+            {
+                Options.FreehandArrow = value;
+            }
+        }
+
+        [ObservableProperty]
         private bool _speechBalloonTail = true;
 
         partial void OnSpeechBalloonTailChanged(bool value)
         {
             bool appliesToSpeechBalloon = ActiveTool == EditorTool.SpeechBalloon;
+            bool appliesToStep = ActiveTool == EditorTool.Step;
 
-            if (ActiveTool == EditorTool.Select && SelectedAnnotation is SpeechBalloonAnnotation)
+            if (ActiveTool == EditorTool.Select)
             {
-                appliesToSpeechBalloon = true;
+                appliesToSpeechBalloon = SelectedAnnotation is SpeechBalloonAnnotation;
+                appliesToStep = SelectedAnnotation is NumberAnnotation;
             }
 
             if (appliesToSpeechBalloon)
             {
                 Options.SpeechBalloonTail = value;
+            }
+            else if (appliesToStep)
+            {
+                Options.StepTail = value;
+            }
+        }
+
+        [ObservableProperty]
+        private bool _speechBalloonAutoSize;
+
+        partial void OnSpeechBalloonAutoSizeChanged(bool value)
+        {
+            if (ActiveTool == EditorTool.SpeechBalloon ||
+                (ActiveTool == EditorTool.Select && SelectedAnnotation is SpeechBalloonAnnotation))
+            {
+                Options.SpeechBalloonAutoSize = value;
             }
         }
 
@@ -709,10 +870,10 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
         {
             EditorTool.Select => _selectedAnnotation != null && _selectedAnnotation.ToolType switch
             {
-                EditorTool.Rectangle or EditorTool.Ellipse or EditorTool.Line or EditorTool.Arrow or EditorTool.Freehand or EditorTool.SpeechBalloon or EditorTool.Text or EditorTool.Step => true,
+                EditorTool.Rectangle or EditorTool.Ellipse or EditorTool.Line or EditorTool.Arrow or EditorTool.Freehand or EditorTool.SpeechBalloon or EditorTool.Text or EditorTool.Step or EditorTool.Magnify => true,
                 _ => false
             },
-            EditorTool.Rectangle or EditorTool.Ellipse or EditorTool.Line or EditorTool.Arrow or EditorTool.Freehand or EditorTool.SpeechBalloon or EditorTool.Text or EditorTool.Step => true,
+            EditorTool.Rectangle or EditorTool.Ellipse or EditorTool.Line or EditorTool.Arrow or EditorTool.Freehand or EditorTool.SpeechBalloon or EditorTool.Text or EditorTool.Step or EditorTool.Magnify => true,
             _ => false
         };
 
@@ -741,11 +902,11 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
         public bool ShowThickness => ActiveTool switch
         {
             EditorTool.Rectangle or EditorTool.Ellipse or EditorTool.Line or EditorTool.Arrow
-                or EditorTool.Freehand or EditorTool.SpeechBalloon or EditorTool.Step or EditorTool.Text => true,
+                or EditorTool.Freehand or EditorTool.SpeechBalloon or EditorTool.Step or EditorTool.Text or EditorTool.Magnify => true,
             EditorTool.Select => _selectedAnnotation != null && _selectedAnnotation.ToolType switch
             {
                 EditorTool.Rectangle or EditorTool.Ellipse or EditorTool.Line or EditorTool.Arrow
-                    or EditorTool.Freehand or EditorTool.SpeechBalloon or EditorTool.Step or EditorTool.Text => true,
+                    or EditorTool.Freehand or EditorTool.SpeechBalloon or EditorTool.Step or EditorTool.Text or EditorTool.Magnify => true,
                 _ => false
             },
             _ => false
@@ -790,10 +951,10 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
 
         public bool ShowBorderStyle => ActiveTool switch
         {
-            EditorTool.Rectangle or EditorTool.Ellipse or EditorTool.Line or EditorTool.Freehand => true,
+            EditorTool.Rectangle or EditorTool.Ellipse or EditorTool.Line or EditorTool.Freehand or EditorTool.Magnify => true,
             EditorTool.Select => _selectedAnnotation != null && _selectedAnnotation.ToolType switch
             {
-                EditorTool.Rectangle or EditorTool.Ellipse or EditorTool.Line or EditorTool.Freehand => true,
+                EditorTool.Rectangle or EditorTool.Ellipse or EditorTool.Line or EditorTool.Freehand or EditorTool.Magnify => true,
                 _ => false
             },
             _ => false
@@ -842,6 +1003,13 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
             _ => false
         };
 
+        public bool ShowEffectEllipse => ActiveTool switch
+        {
+            EditorTool.Magnify or EditorTool.Spotlight => true,
+            EditorTool.Select => SelectedAnnotation is MagnifyAnnotation or SpotlightAnnotation,
+            _ => false
+        };
+
         public bool ShowShadow => ActiveTool switch
         {
             EditorTool.Rectangle or EditorTool.Ellipse or EditorTool.Line or EditorTool.Arrow
@@ -855,7 +1023,23 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
             _ => false
         };
 
+        public bool ShowArrowRoundedCorners => ShowArrowStyle;
+
+        public bool ShowFreehandArrow => ActiveTool switch
+        {
+            EditorTool.Freehand => true,
+            EditorTool.Select => _selectedAnnotation is FreehandAnnotation,
+            _ => false
+        };
+
         public bool ShowSpeechBalloonTail => ActiveTool switch
+        {
+            EditorTool.SpeechBalloon or EditorTool.Step => true,
+            EditorTool.Select => SelectedAnnotation is SpeechBalloonAnnotation or NumberAnnotation,
+            _ => false
+        };
+
+        public bool ShowSpeechBalloonAutoSize => ActiveTool switch
         {
             EditorTool.SpeechBalloon => true,
             EditorTool.Select => SelectedAnnotation is SpeechBalloonAnnotation,
@@ -894,7 +1078,7 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
                     tool = _selectedAnnotation.ToolType;
                 }
 
-                return EditorIcons.ForTool(tool);
+                return tool == EditorTool.Emoji ? _emojiToolIcon : EditorIcons.ForTool(tool);
             }
         }
 
@@ -913,27 +1097,28 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
 
                 return tool switch
                 {
-                    EditorTool.Select => "Select",
-                    EditorTool.Rectangle => "Rectangle",
-                    EditorTool.Ellipse => "Ellipse",
-                    EditorTool.Line => "Line",
-                    EditorTool.Arrow => "Arrow",
-                    EditorTool.Freehand => "Freehand",
-                    EditorTool.Text => "Text",
-                    EditorTool.Cursor => "Cursor",
-                    EditorTool.Emoji => "Emoji",
-                    EditorTool.SpeechBalloon => "Speech Balloon",
-                    EditorTool.Step => "Step",
-                    EditorTool.Blur => "Blur",
-                    EditorTool.Pixelate => "Pixelate",
-                    EditorTool.Magnify => "Magnify",
-                    EditorTool.Spotlight => "Spotlight",
-                    EditorTool.SmartEraser => "Smart Eraser",
-                    EditorTool.Highlight => "Highlight",
-                    EditorTool.Crop => "Crop",
-                    EditorTool.CutOut => "Cut Out",
-                    EditorTool.Image => "Image",
-                    _ => "Select"
+                    EditorTool.Select => Strings.ToolbarCustomizationItemViewModel_Select,
+                    EditorTool.Rectangle => Strings.ToolbarCustomizationItemViewModel_Rectangle,
+                    EditorTool.Ellipse => Strings.ToolbarCustomizationItemViewModel_Ellipse,
+                    EditorTool.Line => Strings.ToolbarCustomizationItemViewModel_Line,
+                    EditorTool.Arrow => Strings.ToolbarCustomizationItemViewModel_Arrow,
+                    EditorTool.Freehand => Strings.ToolbarCustomizationItemViewModel_Freehand,
+                    EditorTool.Text => Strings.ToolbarCustomizationItemViewModel_Text,
+                    EditorTool.Cursor => Strings.ToolbarCustomizationItemViewModel_Cursor,
+                    EditorTool.Emoji => Strings.ToolbarCustomizationItemViewModel_Emoji,
+                    EditorTool.SpeechBalloon => Strings.ToolbarCustomizationItemViewModel_SpeechBalloon,
+                    EditorTool.Step => Strings.ToolbarCustomizationItemViewModel_Step,
+                    EditorTool.Blur => Strings.ToolbarCustomizationItemViewModel_Blur,
+                    EditorTool.Pixelate => Strings.ToolbarCustomizationItemViewModel_Pixelate,
+                    EditorTool.Magnify => Strings.ToolbarCustomizationItemViewModel_Magnify,
+                    EditorTool.Spotlight => Strings.ToolbarCustomizationItemViewModel_Spotlight,
+                    EditorTool.SmartEraser => Strings.ToolbarCustomizationItemViewModel_SmartEraser,
+                    EditorTool.Highlight => Strings.ToolbarCustomizationItemViewModel_Highlight,
+                    EditorTool.Crop => Strings.ToolbarCustomizationItemViewModel_Crop,
+                    EditorTool.CutOut => Strings.ToolbarCustomizationItemViewModel_CutOut,
+                    EditorTool.Image => Strings.ToolbarCustomizationItemViewModel_Image,
+                    EditorTool.Clone => Strings.ToolbarCustomizationItemViewModel_Clone,
+                    _ => Strings.ToolbarCustomizationItemViewModel_Select
                 };
             }
         }
@@ -965,21 +1150,25 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
             OnPropertyChanged(nameof(ShowFontFamily));
             OnPropertyChanged(nameof(ShowBorderStyle));
             OnPropertyChanged(nameof(ShowArrowStyle));
+            OnPropertyChanged(nameof(ShowArrowRoundedCorners));
+            OnPropertyChanged(nameof(ShowFreehandArrow));
             OnPropertyChanged(nameof(ShowCursorType));
             OnPropertyChanged(nameof(ShowCornerRadius));
             OnPropertyChanged(nameof(ShowStrength));
             OnPropertyChanged(nameof(ShowSpotlightBlur));
+            OnPropertyChanged(nameof(ShowEffectEllipse));
             OnPropertyChanged(nameof(ShowTextStyle));
             OnPropertyChanged(nameof(ShowTextItalic));
             OnPropertyChanged(nameof(ShowShadow));
             OnPropertyChanged(nameof(ShowSpeechBalloonTail));
+            OnPropertyChanged(nameof(ShowSpeechBalloonAutoSize));
             OnPropertyChanged(nameof(ActiveToolIcon));
             OnPropertyChanged(nameof(ActiveToolName));
             OnPropertyChanged(nameof(EffectStrengthMaximum));
             OnPropertyChanged(nameof(ShowToolOptionsSeparator));
         }
 
-        public bool ShowToolOptionsSeparator => ShowBorderColor || ShowFillColor || ShowTextColor || ShowThickness || ShowFontSize || ShowStepStartNumber || ShowStepType || ShowTextHorizontalAlignment || ShowFontFamily || ShowBorderStyle || ShowArrowStyle || ShowCursorType || ShowCornerRadius || ShowStrength || ShowSpotlightBlur || ShowTextStyle || ShowShadow || ShowSpeechBalloonTail;
+        public bool ShowToolOptionsSeparator => ShowBorderColor || ShowFillColor || ShowTextColor || ShowThickness || ShowFontSize || ShowStepStartNumber || ShowStepType || ShowTextHorizontalAlignment || ShowFontFamily || ShowBorderStyle || ShowArrowStyle || ShowCursorType || ShowCornerRadius || ShowStrength || ShowSpotlightBlur || ShowEffectEllipse || ShowTextStyle || ShowShadow || ShowSpeechBalloonTail || ShowSpeechBalloonAutoSize;
 
         [ObservableProperty]
         private EditorTool _activeTool = EditorTool.Rectangle;
@@ -987,6 +1176,7 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
         partial void OnActiveToolChanged(EditorTool value)
         {
             RememberAnnotationToolIfEligible(value);
+            UpdateToolbarActiveStates();
 
             _isLoadingOptions = true;
             try
@@ -1060,6 +1250,12 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
             // Use a flag to suppress updates back to Options?
             // Actually, if we set the property to the value from Options, updating Options back to the same value is harmless.
 
+            ShadowColorValue = Options.ShadowColor;
+            ShadowBlurRadius = Options.ShadowBlurRadius;
+            ShadowOpacity = Options.ShadowOpacity;
+            ShadowOffsetX = Options.ShadowOffsetX;
+            ShadowOffsetY = Options.ShadowOffsetY;
+
             switch (tool)
             {
                 case EditorTool.Rectangle:
@@ -1081,6 +1277,7 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
                     ShadowEnabled = Options.Shadow;
                     SelectedBorderStyle = NormalizeBorderStyle(Options.BorderStyle);
                     FontSize = Options.TextFontSize;
+                    FreehandArrow = Options.FreehandArrow;
                     break;
                 case EditorTool.Arrow:
                     SelectedColorValue = Options.BorderColor;
@@ -1090,6 +1287,7 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
                     ShadowEnabled = Options.Shadow;
                     FontSize = Options.TextFontSize;
                     SelectedArrowStyle = NormalizeArrowStyle(Options.ArrowStyle);
+                    ArrowRoundedCorners = Options.ArrowRoundedCorners;
                     break;
                 case EditorTool.Cursor:
                     SelectedCursorType = NormalizeCursorType(Options.CursorType);
@@ -1113,6 +1311,7 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
                     CornerRadius = Options.CornerRadius;
                     ShadowEnabled = Options.Shadow;
                     SpeechBalloonTail = Options.SpeechBalloonTail;
+                    SpeechBalloonAutoSize = Options.SpeechBalloonAutoSize;
                     FontSize = Options.SpeechBalloonFontSize;
                     SelectedFontFamily = NormalizeFontFamily(Options.SpeechBalloonFontFamily);
                     SelectedTextHorizontalAlignment = NormalizeTextHorizontalAlignment(Options.SpeechBalloonTextHorizontalAlignment);
@@ -1125,6 +1324,7 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
                     TextColorValue = Options.StepTextColor;
                     StrokeWidth = Options.StepThickness;
                     ShadowEnabled = Options.Shadow;
+                    SpeechBalloonTail = Options.StepTail;
                     FontSize = Options.StepFontSize;
                     SelectedStepType = NormalizeStepType(Options.StepType);
                     TextBold = Options.StepTextBold;
@@ -1141,10 +1341,15 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
                     break;
                 case EditorTool.Magnify:
                     EffectStrength = Options.MagnifierStrength;
+                    EffectEllipse = Options.MagnifierEllipse;
+                    SelectedColorValue = Options.MagnifierBorderColor;
+                    StrokeWidth = Options.MagnifierThickness;
+                    SelectedBorderStyle = NormalizeBorderStyle(Options.MagnifierBorderStyle);
                     break;
                 case EditorTool.Spotlight:
                     EffectStrength = Options.SpotlightStrength;
                     SpotlightBlur = GetSpotlightBlurOption();
+                    EffectEllipse = Options.SpotlightEllipse;
                     break;
             }
         }
@@ -1157,6 +1362,7 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
                     .Select(fontFamily => fontFamily.Name)
                     .Where(fontFamily => !string.IsNullOrWhiteSpace(fontFamily))
                     .Distinct(StringComparer.OrdinalIgnoreCase)
+                    .Where(fontFamily => FontFamilyHelper.TryCreateFontFamily(fontFamily, out _))
                     .OrderBy(fontFamily => fontFamily, StringComparer.CurrentCultureIgnoreCase)
                     .ToArray();
 
@@ -1255,7 +1461,9 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
 
         private static string NormalizeFontFamily(string? fontFamily)
         {
-            return string.IsNullOrWhiteSpace(fontFamily) ? DefaultAnnotationFontFamily : fontFamily;
+            return !string.IsNullOrWhiteSpace(fontFamily) && FontFamilyHelper.TryCreateFontFamily(fontFamily, out _)
+                ? fontFamily
+                : DefaultAnnotationFontFamily;
         }
 
         private static ArrowStyle NormalizeArrowStyle(ArrowStyle arrowStyle)
@@ -1282,6 +1490,5 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
         {
             return Enum.IsDefined(stepType) ? stepType : StepType.Numeric;
         }
-
     }
 }

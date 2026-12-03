@@ -25,163 +25,128 @@
 
 using ShareX.HelpersLib;
 using ShareX.ScreenCaptureLib;
+using ShareX.ScreenCaptureLib.Presentation.RegionCapture;
+using SkiaSharp;
+using System;
 using System.Drawing;
-using System.Windows.Forms;
+using System.Threading.Tasks;
+using Bitmap = SkiaSharp.SKBitmap;
 
 namespace ShareX
 {
     public class CaptureRegion : CaptureBase
     {
-        protected static RegionCaptureType lastRegionCaptureType = RegionCaptureType.Default;
-
-        public RegionCaptureType RegionCaptureType { get; protected set; }
-
-        public CaptureRegion()
-        {
-        }
-
-        public CaptureRegion(RegionCaptureType regionCaptureType)
-        {
-            RegionCaptureType = regionCaptureType;
-        }
+        // Lets the region capture window disappear and the window's title bar finish fading to its active color, which
+        // Windows starts when the region capture window closes. Shorter waits failed on Windows 11 because the two white
+        // background captures differed.
+        private const int TransparentCaptureDelay = 300;
 
         protected override TaskMetadata Execute(TaskSettings taskSettings)
         {
-            switch (RegionCaptureType)
-            {
-                default:
-                case RegionCaptureType.Default:
-                    return ExecuteRegionCapture(taskSettings);
-                case RegionCaptureType.Light:
-                    return ExecuteRegionCaptureLight(taskSettings);
-                case RegionCaptureType.Transparent:
-                    return ExecuteRegionCaptureTransparent(taskSettings);
-            }
+            return null;
         }
 
-        protected TaskMetadata ExecuteRegionCapture(TaskSettings taskSettings)
+        protected override async Task<TaskMetadata> ExecuteAsync(TaskSettings taskSettings)
         {
-            RegionCaptureMode mode;
+            return await ExecuteRegionCaptureAvaloniaAsync(taskSettings);
+        }
 
-            if (taskSettings.AdvancedSettings.RegionCaptureDisableAnnotation)
-            {
-                mode = RegionCaptureMode.Default;
-            }
-            else
-            {
-                mode = RegionCaptureMode.Annotation;
-            }
-
-            Bitmap canvas;
+        protected async Task<TaskMetadata> ExecuteRegionCaptureAvaloniaAsync(TaskSettings taskSettings)
+        {
             Screenshot screenshot = TaskHelpers.GetScreenshot(taskSettings);
             screenshot.CaptureCursor = false;
 
-            if (taskSettings.CaptureSettings.SurfaceOptions.ActiveMonitorMode)
-            {
-                canvas = screenshot.CaptureActiveMonitor();
-            }
-            else
-            {
-                canvas = screenshot.CaptureFullscreen();
-            }
+            bool activeMonitorMode = taskSettings.CaptureSettings.RegionCaptureOptions.ActiveMonitorMode;
+            Rectangle screenBounds = activeMonitorMode
+                ? CaptureHelpers.GetActiveScreenBounds()
+                : CaptureHelpers.GetScreenBounds();
 
-            CursorData cursorData = null;
+            // The capture is already a new bitmap owned by this request, so it is handed over without a copy.
+            SKBitmap frozenScreenshot = activeMonitorMode
+                ? screenshot.CaptureActiveMonitor()
+                : screenshot.CaptureFullscreen();
+
+            SKBitmap cursorBitmap = null;
+            Point cursorPosition = Point.Empty;
 
             if (taskSettings.CaptureSettings.ShowCursor)
             {
-                cursorData = new CursorData();
+                CursorData cursorData = new CursorData();
+                if (cursorData.IsVisible)
+                {
+                    cursorBitmap = cursorData.ToBitmap(frozenScreenshot, screenBounds.Location);
+                    cursorPosition = new Point(
+                        cursorData.DrawPosition.X - screenBounds.X,
+                        cursorData.DrawPosition.Y - screenBounds.Y);
+                }
             }
 
-            using (RegionCaptureForm form = new RegionCaptureForm(mode, taskSettings.CaptureSettingsReference.SurfaceOptions, canvas))
+            AvaloniaRegionCaptureRequest request = new AvaloniaRegionCaptureRequest
             {
-                if (cursorData != null && cursorData.IsVisible)
-                {
-                    form.AddCursor(cursorData.ToBitmap(), form.PointToClient(cursorData.DrawPosition));
-                }
+                Screenshot = frozenScreenshot,
+                // Screen captures are opaque: WindowsImageInterop.Capture and HDR correction set alpha to 255.
+                ScreenshotIsOpaque = true,
+                ScreenBounds = screenBounds,
+                RegionCaptureOptions = taskSettings.CaptureSettingsReference.RegionCaptureOptions,
+                ImageEditorOptions = taskSettings.ToolsSettingsReference.ImageEditorOptions,
+                EnableAnnotations = !taskSettings.AdvancedSettings.RegionCaptureDisableAnnotation,
+                AllowMultipleRegions = true,
+                CursorBitmap = cursorBitmap,
+                CursorPosition = cursorPosition
+            };
 
-                form.ShowDialog();
-
-                Bitmap result = form.GetResultImage();
-
-                if (result != null)
-                {
-                    TaskMetadata metadata = new TaskMetadata(result);
-
-                    if (form.IsImageModified)
-                    {
-                        AllowAnnotation = false;
-                    }
-
-                    if (form.Result == RegionResult.Region)
-                    {
-                        WindowInfo windowInfo = form.GetWindowInfo();
-                        metadata.UpdateInfo(windowInfo);
-                    }
-
-                    lastRegionCaptureType = RegionCaptureType.Default;
-
-                    return metadata;
-                }
+            AvaloniaRegionCaptureResult result = await RegionCaptureIntegration.CaptureAsync(request);
+            if (result == null)
+            {
+                return null;
             }
 
-            return null;
+            using (result.Image)
+            {
+                Bitmap output = null;
+
+                if (result.WindowHandle != IntPtr.Zero && taskSettings.CaptureSettings.CaptureTransparent)
+                {
+                    output = await CaptureWindowTransparentAsync(taskSettings, result);
+                }
+
+                output ??= result.Image.Copy();
+                TaskMetadata metadata = new TaskMetadata(output);
+
+                if (result.ImageModified)
+                {
+                    AllowAnnotation = false;
+                }
+
+                if (result.WindowInfo != null)
+                {
+                    metadata.UpdateInfo(result.WindowInfo);
+                }
+
+                return metadata;
+            }
         }
 
-        protected TaskMetadata ExecuteRegionCaptureLight(TaskSettings taskSettings)
+        /// <summary>
+        /// When a detected window was captured whole, gives it the rounded corners and, with "Capture window with
+        /// shadow", the shadow that window capture has with "Capture window with transparency". The pixels inside the
+        /// window, annotations included, still come from the region capture. Returns null if that isn't possible.
+        /// </summary>
+        private static async Task<Bitmap> CaptureWindowTransparentAsync(TaskSettings taskSettings, AvaloniaRegionCaptureResult result)
         {
-            Bitmap canvas;
-            Screenshot screenshot = TaskHelpers.GetScreenshot(taskSettings);
+            await Task.Delay(TransparentCaptureDelay);
 
-            if (taskSettings.CaptureSettings.SurfaceOptions.ActiveMonitorMode)
+            try
             {
-                canvas = screenshot.CaptureActiveMonitor();
+                Screenshot screenshot = TaskHelpers.GetScreenshot(taskSettings);
+                screenshot.CaptureCursor = false;
+                return screenshot.CaptureWindowTransparent(result.WindowHandle, result.Image, result.ScreenRectangle);
             }
-            else
+            catch (Exception e)
             {
-                canvas = screenshot.CaptureFullscreen();
+                DebugHelper.WriteException(e, "Transparent window capture failed.");
+                return null;
             }
-
-            bool activeMonitorMode = taskSettings.CaptureSettings.SurfaceOptions.ActiveMonitorMode;
-
-            using (RegionCaptureLightForm rectangleLight = new RegionCaptureLightForm(canvas, activeMonitorMode))
-            {
-                if (rectangleLight.ShowDialog() == DialogResult.OK)
-                {
-                    Bitmap result = rectangleLight.GetAreaImage();
-
-                    if (result != null)
-                    {
-                        lastRegionCaptureType = RegionCaptureType.Light;
-
-                        return new TaskMetadata(result);
-                    }
-                }
-            }
-
-            return null;
-        }
-
-        protected TaskMetadata ExecuteRegionCaptureTransparent(TaskSettings taskSettings)
-        {
-            bool activeMonitorMode = taskSettings.CaptureSettings.SurfaceOptions.ActiveMonitorMode;
-
-            using (RegionCaptureLightForm rectangleTransparent = new RegionCaptureLightForm(null, activeMonitorMode))
-            {
-                if (rectangleTransparent.ShowDialog() == DialogResult.OK)
-                {
-                    Screenshot screenshot = TaskHelpers.GetScreenshot(taskSettings);
-                    Bitmap result = rectangleTransparent.GetAreaImage(screenshot);
-
-                    if (result != null)
-                    {
-                        lastRegionCaptureType = RegionCaptureType.Transparent;
-
-                        return new TaskMetadata(result);
-                    }
-                }
-            }
-
-            return null;
         }
     }
 }

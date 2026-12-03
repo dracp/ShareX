@@ -27,8 +27,6 @@ using Avalonia.Controls;
 using Avalonia.Media;
 using ShareX.ImageEditor.Core.Abstractions;
 using ShareX.ImageEditor.Core.Annotations;
-using ShareX.ImageEditor.Presentation.Controls;
-using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.Collections.Specialized;
 using System.ComponentModel;
@@ -39,7 +37,7 @@ namespace ShareX.ImageEditor.Presentation.ViewModels;
 /// <summary>
 /// Bridges <see cref="MainViewModel"/> to the core-facing toolbar contract.
 /// </summary>
-public sealed class EditorToolbarAdapter : IAnnotationToolbarAdapter
+public sealed class EditorToolbarAdapter : IAnnotationToolbarAdapter, IDisposable
 {
     private readonly MainViewModel _viewModel;
     private readonly ObservableCollection<MenuItem> _recentImageMenuItems = new();
@@ -58,6 +56,15 @@ public sealed class EditorToolbarAdapter : IAnnotationToolbarAdapter
         }
 
         SyncRecentImageMenuItems();
+    }
+
+    public void Dispose()
+    {
+        _viewModel.PropertyChanged -= OnViewModelPropertyChanged;
+        if (_viewModel.RecentImageFiles is INotifyCollectionChanged recentFiles)
+            recentFiles.CollectionChanged -= OnRecentImageFilesChanged;
+        PropertyChanged = null;
+        _recentImageMenuItems.Clear();
     }
 
     public ReadOnlyObservableCollection<MenuItem> RecentImageMenuItems { get; }
@@ -182,10 +189,64 @@ public sealed class EditorToolbarAdapter : IAnnotationToolbarAdapter
         set => _viewModel.ShadowEnabled = value;
     }
 
+    public IBrush ShadowColorBrush
+    {
+        get => _viewModel.ShadowColorBrush;
+        set => _viewModel.ShadowColorBrush = value;
+    }
+
+    public double ShadowBlurRadius
+    {
+        get => _viewModel.ShadowBlurRadius;
+        set => _viewModel.ShadowBlurRadius = value;
+    }
+
+    public double ShadowOpacity
+    {
+        get => _viewModel.ShadowOpacity;
+        set => _viewModel.ShadowOpacity = value;
+    }
+
+    public double ShadowOffsetX
+    {
+        get => _viewModel.ShadowOffsetX;
+        set => _viewModel.ShadowOffsetX = value;
+    }
+
+    public double ShadowOffsetY
+    {
+        get => _viewModel.ShadowOffsetY;
+        set => _viewModel.ShadowOffsetY = value;
+    }
+
+    public bool ArrowRoundedCorners
+    {
+        get => _viewModel.ArrowRoundedCorners;
+        set => _viewModel.ArrowRoundedCorners = value;
+    }
+
+    public bool FreehandArrow
+    {
+        get => _viewModel.FreehandArrow;
+        set => _viewModel.FreehandArrow = value;
+    }
+
     public bool SpeechBalloonTail
     {
         get => _viewModel.SpeechBalloonTail;
         set => _viewModel.SpeechBalloonTail = value;
+    }
+
+    public bool SpeechBalloonAutoSize
+    {
+        get => _viewModel.SpeechBalloonAutoSize;
+        set => _viewModel.SpeechBalloonAutoSize = value;
+    }
+
+    public bool EffectEllipse
+    {
+        get => _viewModel.EffectEllipse;
+        set => _viewModel.EffectEllipse = value;
     }
 
     public bool TextBold
@@ -244,7 +305,15 @@ public sealed class EditorToolbarAdapter : IAnnotationToolbarAdapter
 
     public bool ShowShadow => _viewModel.ShowShadow;
 
+    public bool ShowArrowRoundedCorners => _viewModel.ShowArrowRoundedCorners;
+
+    public bool ShowFreehandArrow => _viewModel.ShowFreehandArrow;
+
     public bool ShowSpeechBalloonTail => _viewModel.ShowSpeechBalloonTail;
+
+    public bool ShowSpeechBalloonAutoSize => _viewModel.ShowSpeechBalloonAutoSize;
+
+    public bool ShowEffectEllipse => _viewModel.ShowEffectEllipse;
 
     public bool ShowToolOptions => _viewModel.ShowToolOptionsSeparator;
 
@@ -285,9 +354,7 @@ public sealed class EditorToolbarAdapter : IAnnotationToolbarAdapter
         set => _viewModel.IsEffectsPanelOpen = value;
     }
 
-    public bool IsEffectsButtonActive =>
-        _viewModel.IsEffectsPanelOpen &&
-        _viewModel.EffectsPanelContent is not EditorOptionsPanel;
+    public bool IsEffectsButtonActive => _viewModel.IsEffectsPanelOpen;
 
     public double Zoom
     {
@@ -323,9 +390,10 @@ public sealed class EditorToolbarAdapter : IAnnotationToolbarAdapter
 
     public bool ShowFileMenu => _viewModel.ShowFileMenu;
 
-    public bool ShowOptionsButton => _viewModel.ShowOptionsButton;
-
     public ReadOnlyObservableCollection<string> RecentImageFiles => _viewModel.RecentImageFiles;
+
+    public ReadOnlyObservableCollection<ToolbarCustomizationItemViewModel> ToolbarItems => _viewModel.ToolbarItems;
+    public ReadOnlyObservableCollection<ToolbarCustomizationItemViewModel> VisibleToolbarItems => _viewModel.VisibleToolbarItems;
 
     public bool HasRecentImageFiles => _viewModel.HasRecentImageFiles;
 
@@ -333,15 +401,23 @@ public sealed class EditorToolbarAdapter : IAnnotationToolbarAdapter
 
     public ICommand OpenImageCommand => _viewModel.OpenImageCommand;
 
+    public bool CanCaptureRegion => _viewModel.CanCaptureRegion;
+
+    public bool CanCaptureFullscreen => _viewModel.CanCaptureFullscreen;
+
+    public ICommand NewFromScreenshotRegionCommand => _viewModel.NewFromScreenshotRegionCommand;
+
+    public ICommand NewFromScreenshotFullscreenCommand => _viewModel.NewFromScreenshotFullscreenCommand;
+
     public ICommand OpenRecentImageCommand => _viewModel.OpenRecentImageCommand;
 
     public ICommand SaveCommand => _viewModel.SaveCommand;
 
     public ICommand SaveAsCommand => _viewModel.SaveAsCommand;
 
-    public ICommand OpenOptionsPanelCommand => _viewModel.OpenOptionsPanelCommand;
-
     public ICommand ExitEditorCommand => _viewModel.ExitEditorCommand;
+
+    public void ExecuteToolbarItem(ToolbarCustomizationItemViewModel item) => _viewModel.ExecuteToolbarItem(item);
 
     private void OnRecentImageFilesChanged(object? sender, NotifyCollectionChangedEventArgs e)
     {
@@ -405,6 +481,9 @@ public sealed class EditorToolbarAdapter : IAnnotationToolbarAdapter
                 OnPropertyChanged(nameof(TextColor));
                 OnPropertyChanged(nameof(TextColorBrush));
                 break;
+            case nameof(MainViewModel.ShadowColor):
+                OnPropertyChanged(nameof(ShadowColorBrush));
+                break;
             case nameof(MainViewModel.HasSelectedAnnotation):
                 OnPropertyChanged(nameof(HasSelection));
                 break;
@@ -422,17 +501,11 @@ public sealed class EditorToolbarAdapter : IAnnotationToolbarAdapter
                 OnPropertyChanged(nameof(IsEffectsPanelOpen));
                 OnPropertyChanged(nameof(IsEffectsButtonActive));
                 break;
-            case nameof(MainViewModel.EffectsPanelContent):
-                OnPropertyChanged(nameof(IsEffectsButtonActive));
-                break;
             case nameof(MainViewModel.IsSettingsPanelOpen):
                 OnPropertyChanged(nameof(IsSettingsPanelOpen));
                 break;
             case nameof(MainViewModel.ShowFileMenu):
                 OnPropertyChanged(nameof(ShowFileMenu));
-                break;
-            case nameof(MainViewModel.ShowOptionsButton):
-                OnPropertyChanged(nameof(ShowOptionsButton));
                 break;
             case nameof(MainViewModel.HasRecentImageFiles):
                 OnPropertyChanged(nameof(HasRecentImageFiles));

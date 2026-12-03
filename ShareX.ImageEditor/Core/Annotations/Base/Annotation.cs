@@ -52,6 +52,10 @@ namespace ShareX.ImageEditor.Core.Annotations;
 public abstract class Annotation
 {
     public const string DefaultShadowColorHex = "#80000000";
+    public const double DefaultShadowBlurRadius = 4;
+    public const double DefaultShadowOpacity = 1;
+    public const double DefaultShadowOffsetX = 3;
+    public const double DefaultShadowOffsetY = 3;
 
     /// <summary>
     /// Functional category of this annotation type (Shapes, Effects, or Text).
@@ -92,6 +96,26 @@ public abstract class Annotation
     /// Shadow color (hex color string)
     /// </summary>
     public string ShadowColor { get; set; } = DefaultShadowColorHex;
+
+    /// <summary>
+    /// Shadow blur radius in pixels
+    /// </summary>
+    public double ShadowBlurRadius { get; set; } = DefaultShadowBlurRadius;
+
+    /// <summary>
+    /// Shadow opacity from 0 to 1
+    /// </summary>
+    public double ShadowOpacity { get; set; } = DefaultShadowOpacity;
+
+    /// <summary>
+    /// Horizontal shadow offset in pixels
+    /// </summary>
+    public double ShadowOffsetX { get; set; } = DefaultShadowOffsetX;
+
+    /// <summary>
+    /// Vertical shadow offset in pixels
+    /// </summary>
+    public double ShadowOffsetY { get; set; } = DefaultShadowOffsetY;
 
     /// <summary>
     /// Starting point (top-left for rectangles, start for lines/arrows)
@@ -165,4 +189,52 @@ public abstract class Annotation
         return SKColor.Parse(hexColor);
     }
 
+    /// <summary>
+    /// Transforms the annotation's endpoints and any shape-specific points.
+    /// </summary>
+    internal void TransformPoints(Func<SKPoint, SKPoint> transformPoint)
+    {
+        StartPoint = transformPoint(StartPoint);
+        EndPoint = transformPoint(EndPoint);
+        TransformAdditionalPoints(transformPoint);
+    }
+
+    internal virtual void TransformAdditionalPoints(Func<SKPoint, SKPoint> transformPoint)
+    {
+    }
+
+    internal virtual void Scale(float scaleX, float scaleY)
+    {
+        TransformPoints(point => new SKPoint(point.X * scaleX, point.Y * scaleY));
+        StrokeWidth *= Math.Min(scaleX, scaleY);
+    }
+
+    /// <summary>
+    /// Converts a canvas point to the annotation's unrotated coordinates for hit testing.
+    /// </summary>
+    protected SKPoint GetUnrotatedPoint(SKPoint point, SKRect bounds)
+    {
+        if (RotationAngle == 0)
+        {
+            return point;
+        }
+
+        float cx = bounds.MidX;
+        float cy = bounds.MidY;
+        float rad = -RotationAngle * (float)Math.PI / 180f;
+        float cos = (float)Math.Cos(rad);
+        float sin = (float)Math.Sin(rad);
+        float dx = point.X - cx;
+        float dy = point.Y - cy;
+        return new SKPoint(cx + dx * cos - dy * sin, cy + dx * sin + dy * cos);
+    }
+
+    /// <summary>
+    /// Moves the annotation during a selection drag or keyboard nudge.
+    /// </summary>
+    internal virtual void MoveBy(float deltaX, float deltaY)
+    {
+        StartPoint = new SKPoint(StartPoint.X + deltaX, StartPoint.Y + deltaY);
+        EndPoint = new SKPoint(EndPoint.X + deltaX, EndPoint.Y + deltaY);
+    }
 }

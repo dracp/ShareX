@@ -26,7 +26,6 @@
 using Avalonia.Controls;
 using Avalonia.Media;
 using ShareX.ImageEditor.Core.Annotations;
-using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.ComponentModel;
 using System.Windows.Input;
@@ -67,7 +66,16 @@ public interface IAnnotationToolbarAdapter : INotifyPropertyChanged
     float SpotlightBlur { get; set; }
     float SpotlightBlurMaximum { get; }
     bool ShadowEnabled { get; set; }
+    IBrush ShadowColorBrush { get; set; }
+    double ShadowBlurRadius { get; set; }
+    double ShadowOpacity { get; set; }
+    double ShadowOffsetX { get; set; }
+    double ShadowOffsetY { get; set; }
+    bool ArrowRoundedCorners { get; set; }
+    bool FreehandArrow { get; set; }
     bool SpeechBalloonTail { get; set; }
+    bool SpeechBalloonAutoSize { get; set; }
+    bool EffectEllipse { get; set; }
     bool TextBold { get; set; }
     bool TextItalic { get; set; }
     string ActiveToolIcon { get; }
@@ -94,16 +102,27 @@ public interface IAnnotationToolbarAdapter : INotifyPropertyChanged
     bool ShowTextStyle { get; }
     bool ShowTextItalic { get; }
     bool ShowShadow { get; }
+    bool ShowArrowRoundedCorners { get; }
+    bool ShowFreehandArrow { get; }
     bool ShowSpeechBalloonTail { get; }
+    bool ShowSpeechBalloonAutoSize { get; }
+    bool ShowEffectEllipse { get; }
     bool ShowToolOptions { get; }
     bool ShowToolOptionsSeparator { get; }
-    bool ShowOptionsButton { get; }
     ReadOnlyObservableCollection<MenuItem> RecentImageMenuItems { get; }
     ReadOnlyObservableCollection<string> RecentImageFiles { get; }
     bool HasRecentImageFiles { get; }
     bool IsEffectsButtonActive { get; }
+    ICommand NewImageCommand { get; }
+    ICommand OpenImageCommand { get; }
+    bool CanCaptureRegion { get; }
+    bool CanCaptureFullscreen { get; }
+    ICommand NewFromScreenshotRegionCommand { get; }
+    ICommand NewFromScreenshotFullscreenCommand { get; }
+    ICommand SaveCommand { get; }
+    ICommand SaveAsCommand { get; }
+    ICommand ExitEditorCommand { get; }
     ICommand OpenRecentImageCommand { get; }
-    ICommand OpenOptionsPanelCommand { get; }
     void SelectTool(EditorTool tool);
     void Undo();
     void Redo();

@@ -52,7 +52,7 @@ public partial class LineAnnotation
 
         if (ShadowEnabled)
         {
-            path.Effect = ShareX.ImageEditor.Presentation.Helpers.ShadowEffectHelper.CreateDropShadow(ShadowColor);
+            path.Effect = ShareX.ImageEditor.Presentation.Helpers.ShadowEffectHelper.CreateDropShadow(this);
         }
 
         return path;
@@ -82,5 +82,12 @@ public partial class LineAnnotation
         }
 
         return geometry;
+    }
+
+    internal void UpdateVisual(Avalonia.Controls.Shapes.Path linePath)
+    {
+        linePath.StrokeDashArray = BorderStyleDashHelper.CreateStrokeDashArray(BorderStyle);
+        linePath.StrokeLineCap = BorderStyleDashHelper.CreateStrokeLineCap(BorderStyle);
+        linePath.Data = CreateLineGeometry();
     }
 }

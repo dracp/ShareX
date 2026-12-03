@@ -1,4 +1,4 @@
-﻿#region License Information (GPL v3)
+#region License Information (GPL v3)
 
 /*
     ShareX - A program that allows you to take screenshots and share any file type
@@ -31,9 +31,10 @@ using CommunityToolkit.Mvvm.Input;
 using ShareX.ImageEditor.Core.Abstractions;
 using ShareX.ImageEditor.Core.Annotations;
 using ShareX.ImageEditor.Core.Editor;
-using ShareX.ImageEditor.Hosting;
+using ShareX.ImageEditor.Integration;
+using ShareX.ImageEditor.Localization;
 using ShareX.ImageEditor.Presentation.Emoji;
-using ShareX.ImageEditor.Presentation.Theming;
+using SkiaSharp;
 using System.Collections.ObjectModel;
 
 namespace ShareX.ImageEditor.Presentation.ViewModels
@@ -44,6 +45,16 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
         {
             public required string Name { get; init; }
             public required IBrush Brush { get; init; }
+
+            public Color Color1 => GetGradientStopColor(0);
+            public Color Color2 => GetGradientStopColor(1);
+
+            private Color GetGradientStopColor(int index)
+            {
+                return Brush is LinearGradientBrush { GradientStops.Count: > 0 } linear
+                    ? linear.GradientStops[Math.Min(index, linear.GradientStops.Count - 1)].Color
+                    : Colors.Transparent;
+            }
         }
 
         public enum EditorTaskResult
@@ -70,13 +81,10 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
         private bool _zoomToFitOnNextImageLoad;
 
         [ObservableProperty]
-        private string _windowTitle = "ShareX - Image Editor";
+        private string _windowTitle = Strings.MainViewModel_WindowTitle;
 
         [ObservableProperty]
         private bool _showFileMenu;
-
-        [ObservableProperty]
-        private bool _showOptionsButton = true;
 
         [ObservableProperty]
         private bool _showTaskButtons = true;
@@ -92,9 +100,14 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
         [ObservableProperty]
         private bool _showStartScreen = true;
 
+        /// <summary>
+        /// Lets the host turn off automatic canvas expansion, e.g. region capture where the canvas is the screen.
+        /// </summary>
+        public bool AllowAutoExpandCanvas { get; set; } = true;
+
         public bool AreToolbarsHidden => !ShowToolbars;
 
-        public string ToggleToolbarsMenuHeader => ShowToolbars ? "Hide toolbars" : "Show toolbars";
+        public string ToggleToolbarsMenuHeader => ShowToolbars ? Strings.MainViewModel_HideToolbars : Strings.MainViewModel_ShowToolbars;
 
         // Events to signal View to perform canvas operations
         public event EventHandler? UndoRequested;
@@ -120,11 +133,45 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
         public event EventHandler? LoadFromClipboardRequested;
         public event EventHandler<string>? LoadFromUrlRequested;
         public event EventHandler<string>? LoadRecentFileRequested;
+        public event EventHandler<Func<Task<SKBitmap?>>>? NewFromScreenshotRequested;
+
+        private Func<Task<SKBitmap?>>? _captureRegionHandler;
+        /// <summary>
+        /// Host-provided region capture. The New from screenshot (region) actions are shown only when it is set.
+        /// </summary>
+        public Func<Task<SKBitmap?>>? CaptureRegionHandler
+        {
+            get => _captureRegionHandler;
+            set
+            {
+                _captureRegionHandler = value;
+                OnPropertyChanged(nameof(CanCaptureRegion));
+                NewFromScreenshotRegionCommand.NotifyCanExecuteChanged();
+            }
+        }
+
+        private Func<Task<SKBitmap?>>? _captureFullscreenHandler;
+        /// <summary>
+        /// Host-provided full screen capture. The New from screenshot (full screen) actions are shown only when it is set.
+        /// </summary>
+        public Func<Task<SKBitmap?>>? CaptureFullscreenHandler
+        {
+            get => _captureFullscreenHandler;
+            set
+            {
+                _captureFullscreenHandler = value;
+                OnPropertyChanged(nameof(CanCaptureFullscreen));
+                NewFromScreenshotFullscreenCommand.NotifyCanExecuteChanged();
+            }
+        }
+
+        public bool CanCaptureRegion => _captureRegionHandler != null;
+        public bool CanCaptureFullscreen => _captureFullscreenHandler != null;
 
         [ObservableProperty]
         private bool _useContinueWorkflow;
 
-        public string ContinueButtonTooltip => UseContinueWorkflow ? "Continue (Enter)" : "Run after capture tasks (Enter)";
+        public string ContinueButtonTooltip => UseContinueWorkflow ? Strings.MainViewModel_ContinueEnter : Strings.MainViewModel_RunAfterCaptureTasksEnter;
 
         partial void OnUseContinueWorkflowChanged(bool value)
         {
@@ -285,9 +332,20 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
             get => _previewImage;
             set
             {
-                if (SetProperty(ref _previewImage, value))
+                if (_disposed)
                 {
-                    OnPreviewImageChanged(value);
+                    value?.Dispose();
+                    return;
+                }
+                if (ReferenceEquals(_previewImage, value)) return;
+                var previous = _previewImage;
+                try
+                {
+                    if (SetProperty(ref _previewImage, value)) OnPreviewImageChanged(value);
+                }
+                finally
+                {
+                    previous?.Dispose();
                 }
             }
         }
@@ -592,7 +650,7 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
         public double EffectiveZoom => Zoom / _dpiScale;
 
         [ObservableProperty]
-        private string _imageDimensions = "No image";
+        private string _imageDimensions = Strings.MainViewModel_NoImage;
 
         [ObservableProperty]
         private bool _isPngFormat = true;
@@ -628,6 +686,7 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
             OnPropertyChanged(nameof(AreBackgroundEffectsActive));
             OnPropertyChanged(nameof(EffectiveCanvasBackground));
             RefreshSmartPaddingState(ensureCache: value && _originalSourceImage != null, forceCacheRefresh: value);
+            RefreshToolbarItemActiveStates();
         }
 
         public void UpdateCoreHistoryState(bool canUndo, bool canRedo)
@@ -833,6 +892,7 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
             RecentImageFiles = new ReadOnlyObservableCollection<string>(_recentImageFiles);
             _activeTool = GetInitialAnnotationTool();
 
+            InitializeToolbarCustomization();
             ToolbarAdapter = new EditorToolbarAdapter(this);
             Current = this;
             GradientPresets = BuildGradientPresets();
@@ -852,6 +912,11 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
             _selectedBorderStyle = NormalizeBorderStyle(_options.BorderStyle);
             _selectedArrowStyle = NormalizeArrowStyle(_options.ArrowStyle);
             _shadowEnabled = _options.Shadow;
+            _shadowColor = _options.ShadowColorHex;
+            _shadowBlurRadius = _options.ShadowBlurRadius;
+            _shadowOpacity = _options.ShadowOpacity;
+            _shadowOffsetX = _options.ShadowOffsetX;
+            _shadowOffsetY = _options.ShadowOffsetY;
             _textBold = _options.TextBold;
             _textItalic = _options.TextItalic;
 
@@ -911,7 +976,7 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
 
         private static string BuildWindowTitle(double width, double height, string? fileName)
         {
-            var sb = new System.Text.StringBuilder("ShareX - Image Editor");
+            var sb = new System.Text.StringBuilder(Strings.MainViewModel_WindowTitle);
 
             if (width > 0 && height > 0)
             {
@@ -950,6 +1015,14 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
         {
             _editorCore = editorCore;
             UpdateCoreHistoryState(editorCore.CanUndo, editorCore.CanRedo);
+        }
+
+        internal void DetachEditorCore(EditorCore editorCore)
+        {
+            if (ReferenceEquals(_editorCore, editorCore))
+            {
+                _editorCore = null;
+            }
         }
 
         public void RequestZoomToFitOnNextImageLoad()
@@ -1059,9 +1132,13 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
         // Static stroke widths
         public static int[] StrokeWidths => new[] { 2, 4, 6, 8, 10 };
 
+        public event EventHandler<EditorTool>? ToolSelectionRequested;
+
         [RelayCommand]
         private void SelectTool(EditorTool tool)
         {
+            ToolSelectionRequested?.Invoke(this, tool);
+
             if (tool == EditorTool.Image)
             {
                 DeselectRequested?.Invoke(this, EventArgs.Empty);
@@ -1121,7 +1198,7 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
                     }
                     else
                     {
-                        EmojiInsertionRequested?.Invoke(this, new EmojiSelectionRequest(entry.Unicode, entry.Name));
+                        EmojiInsertionRequested?.Invoke(this, new EmojiSelectionRequest(entry.Unicode, entry.DisplayName));
                     }
                 },
                 onCancel: CloseModal);
@@ -1218,7 +1295,7 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
             _originalSourceImage = null;
 
             // HasPreviewImage = false; // Handled by OnPreviewImageChanged
-            ImageDimensions = "No image";
+            ImageDimensions = Strings.MainViewModel_NoImage;
             ResetNumberCounter();
 
             // Clear annotations as well
@@ -1239,7 +1316,7 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
         private async Task Copy()
         {
             await RequestCopyToClipboardAsync();
-            ShowTaskActionNotification("Image copied to clipboard.", EditorIcons.ActionCopy);
+            ShowTaskActionNotification(Strings.MainViewModel_ImageCopiedToClipboard, EditorIcons.ActionCopy);
             CloseAfterTaskActionIfEnabled();
         }
 
@@ -1263,7 +1340,7 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
         private void Print()
         {
             _printRequested?.Invoke();
-            ShowTaskActionNotification("Image printed.", EditorIcons.ActionPrint);
+            ShowTaskActionNotification(Strings.MainViewModel_ImagePrinted, EditorIcons.ActionPrint);
             CloseAfterTaskActionIfEnabled();
         }
 
@@ -1271,7 +1348,7 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
         private void PinToScreen()
         {
             _pinRequested?.Invoke();
-            ShowTaskActionNotification("Image pinned to screen.", EditorIcons.ActionPinToScreen);
+            ShowTaskActionNotification(Strings.MainViewModel_ImagePinnedToScreen, EditorIcons.ActionPinToScreen);
             CloseAfterTaskActionIfEnabled();
         }
 
@@ -1279,7 +1356,7 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
         private async Task Upload()
         {
             _uploadRequested?.Invoke();
-            ShowTaskActionNotification("Image is uploading.", EditorIcons.ActionUpload);
+            ShowTaskActionNotification(Strings.MainViewModel_ImageIsUploading, EditorIcons.ActionUpload);
             CloseAfterTaskActionIfEnabled();
         }
 
@@ -1293,6 +1370,24 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
         private void OpenImage()
         {
             OpenImageRequested?.Invoke(this, EventArgs.Empty);
+        }
+
+        [RelayCommand(CanExecute = nameof(CanCaptureRegion))]
+        private void NewFromScreenshotRegion()
+        {
+            if (_captureRegionHandler != null)
+            {
+                NewFromScreenshotRequested?.Invoke(this, _captureRegionHandler);
+            }
+        }
+
+        [RelayCommand(CanExecute = nameof(CanCaptureFullscreen))]
+        private void NewFromScreenshotFullscreen()
+        {
+            if (_captureFullscreenHandler != null)
+            {
+                NewFromScreenshotRequested?.Invoke(this, _captureFullscreenHandler);
+            }
         }
 
         public void RequestStartScreen()

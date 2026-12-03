@@ -25,7 +25,6 @@
 
 using ShareX.HelpersLib;
 using System.Collections.Generic;
-using System.Drawing;
 using System.Linq;
 
 namespace ShareX
@@ -44,24 +43,7 @@ namespace ShareX
             }
         }
 
-        public Image Icon
-        {
-            get
-            {
-                IEnumerable<AfterCaptureTasks> flags = AfterCaptureTasks.GetFlags();
-
-                if (flags.Count() > 0)
-                {
-                    AfterCaptureTasks last = flags.Last();
-
-                    return TaskHelpers.FindMenuIcon(last);
-                }
-
-                return null;
-            }
-        }
-
-        public static List<QuickTaskInfo> DefaultPresets => new List<QuickTaskInfo>()
+        public static List<QuickTaskInfo> GetDefaultPresets() => new List<QuickTaskInfo>()
         {
             new QuickTaskInfo("Save, Upload, Copy URL", AfterCaptureTasks.SaveImageToFile | AfterCaptureTasks.UploadImageToHost, AfterUploadTasks.CopyURLToClipboard),
             new QuickTaskInfo("Save, Copy image", AfterCaptureTasks.SaveImageToFile | AfterCaptureTasks.CopyImageToClipboard),

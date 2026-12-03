@@ -61,6 +61,12 @@ public partial class HighlightAnnotation : BaseEffectAnnotation
 
     internal override void UpdateEffectFromInteractionCache(SKBitmap source, SKBitmap cachedEffectBitmap)
     {
+        if (RotationAngle != 0)
+        {
+            UpdateEffectFromProcessedSource(source, cachedEffectBitmap);
+            return;
+        }
+
         UpdateEffectFromAlignedCache(source, cachedEffectBitmap);
     }
 
@@ -68,14 +74,22 @@ public partial class HighlightAnnotation : BaseEffectAnnotation
     {
         if (source == null) return;
 
-        var rect = GetBounds();
-        var fullW = (int)rect.Width;
-        var fullH = (int)rect.Height;
+        if (RotationAngle != 0)
+        {
+            using var highlightedSource = CreateHighlightedSourceCache(source, FillColor);
+            if (highlightedSource == null) return;
+
+            UpdateEffectFromProcessedSource(source, highlightedSource);
+            return;
+        }
+
+        var skRect = GetEffectPixelBounds();
+        var fullW = skRect.Width;
+        var fullH = skRect.Height;
 
         if (fullW <= 0 || fullH <= 0) return;
 
         // Logical intersection with image
-        var skRect = new SKRectI((int)rect.Left, (int)rect.Top, (int)rect.Right, (int)rect.Bottom);
         var intersect = skRect;
         intersect.Intersect(new SKRectI(0, 0, source.Width, source.Height));
 
@@ -105,8 +119,7 @@ public partial class HighlightAnnotation : BaseEffectAnnotation
             }
         }
 
-        EffectBitmap?.Dispose();
-        EffectBitmap = result;
+        SetEffectBitmap(result, skRect);
     }
 
     private static unsafe void ApplyHighlightToBitmap(SKBitmap bitmap, string? fillColor)
@@ -117,6 +130,10 @@ public partial class HighlightAnnotation : BaseEffectAnnotation
         byte r = highlightColor.Red;
         byte g = highlightColor.Green;
         byte b = highlightColor.Blue;
+        // The color's alpha sets how strongly the highlight is applied.
+        int alpha = highlightColor.Alpha;
+
+        if (alpha == 0) return;
 
         var pixels = (byte*)bitmap.GetPixels();
         int count = bitmap.Width * bitmap.Height;
@@ -129,9 +146,9 @@ public partial class HighlightAnnotation : BaseEffectAnnotation
                 for (int i = 0; i < count; i++)
                 {
                     int offset = i * 4;
-                    pixels[offset] = Math.Min(pixels[offset], b);
-                    pixels[offset + 1] = Math.Min(pixels[offset + 1], g);
-                    pixels[offset + 2] = Math.Min(pixels[offset + 2], r);
+                    pixels[offset] = Highlight(pixels[offset], b, alpha);
+                    pixels[offset + 1] = Highlight(pixels[offset + 1], g, alpha);
+                    pixels[offset + 2] = Highlight(pixels[offset + 2], r, alpha);
                 }
             }
             else
@@ -139,9 +156,9 @@ public partial class HighlightAnnotation : BaseEffectAnnotation
                 for (int i = 0; i < count; i++)
                 {
                     int offset = i * 4;
-                    pixels[offset] = Math.Min(pixels[offset], r);
-                    pixels[offset + 1] = Math.Min(pixels[offset + 1], g);
-                    pixels[offset + 2] = Math.Min(pixels[offset + 2], b);
+                    pixels[offset] = Highlight(pixels[offset], r, alpha);
+                    pixels[offset + 1] = Highlight(pixels[offset + 1], g, alpha);
+                    pixels[offset + 2] = Highlight(pixels[offset + 2], b, alpha);
                 }
             }
 
@@ -154,12 +171,21 @@ public partial class HighlightAnnotation : BaseEffectAnnotation
             {
                 var color = bitmap.GetPixel(x, y);
                 var newColor = new SKColor(
-                    Math.Min(color.Red, r),
-                    Math.Min(color.Green, g),
-                    Math.Min(color.Blue, b),
+                    Highlight(color.Red, r, alpha),
+                    Highlight(color.Green, g, alpha),
+                    Highlight(color.Blue, b, alpha),
                     color.Alpha);
                 bitmap.SetPixel(x, y, newColor);
             }
         }
+    }
+
+    private static byte Highlight(byte value, byte limit, int alpha)
+    {
+        byte highlighted = Math.Min(value, limit);
+
+        if (alpha >= 255) return highlighted;
+
+        return (byte)(value - (((value - highlighted) * alpha) + 127) / 255);
     }
 }

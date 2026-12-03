@@ -66,6 +66,12 @@ public partial class PixelateAnnotation : BaseEffectAnnotation
 
     internal override void UpdateEffectFromInteractionCache(SKBitmap source, SKBitmap cachedEffectBitmap)
     {
+        if (RotationAngle != 0)
+        {
+            UpdateEffectFromProcessedSource(source, cachedEffectBitmap);
+            return;
+        }
+
         UpdateEffectFromAlignedCache(source, cachedEffectBitmap);
     }
 
@@ -73,13 +79,20 @@ public partial class PixelateAnnotation : BaseEffectAnnotation
     {
         if (source == null) return;
 
-        var rect = GetBounds();
-        int fullW = (int)rect.Width;
-        int fullH = (int)rect.Height;
-        if (fullW <= 0 || fullH <= 0) return;
+        if (RotationAngle != 0)
+        {
+            using var pixelatedSource = CreatePixelatedSourceCache(source, Amount);
+            if (pixelatedSource == null) return;
 
-        // Convert annotation bounds to integer rect
-        var annotationRect = new SKRectI((int)rect.Left, (int)rect.Top, (int)rect.Right, (int)rect.Bottom);
+            UpdateEffectFromProcessedSource(source, pixelatedSource);
+            return;
+        }
+
+        // Cover every image pixel the annotation touches
+        var annotationRect = GetEffectPixelBounds();
+        int fullW = annotationRect.Width;
+        int fullH = annotationRect.Height;
+        if (fullW <= 0 || fullH <= 0) return;
 
         // Find intersection with source image bounds
         var validRect = annotationRect;
@@ -91,16 +104,14 @@ public partial class PixelateAnnotation : BaseEffectAnnotation
 
         if (validRect.Width <= 0 || validRect.Height <= 0)
         {
-            EffectBitmap?.Dispose();
-            EffectBitmap = result;
+            SetEffectBitmap(result, annotationRect);
             return;
         }
 
         using var crop = new SKBitmap(validRect.Width, validRect.Height);
         if (!source.ExtractSubset(crop, validRect))
         {
-            EffectBitmap?.Dispose();
-            EffectBitmap = result;
+            SetEffectBitmap(result, annotationRect);
             return;
         }
 
@@ -113,8 +124,7 @@ public partial class PixelateAnnotation : BaseEffectAnnotation
         using var small = crop.Resize(info, new SKSamplingOptions(SKFilterMode.Linear, SKMipmapMode.None));
         if (small == null)
         {
-            EffectBitmap?.Dispose();
-            EffectBitmap = result;
+            SetEffectBitmap(result, annotationRect);
             return;
         }
 
@@ -122,8 +132,7 @@ public partial class PixelateAnnotation : BaseEffectAnnotation
         using var pixelated = small.Resize(info, new SKSamplingOptions(SKFilterMode.Nearest, SKMipmapMode.None)); // Nearest neighbor upscale
         if (pixelated == null)
         {
-            EffectBitmap?.Dispose();
-            EffectBitmap = result;
+            SetEffectBitmap(result, annotationRect);
             return;
         }
 
@@ -136,7 +145,6 @@ public partial class PixelateAnnotation : BaseEffectAnnotation
             resultCanvas.DrawBitmap(pixelated, drawX, drawY);
         }
 
-        EffectBitmap?.Dispose();
-        EffectBitmap = result;
+        SetEffectBitmap(result, annotationRect);
     }
 }

@@ -28,12 +28,24 @@ using System.Diagnostics;
 using System.Drawing;
 using System.Runtime.InteropServices;
 using System.Text;
-using System.Windows.Forms;
 
 namespace ShareX.HelpersLib
 {
     public static partial class NativeMethods
     {
+        /// <summary>Returns the GDI device name of a monitor, such as \\.\DISPLAY2, or null.</summary>
+        public static string GetMonitorDeviceName(IntPtr monitorHandle)
+        {
+            if (!OperatingSystem.IsWindows() || monitorHandle == IntPtr.Zero)
+            {
+                return null;
+            }
+
+            MONITORINFOEX info = new MONITORINFOEX();
+            info.cbSize = Marshal.SizeOf<MONITORINFOEX>();
+            return GetMonitorInfo(monitorHandle, ref info) ? info.szDevice : null;
+        }
+
         public static string GetForegroundWindowText()
         {
             IntPtr handle = GetForegroundWindow();
@@ -214,14 +226,6 @@ namespace ShareX.HelpersLib
             }
 
             return result;
-        }
-
-        public static bool GetWindowRegion(IntPtr hWnd, out Region region)
-        {
-            IntPtr hRgn = CreateRectRgn(0, 0, 0, 0);
-            RegionType regionType = (RegionType)GetWindowRgn(hWnd, hRgn);
-            region = Region.FromHrgn(hRgn);
-            return regionType != RegionType.ERROR && regionType != RegionType.NULLREGION;
         }
 
         public static bool IsDWMEnabled()
@@ -476,11 +480,11 @@ namespace ShareX.HelpersLib
             return new string(chs);
         }
 
-        public static bool FlashWindowEx(Form frm, uint flashCount = uint.MaxValue)
+        public static bool FlashWindowEx(IntPtr handle, uint flashCount = uint.MaxValue)
         {
             FLASHWINFO fInfo = new FLASHWINFO();
             fInfo.cbSize = Convert.ToUInt32(Marshal.SizeOf(fInfo));
-            fInfo.hwnd = frm.Handle;
+            fInfo.hwnd = handle;
             fInfo.dwFlags = (uint)FlashWindow.FLASHW_ALL | (uint)FlashWindow.FLASHW_TIMERNOFG;
             fInfo.uCount = flashCount;
             fInfo.dwTimeout = 0;
@@ -555,41 +559,48 @@ namespace ShareX.HelpersLib
             return icon;
         }
 
-        public static Bitmap GetFileThumbnail(string filePath, Size thumbnailSize)
+        public static SkiaSharp.SKBitmap GetFileThumbnail(string filePath, Size thumbnailSize)
         {
             Guid guid = typeof(IShellItemImageFactory).GUID;
-            SHCreateItemFromParsingName(filePath, IntPtr.Zero, guid, out IShellItemImageFactory imageFactory);
-            SIZE size = new SIZE(thumbnailSize.Width, thumbnailSize.Height);
-            imageFactory.GetImage(size, SIIGBF.SIIGBF_RESIZETOFIT, out IntPtr hbitmap);
-            Bitmap bmp = null;
+            IShellItemImageFactory imageFactory = null;
+            IntPtr hbitmap = IntPtr.Zero;
 
             try
             {
-                bmp = Image.FromHbitmap(hbitmap);
+                SHCreateItemFromParsingName(filePath, IntPtr.Zero, guid, out imageFactory);
+                SIZE size = new SIZE(thumbnailSize.Width, thumbnailSize.Height);
+                imageFactory.GetImage(size, SIIGBF.SIIGBF_RESIZETOFIT, out hbitmap);
+                return hbitmap != IntPtr.Zero ? WindowsImageInterop.FromHBitmap(hbitmap) : null;
             }
             finally
             {
-                DeleteObject(hbitmap);
-            }
+                if (hbitmap != IntPtr.Zero)
+                {
+                    DeleteObject(hbitmap);
+                }
 
-            return bmp;
+                if (imageFactory != null && Marshal.IsComObject(imageFactory))
+                {
+                    Marshal.ReleaseComObject(imageFactory);
+                }
+            }
         }
 
         public static float GetScreenScalingFactor()
         {
             float scalingFactor;
 
-            using (Graphics g = Graphics.FromHwnd(IntPtr.Zero))
+            IntPtr desktop = GetDC(IntPtr.Zero);
+            try
             {
-                IntPtr desktop = g.GetHdc();
                 int LogicalScreenHeight = GetDeviceCaps(desktop, (int)DeviceCap.VERTRES);
                 int PhysicalScreenHeight = GetDeviceCaps(desktop, (int)DeviceCap.DESKTOPVERTRES);
                 int logpixelsy = GetDeviceCaps(desktop, (int)DeviceCap.LOGPIXELSY);
                 float screenScalingFactor = (float)PhysicalScreenHeight / LogicalScreenHeight;
                 float dpiScalingFactor = logpixelsy / 96f;
                 scalingFactor = Math.Max(screenScalingFactor, dpiScalingFactor);
-                g.ReleaseHdc(desktop);
             }
+            finally { ReleaseDC(IntPtr.Zero, desktop); }
 
             return scalingFactor;
         }
