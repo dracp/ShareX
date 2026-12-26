@@ -77,7 +77,7 @@
     <value>Amazon S3 Standard-Infrequent Access</value>
   </data>
   <data name="AmazonS3_Upload_failed" xml:space="preserve">
-    <value>Error al cargar en Amazon S3.</value>
+    <value>Error al subir a Amazon S3.</value>
   </data>
   <data name="AzureStorage_Access_key_must_not_be_empty" xml:space="preserve">
     <value>'Clave de acceso' no puede estar vacía.</value>
@@ -92,16 +92,16 @@
     <value>No se pudo autenticar con B2: {0}</value>
   </data>
   <data name="BackblazeB2_Could_not_get_upload_URL" xml:space="preserve">
-    <value>No se pudo obtener la URL de carga de B2: {0}</value>
+    <value>No se pudo obtener la URL de subida de B2: {0}</value>
   </data>
   <data name="BackblazeB2_Unknown_upload_error" xml:space="preserve">
     <value>Cargador B2: se produjo un error desconocido al llamar a b2_upload_file().</value>
   </data>
   <data name="BackblazeB2_Upload_failed_after_attempts" xml:space="preserve">
-    <value>Error de carga de B2: no se pudo cargar el archivo tras {0} intentos.</value>
+    <value>Error al subir B2: no se pudo subir el archivo tras {0} intentos.</value>
   </data>
   <data name="BackblazeB2_Upload_failed_with_error" xml:space="preserve">
-    <value>Error de carga de B2: {0}</value>
+    <value>Error al subir B2: {0}</value>
   </data>
   <data name="Base58Converter_Invalid_character" xml:space="preserve">
     <value>Carácter Base58 no válido `{0}` en la posición {1}.</value>
@@ -110,7 +110,7 @@
     <value>Colaboradores - Solo personas invitadas</value>
   </data>
   <data name="BoxShareAccessLevel_Company" xml:space="preserve">
-    <value>Empresa - Personas de tu empresa</value>
+    <value>Empresa - Personas de la empresa</value>
   </data>
   <data name="BoxShareAccessLevel_Open" xml:space="preserve">
     <value>Público - Personas con el enlace</value>
@@ -134,7 +134,7 @@
     <value>sftp://</value>
   </data>
   <data name="Common_API_key_is_missing" xml:space="preserve">
-    <value>Falta la clave de API.</value>
+    <value>Falta la clave API.</value>
   </data>
   <data name="Common_Error" xml:space="preserve">
     <value>Error</value>
@@ -179,16 +179,16 @@
     <value>Acortador de URL</value>
   </data>
   <data name="CustomUploaderItem_File_form_name_must_be_configured" xml:space="preserve">
-    <value>"Archivo form name" must be configured.</value>
+    <value>Es necesario configurar "Nombre del formulario del archivo".</value>
   </data>
   <data name="CustomUploaderItem_Invalid_JSON_response" xml:space="preserve">
-    <value>El servidor ({0}) devolvió contenido de respuesta no válido; se esperaba JSON.</value>
+    <value>El host ({0}) devolvió contenido de respuesta no válido; se esperaba JSON.</value>
   </data>
   <data name="CustomUploaderItem_Request_URL_must_be_configured" xml:space="preserve">
     <value>Debe configurarse "URL de solicitud".</value>
   </data>
   <data name="CustomUploaderItem_Unable_to_parse_response" xml:space="preserve">
-    <value>No se pudo analizar el contenido de respuesta devuelto por el servidor ({0}).</value>
+    <value>No se ha podido analizar el contenido de la respuesta devuelta por el host ({0}).</value>
   </data>
   <data name="CustomUploaderItem_Unsupported_custom_uploader" xml:space="preserve">
     <value>Cargador personalizado no compatible</value>
@@ -209,10 +209,10 @@
     <value>ShareX - Configuración de destinos</value>
   </data>
   <data name="DestinationSettings_API_key" xml:space="preserve">
-    <value>Clave de API:</value>
+    <value>Clave API:</value>
   </data>
   <data name="DestinationSettings_API_key_retrieved" xml:space="preserve">
-    <value>Clave de API obtenida</value>
+    <value>Clave API obtenida</value>
   </data>
   <data name="DestinationSettings_Account" xml:space="preserve">
     <value>Cuenta</value>
@@ -275,13 +275,13 @@
     <value>Acortadores de URL</value>
   </data>
   <data name="DestinationSettings_Complete_authorization" xml:space="preserve">
-    <value>Completar autorización</value>
+    <value>Finalizar autorización</value>
   </data>
   <data name="DestinationSettings_Connect_Imgur_account_first" xml:space="preserve">
-    <value>Conecta primero una cuenta de Imgur</value>
+    <value>Conecta prrimero una cuenta de Imgur</value>
   </data>
   <data name="DestinationSettings_Connect_Photobucket_account_first" xml:space="preserve">
-    <value>Conecta primero una cuenta de Photobucket</value>
+    <value>Conectar primero una cuenta de Photobucket</value>
   </data>
   <data name="DestinationSettings_Connect_account" xml:space="preserve">
     <value>Conectar cuenta</value>
@@ -314,10 +314,10 @@
     <value>Correo / nombre de usuario:</value>
   </data>
   <data name="DestinationSettings_Enter_credentials_to_retrieve_API_key" xml:space="preserve">
-    <value>Introduce las credenciales de la cuenta para obtener la clave de API</value>
+    <value>Introducir las credenciales de la cuenta para obtener la clave API</value>
   </data>
   <data name="DestinationSettings_Enter_current_two_factor_authentication_code" xml:space="preserve">
-    <value>Introduce tu código actual de autenticación de dos factores</value>
+    <value>Introducir código actual de autenticación de dos factores</value>
   </data>
   <data name="DestinationSettings_Field_81_Compatibility" xml:space="preserve">
     <value>Compatibilidad con 8.1</value>
@@ -329,7 +329,7 @@
     <value>Nombre de host de la API</value>
   </data>
   <data name="DestinationSettings_Field_API_Key" xml:space="preserve">
-    <value>Clave de API</value>
+    <value>Clave API</value>
   </data>
   <data name="DestinationSettings_Field_API_Username" xml:space="preserve">
     <value>Usuario de la API</value>
@@ -338,10 +338,10 @@
     <value>Correo de información de la cuenta</value>
   </data>
   <data name="DestinationSettings_Field_Acc_Info_Usage" xml:space="preserve">
-    <value>Uso de información de la cuenta</value>
+    <value>Uso de la información de la cuenta</value>
   </data>
   <data name="DestinationSettings_Field_Access_Key_ID" xml:space="preserve">
-    <value>Id. de clave de acceso</value>
+    <value>ID de clave de acceso</value>
   </data>
   <data name="DestinationSettings_Field_Account_Access_Key" xml:space="preserve">
     <value>Clave de acceso de la cuenta</value>
@@ -362,28 +362,28 @@
     <value>Clave de aplicación</value>
   </data>
   <data name="DestinationSettings_Field_Application_Key_Id" xml:space="preserve">
-    <value>Id. de clave de aplicación</value>
+    <value>ID de clave de aplicación</value>
   </data>
   <data name="DestinationSettings_Field_Auth_Token" xml:space="preserve">
     <value>Token de autenticación</value>
   </data>
   <data name="DestinationSettings_Field_Auto_Create_Shareable_Link" xml:space="preserve">
-    <value>Crear automáticamente un enlace compartible</value>
+    <value>Crear automáticamente un enlace para compartir</value>
   </data>
   <data name="DestinationSettings_Field_Auto_Expire" xml:space="preserve">
-    <value>Caducar automáticamente</value>
+    <value>Caducidad automática</value>
   </data>
   <data name="DestinationSettings_Field_Automatic_Send" xml:space="preserve">
     <value>Envío automático</value>
   </data>
   <data name="DestinationSettings_Field_Automatic_Send_To" xml:space="preserve">
-    <value>Enviar automáticamente a</value>
+    <value>Envío automático a</value>
   </data>
   <data name="DestinationSettings_Field_Bucket" xml:space="preserve">
-    <value>Depósito</value>
+    <value>Bucket</value>
   </data>
   <data name="DestinationSettings_Field_Bucket_Name" xml:space="preserve">
-    <value>Nombre del depósito</value>
+    <value>Nombre del 'bucket'</value>
   </data>
   <data name="DestinationSettings_Field_Burn_After_Reading" xml:space="preserve">
     <value>Destruir después de leer</value>
@@ -443,7 +443,7 @@
     <value>Correo electrónico</value>
   </data>
   <data name="DestinationSettings_Field_Encrypt_Paste" xml:space="preserve">
-    <value>Cifrar pegado</value>
+    <value>Cifrar texto pegado</value>
   </data>
   <data name="DestinationSettings_Field_Encrypted_Library_Password" xml:space="preserve">
     <value>Contraseña de la biblioteca cifrada</value>
@@ -458,10 +458,10 @@
     <value>Caducidad</value>
   </data>
   <data name="DestinationSettings_Field_Expiry_Time" xml:space="preserve">
-    <value>Tiempo de caducidad</value>
+    <value>Plazo de caducidad</value>
   </data>
   <data name="DestinationSettings_Field_Exposure" xml:space="preserve">
-    <value>Visibilidad</value>
+    <value>Exposición</value>
   </data>
   <data name="DestinationSettings_Field_File_ID_Length" xml:space="preserve">
     <value>Longitud del ID del archivo</value>
@@ -470,7 +470,7 @@
     <value>Archivos</value>
   </data>
   <data name="DestinationSettings_Field_Folder_ID" xml:space="preserve">
-    <value>Id. de carpeta</value>
+    <value>ID de carpeta</value>
   </data>
   <data name="DestinationSettings_Field_Format" xml:space="preserve">
     <value>Formato</value>
@@ -479,37 +479,37 @@
     <value>De</value>
   </data>
   <data name="DestinationSettings_Field_Has_Comment" xml:space="preserve">
-    <value>Tiene comentario</value>
+    <value>Con comentario</value>
   </data>
   <data name="DestinationSettings_Field_Hidden" xml:space="preserve">
     <value>Oculto</value>
   </data>
   <data name="DestinationSettings_Field_Host" xml:space="preserve">
-    <value>Servidor</value>
+    <value>Host</value>
   </data>
   <data name="DestinationSettings_Field_Images" xml:space="preserve">
     <value>Imágenes</value>
   </data>
   <data name="DestinationSettings_Field_Is_Family" xml:space="preserve">
-    <value>Es familiar</value>
+    <value>Familia</value>
   </data>
   <data name="DestinationSettings_Field_Is_Friend" xml:space="preserve">
-    <value>Es amigo</value>
+    <value>Amistades</value>
   </data>
   <data name="DestinationSettings_Field_Is_Library_Encrypted" xml:space="preserve">
     <value>La biblioteca está cifrada</value>
   </data>
   <data name="DestinationSettings_Field_Is_Public" xml:space="preserve">
-    <value>Es público</value>
+    <value>Público</value>
   </data>
   <data name="DestinationSettings_Field_Is_Secret" xml:space="preserve">
-    <value>Es secreto</value>
+    <value>Secreto</value>
   </data>
   <data name="DestinationSettings_Field_Is_Secured" xml:space="preserve">
-    <value>Está protegido</value>
+    <value>Protegido</value>
   </data>
   <data name="DestinationSettings_Field_Is_Short" xml:space="preserve">
-    <value>Es corto</value>
+    <value>Corto</value>
   </data>
   <data name="DestinationSettings_Field_Last_To" xml:space="preserve">
     <value>Último destinatario</value>
@@ -530,7 +530,7 @@
     <value>Contraseña</value>
   </data>
   <data name="DestinationSettings_Field_Paste_Password" xml:space="preserve">
-    <value>Contraseña del pegado</value>
+    <value>Pegar contraseña</value>
   </data>
   <data name="DestinationSettings_Field_Path" xml:space="preserve">
     <value>Ruta</value>
@@ -539,7 +539,7 @@
     <value>Tipo de privacidad</value>
   </data>
   <data name="DestinationSettings_Field_Publish_Public" xml:space="preserve">
-    <value>Publicar públicamente</value>
+    <value>Público</value>
   </data>
   <data name="DestinationSettings_Field_Raw_URL" xml:space="preserve">
     <value>URL sin procesar</value>
@@ -551,7 +551,7 @@
     <value>Recordar último destinatario</value>
   </data>
   <data name="DestinationSettings_Field_Removable" xml:space="preserve">
-    <value>Eliminable</value>
+    <value>Removible</value>
   </data>
   <data name="DestinationSettings_Field_Remove_Extension_Image" xml:space="preserve">
     <value>Quitar extensión de imagen</value>
@@ -563,7 +563,7 @@
     <value>Quitar extensión de vídeo</value>
   </data>
   <data name="DestinationSettings_Field_Repo_ID" xml:space="preserve">
-    <value>Id. del repositorio</value>
+    <value>ID del repositorio</value>
   </data>
   <data name="DestinationSettings_Field_Result_URL" xml:space="preserve">
     <value>URL de resultado</value>
@@ -605,7 +605,7 @@
     <value>Días hasta que caduque el recurso compartido</value>
   </data>
   <data name="DestinationSettings_Field_Share_Password" xml:space="preserve">
-    <value>Contraseña del recurso compartido</value>
+    <value>Compartir contraseña</value>
   </data>
   <data name="DestinationSettings_Field_Show_Dialog" xml:space="preserve">
     <value>Mostrar diálogo</value>
@@ -647,13 +647,13 @@
     <value>Formato de texto</value>
   </data>
   <data name="DestinationSettings_Field_Thumbnail_Height" xml:space="preserve">
-    <value>Altura de miniatura</value>
+    <value>Altura de la miniatura</value>
   </data>
   <data name="DestinationSettings_Field_Thumbnail_Type" xml:space="preserve">
     <value>Tipo de miniatura</value>
   </data>
   <data name="DestinationSettings_Field_Thumbnail_Width" xml:space="preserve">
-    <value>Anchura de miniatura</value>
+    <value>Anchura de la miniatura</value>
   </data>
   <data name="DestinationSettings_Field_Title" xml:space="preserve">
     <value>Título</value>
@@ -665,13 +665,13 @@
     <value>URL</value>
   </data>
   <data name="DestinationSettings_Field_Upload_Path" xml:space="preserve">
-    <value>Ruta de carga</value>
+    <value>Ruta de subida</value>
   </data>
   <data name="DestinationSettings_Field_Upload_Selected_Album" xml:space="preserve">
-    <value>Cargar en el álbum seleccionado</value>
+    <value>Subir al álbum seleccionado</value>
   </data>
   <data name="DestinationSettings_Field_Upload_URL" xml:space="preserve">
-    <value>Subir URL...</value>
+    <value>Subir URL</value>
   </data>
   <data name="DestinationSettings_Field_Uploader" xml:space="preserve">
     <value>Cargador</value>
@@ -704,7 +704,7 @@
     <value>Usar enlace largo</value>
   </data>
   <data name="DestinationSettings_Field_Use_Multipart_Upload" xml:space="preserve">
-    <value>Usar carga multiparte</value>
+    <value>Usar subida en varias partes</value>
   </data>
   <data name="DestinationSettings_Field_Use_Path_Style" xml:space="preserve">
     <value>Usar estilo de ruta</value>
@@ -716,7 +716,7 @@
     <value>Usar enlace acortado</value>
   </data>
   <data name="DestinationSettings_Field_User_API_Key" xml:space="preserve">
-    <value>Clave de API del usuario</value>
+    <value>Clave API de usuario</value>
   </data>
   <data name="DestinationSettings_Field_User_Key" xml:space="preserve">
     <value>Clave de usuario</value>
@@ -725,10 +725,10 @@
     <value>Nombre de usuario</value>
   </data>
   <data name="DestinationSettings_Field_Web_API_Key" xml:space="preserve">
-    <value>Clave de API web</value>
+    <value>Clave API de web</value>
   </data>
   <data name="DestinationSettings_Field_id" xml:space="preserve">
-    <value>Id.</value>
+    <value>ID</value>
   </data>
   <data name="DestinationSettings_Field_name" xml:space="preserve">
     <value>Nombre</value>
@@ -806,7 +806,7 @@
     <value>Navegador de almacenamiento remoto...</value>
   </data>
   <data name="DestinationSettings_Remove" xml:space="preserve">
-    <value>Quitar</value>
+    <value>Eliminar</value>
   </data>
   <data name="DestinationSettings_Root" xml:space="preserve">
     <value>Raíz</value>
@@ -815,13 +815,13 @@
     <value>Carpeta raíz</value>
   </data>
   <data name="DestinationSettings_Select_Refresh_to_load_folders" xml:space="preserve">
-    <value>Selecciona Actualizar para cargar las carpetas</value>
+    <value>Seleccionar "Actualizar" para cargar las carpetas</value>
   </data>
   <data name="DestinationSettings_Selected_folder" xml:space="preserve">
     <value>Carpeta seleccionada:</value>
   </data>
   <data name="DestinationSettings_Service_account" xml:space="preserve">
-    <value>Cuenta de {0}</value>
+    <value>Cuenta {0}</value>
   </data>
   <data name="DestinationSettings_Settings" xml:space="preserve">
     <value>Configuración</value>
@@ -830,7 +830,7 @@
     <value>Estado:</value>
   </data>
   <data name="DestinationSettings_Token_refresh_failed" xml:space="preserve">
-    <value>No se pudo actualizar el token</value>
+    <value>Error al actualizar el token</value>
   </data>
   <data name="DestinationSettings_Unnamed_device" xml:space="preserve">
     <value>Dispositivo sin nombre</value>
@@ -839,16 +839,16 @@
     <value>Carpeta sin nombre</value>
   </data>
   <data name="DestinationSettings_Upload_folder" xml:space="preserve">
-    <value>Carpeta de subir</value>
+    <value>Subir carpeta</value>
   </data>
   <data name="DestinationSettings_Upload_to_album" xml:space="preserve">
-    <value>Cargar en el álbum:</value>
+    <value>Subir al álbum:</value>
   </data>
   <data name="DestinationSettings_Verification_code" xml:space="preserve">
     <value>Código de verificación:</value>
   </data>
   <data name="Dropbox_API_upload_limit" xml:space="preserve">
-    <value>Las cargas mediante la API tienen un límite de 150 MB.</value>
+    <value>Las subidas mediante la API tienen un límite de 150 MB.</value>
   </data>
   <data name="EmailWindow_Cancel" xml:space="preserve">
     <value>Cancelar</value>
@@ -863,7 +863,7 @@
     <value>Enviar</value>
   </data>
   <data name="EmailWindow_ShareX_Send_email" xml:space="preserve">
-    <value>ShareX - Enviar correo</value>
+    <value>ShareX - Envío de correo</value>
   </data>
   <data name="EmailWindow_Subject" xml:space="preserve">
     <value>Asunto</value>
@@ -872,7 +872,7 @@
     <value>Correo del destinatario</value>
   </data>
   <data name="EmailWindow_name_example_com" xml:space="preserve">
-    <value>name@example.com</value>
+    <value>nombre@ejemplo.com</value>
   </data>
   <data name="FTPProtocol_FTP" xml:space="preserve">
     <value>FTP</value>
@@ -977,7 +977,7 @@
     <value>YouTube</value>
   </data>
   <data name="FileSonic_Get_upload_URL_failed" xml:space="preserve">
-    <value>No se pudo obtener la URL de carga.</value>
+    <value>Error al obtener la URL de subida.</value>
   </data>
   <data name="GoogleDrive_My_drive" xml:space="preserve">
     <value>Mi unidad</value>
@@ -986,7 +986,7 @@
     <value>Chevereto</value>
   </data>
   <data name="ImageDestination_CustomImageUploader" xml:space="preserve">
-    <value>Cargador de imágenes personalizados</value>
+    <value>Cargador de imágenes personalizado</value>
   </data>
   <data name="ImageDestination_FileUploader" xml:space="preserve">
     <value>Cargador de archivos</value>
@@ -1010,28 +1010,28 @@
     <value>Cuadrado grande</value>
   </data>
   <data name="ImgurThumbnailType_Huge_Thumbnail" xml:space="preserve">
-    <value>Huge miniatura</value>
+    <value>Miniatura muy grande</value>
   </data>
   <data name="ImgurThumbnailType_Large_Thumbnail" xml:space="preserve">
-    <value>Large miniatura</value>
+    <value>Miniatura grande</value>
   </data>
   <data name="ImgurThumbnailType_Medium_Thumbnail" xml:space="preserve">
-    <value>Medium miniatura</value>
+    <value>Miniatura mediana</value>
   </data>
   <data name="ImgurThumbnailType_Small_Square" xml:space="preserve">
     <value>Cuadrado pequeño</value>
   </data>
   <data name="ImgurThumbnailType_Small_Thumbnail" xml:space="preserve">
-    <value>Small miniatura</value>
+    <value>Miniatura pequeña</value>
   </data>
   <data name="Imgur_Error_details" xml:space="preserve">
     <value>Estado: {0}, Solicitud: {1}, Error: {2}</value>
   </data>
   <data name="Imgur_Upload_failed" xml:space="preserve">
-    <value>Error de carga de Imgur: ({0}) {1}</value>
+    <value>Error al subir a Imgur: ({0}) {1}</value>
   </data>
   <data name="Lambda_Upload_failed_check_API_key" xml:space="preserve">
-    <value>La carga falló por un motivo desconocido. Comprueba la clave de API.</value>
+    <value>Error al subir por un motivo desconocido. Comprobar clave API.</value>
   </data>
   <data name="LinkFormatEnum_ForumImage" xml:space="preserve">
     <value>Imagen completa para foros</value>
@@ -1046,10 +1046,10 @@
     <value>Miniatura enlazada como HTML</value>
   </data>
   <data name="LinkFormatEnum_LocalFilePath" xml:space="preserve">
-    <value>Ruta de archivo local</value>
+    <value>Ruta del archivo local</value>
   </data>
   <data name="LinkFormatEnum_LocalFilePathUri" xml:space="preserve">
-    <value>Ruta de archivo local como URI</value>
+    <value>Ruta del archivo local como URI</value>
   </data>
   <data name="LinkFormatEnum_ShortenedURL" xml:space="preserve">
     <value>URL acortada</value>
@@ -1067,7 +1067,7 @@
     <value>Miniatura enlazada para wiki</value>
   </data>
   <data name="MediaFire_Could_not_upload_file" xml:space="preserve">
-    <value>No se pudo cargar el archivo: {0}</value>
+    <value>No se pudo subir el archivo: {0}</value>
   </data>
   <data name="MediaFire_Invalid_response" xml:space="preserve">
     <value>Respuesta no válida</value>
@@ -1082,10 +1082,10 @@
     <value>ShareX - Autorización</value>
   </data>
   <data name="OAuthListenerWindow_Waiting_for_authorization_in_your_browser_to_complete" xml:space="preserve">
-    <value>Esperando a que se complete la autorización en el navegador...</value>
+    <value>Esperando a que finalice la autorización en el navegador...</value>
   </data>
   <data name="OAuthListener_Authorization_completed_successfully" xml:space="preserve">
-    <value>Autorización completada correctamente.</value>
+    <value>Autorización finalizada correctamente.</value>
   </data>
   <data name="OAuthListener_Authorization_did_not_succeed" xml:space="preserve">
     <value>La autorización no se completó.</value>
@@ -1094,7 +1094,7 @@
     <value>Parámetro de estado no válido.</value>
   </data>
   <data name="OAuthManager_Consumer_credentials_are_empty" xml:space="preserve">
-    <value>La clave, el secreto o la clave privada del consumidor están vacíos.</value>
+    <value>La clave, el secreto o la clave privada de consumidor están vacíos.</value>
   </data>
   <data name="OAuthManager_Unsupported_signature_method" xml:space="preserve">
     <value>Método de firma no compatible</value>
@@ -1103,7 +1103,7 @@
     <value>Carpeta raíz</value>
   </data>
   <data name="OwnCloud_Auto_expire_time_is_invalid" xml:space="preserve">
-    <value>El tiempo de caducidad automática de ownCloud no es válido.</value>
+    <value>El plazo de caducidad automático de ownCloud no es válido.</value>
   </data>
   <data name="OwnCloud_Credentials_are_empty" xml:space="preserve">
     <value>El nombre de usuario o la contraseña de ownCloud están vacíos.</value>
@@ -1114,7 +1114,7 @@ Código de estado: {1}
 Mensaje: {2}</value>
   </data>
   <data name="OwnCloud_Host_is_empty" xml:space="preserve">
-    <value>El servidor de ownCloud está vacío.</value>
+    <value>El host de ownCloud está vacío.</value>
   </data>
   <data name="ParserSelectWindow_ShareX_Select" xml:space="preserve">
     <value>ShareX - Seleccionar</value>
@@ -1153,7 +1153,7 @@ Mensaje: {2}</value>
     <value>Error al iniciar sesión en Pastebin.</value>
   </data>
   <data name="Plik_Host_is_empty" xml:space="preserve">
-    <value>El servidor de Plik está vacío.</value>
+    <value>El host de Plik está vacío.</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 día</value>
@@ -1225,7 +1225,7 @@ Mensaje: {2}</value>
     <value>Copiar URL acortada</value>
   </data>
   <data name="ResponseWindow_Copy_thumbnail_URL" xml:space="preserve">
-    <value>Copiar URL de miniatura</value>
+    <value>Copiar URL de la miniatura</value>
   </data>
   <data name="ResponseWindow_Deletion_URL" xml:space="preserve">
     <value>URL de eliminación</value>
@@ -1234,7 +1234,7 @@ Mensaje: {2}</value>
     <value>Encabezados</value>
   </data>
   <data name="ResponseWindow_Inspect_the_URLs_and_response_returned_by_the_destination" xml:space="preserve">
-    <value>Revisa las URL y la respuesta devueltas por el destino.</value>
+    <value>Inspeccionar las URLs y la respuesta devuelta por el destino.</value>
   </data>
   <data name="ResponseWindow_JSON_format" xml:space="preserve">
     <value>Formatear JSON</value>
@@ -1276,16 +1276,13 @@ Mensaje: {2}</value>
     <value>Estado code</value>
   </data>
   <data name="ResponseWindow_The_upload_completed_with_an_error" xml:space="preserve">
-    <value>La carga se completó con un error.</value>
+    <value>La subida ha finalizado con un error.</value>
   </data>
   <data name="ResponseWindow_Thumbnail_URL" xml:space="preserve">
-    <value>Miniatura URL</value>
+    <value>URL de la miniatura</value>
   </data>
   <data name="ResponseWindow_URL" xml:space="preserve">
     <value>URL</value>
-  </data>
-  <data name="ResponseWindow_Upload_response" xml:space="preserve">
-    <value>Respuesta de carga</value>
   </data>
   <data name="ResponseWindow_XML_format" xml:space="preserve">
     <value>Formatear XML</value>
@@ -1294,7 +1291,7 @@ Mensaje: {2}</value>
     <value>Error de formato.</value>
   </data>
   <data name="SFTP_Key_file_not_found" xml:space="preserve">
-    <value>Key archivo does not exist.</value>
+    <value>El archivo de claves no existe.</value>
   </data>
   <data name="Seafile_API_URL_is_empty" xml:space="preserve">
     <value>La URL de la API de Seafile está vacía.</value>
@@ -1313,13 +1310,13 @@ Texto: {2}</value>
     <value>Falta el token.</value>
   </data>
   <data name="SendSpace_Upload_information_is_missing" xml:space="preserve">
-    <value>Falta información de carga.</value>
+    <value>Falta información de subida.</value>
   </data>
   <data name="Streamable_Could_not_create_video" xml:space="preserve">
     <value>No se pudo crear el vídeo.</value>
   </data>
   <data name="Sul_Generic_error_contact_support" xml:space="preserve">
-    <value>Se produjo un error genérico. Contacta con support@s-ul.eu.</value>
+    <value>Se produjo un error genérico. Contactar con support@s-ul.eu.</value>
   </data>
   <data name="TextDestination_CustomTextUploader" xml:space="preserve">
     <value>Cargador de texto personalizado</value>
@@ -1367,13 +1364,13 @@ Texto: {2}</value>
     <value>{0:N0} carácter</value>
   </data>
   <data name="TextUploadWindow_Enter_or_paste_the_text_you_want_to_upload" xml:space="preserve">
-    <value>Introduce o pega el texto que quieres cargar.</value>
+    <value>Introducir o pegar el texto que se desea subir.</value>
   </data>
   <data name="TextUploadWindow_ShareX_Text_upload" xml:space="preserve">
-    <value>ShareX - Carga de texto</value>
+    <value>ShareX - Subida de texto</value>
   </data>
   <data name="TextUploadWindow_Text_upload" xml:space="preserve">
-    <value>Carga de texto</value>
+    <value>Subir texto</value>
   </data>
   <data name="TextUploadWindow_Upload" xml:space="preserve">
     <value>Subir</value>
@@ -1382,7 +1379,7 @@ Texto: {2}</value>
     <value>Búsqueda visual de Bing</value>
   </data>
   <data name="URLSharingServices_CustomURLSharingService" xml:space="preserve">
-    <value>Personalizado URL sharing servicio</value>
+    <value>Servicio para compartir URL personalizado</value>
   </data>
   <data name="URLSharingServices_Delicious" xml:space="preserve">
     <value>Delicious</value>
@@ -1421,16 +1418,16 @@ Texto: {2}</value>
     <value>Es necesario iniciar sesión.</value>
   </data>
   <data name="UploaderErrors_Refresh_access_token_failed" xml:space="preserve">
-    <value>No se pudo actualizar el token de acceso.</value>
+    <value>Error al actualizar el token de acceso.</value>
   </data>
   <data name="UploaderErrors_Service_login_is_required" xml:space="preserve">
     <value>Es necesario iniciar sesión en {0}.</value>
   </data>
   <data name="UploaderErrors_Upload_failed" xml:space="preserve">
-    <value>Error de carga.</value>
+    <value>Error al subir.</value>
   </data>
   <data name="Uploader_Authorization_information_missing" xml:space="preserve">
-    <value>Falta información de autorización. Abre primero la URL de autorización.</value>
+    <value>Falta información de autorización. Abrir primero la URL de autorización.</value>
   </data>
   <data name="Uploader_Error_message" xml:space="preserve">
     <value>Mensaje de error:</value>
@@ -1514,12 +1511,15 @@ Texto: {2}</value>
     <value>No listado</value>
   </data>
   <data name="YouTube_Upload_failed" xml:space="preserve">
-    <value>Error de carga: {0}</value>
+    <value>Error al subir: {0}</value>
   </data>
   <data name="YouTube_Upload_rejected" xml:space="preserve">
-    <value>Carga rechazada: {0}</value>
+    <value>Subida rechazada: {0}</value>
   </data>
   <data name="Yourls_Credentials_missing" xml:space="preserve">
     <value>Falta la firma o el nombre de usuario/contraseña.</value>
+  </data>
+  <data name="ResponseWindow_Upload_response" xml:space="preserve">
+    <value>Respuesta de la subida</value>
   </data>
 </root>

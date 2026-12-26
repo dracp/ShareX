@@ -59,13 +59,13 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="ActionsCodeMenuEntry_FilePath_File_path" xml:space="preserve">
-    <value>Ruta de archivo</value>
+    <value>Ruta del archivo</value>
   </data>
   <data name="ActionsCodeMenuEntry_OutputFilePath_File_path_without_extension____Output_file_name_extension_" xml:space="preserve">
-    <value>Ruta de archivos sin extensión + "Extension de nombre de archivo de salida"</value>
+    <value>Ruta del archivo con la extensión del nombre del archivo de salida</value>
   </data>
   <data name="AfterCaptureTasks_AddImageEffects" xml:space="preserve">
-    <value>Añadir efectos de imagen / marca de agua</value>
+    <value>Añadir efectos de imágenes</value>
   </data>
   <data name="AfterCaptureTasks_AnalyzeImage" xml:space="preserve">
     <value>Analizar imagen</value>
@@ -83,7 +83,7 @@
     <value>Copiar el archivo al portapapeles</value>
   </data>
   <data name="AfterCaptureTasks_CopyFolderPathToClipboard" xml:space="preserve">
-    <value>Copiar ruta de carpeta to portapapeles</value>
+    <value>Copiar la ruta de la carpeta al portapapeles</value>
   </data>
   <data name="AfterCaptureTasks_CopyImageToClipboard" xml:space="preserve">
     <value>Copiar imagen al portapapeles</value>
@@ -95,7 +95,7 @@
     <value>Reconocer texto (OCR)</value>
   </data>
   <data name="AfterCaptureTasks_OpenInPhotoEditor" xml:space="preserve">
-    <value>Abrir en el editor de fotos</value>
+    <value>Abrir en editor de fotos</value>
   </data>
   <data name="AfterCaptureTasks_PerformActions" xml:space="preserve">
     <value>Realizar acciones</value>
@@ -104,13 +104,13 @@
     <value>Anclar a la pantalla</value>
   </data>
   <data name="AfterCaptureTasks_SaveImageToFile" xml:space="preserve">
-    <value>Guardar imagen a archivo</value>
+    <value>Guardar imagen en un archivo</value>
   </data>
   <data name="AfterCaptureTasks_SaveImageToFileWithDialog" xml:space="preserve">
-    <value>Guardar imagen a archivo...</value>
+    <value>Guardar imagen en un archivo como...</value>
   </data>
   <data name="AfterCaptureTasks_SaveThumbnailImageToFile" xml:space="preserve">
-    <value>Guardar imagen en miniatura a archivo</value>
+    <value>Guardar imagen en miniatura en un archivo</value>
   </data>
   <data name="AfterCaptureTasks_ScanQRCode" xml:space="preserve">
     <value>Escanear código QR</value>
@@ -119,19 +119,19 @@
     <value>Imprimir imagen</value>
   </data>
   <data name="AfterCaptureTasks_ShowAfterCaptureWindow" xml:space="preserve">
-    <value>Show "After captura" ventana</value>
+    <value>Mostrar ventana "Después de la captura"</value>
   </data>
   <data name="AfterCaptureTasks_ShowBeforeUploadWindow" xml:space="preserve">
-    <value>Show "Before subida" ventana</value>
+    <value>Mostrar ventana "Antes de la subida"</value>
   </data>
   <data name="AfterCaptureTasks_ShowInExplorer" xml:space="preserve">
-    <value>Show archivo in explorer</value>
+    <value>Mostrar archivo en el explorador</value>
   </data>
   <data name="AfterCaptureTasks_ShowQuickTaskMenu" xml:space="preserve">
-    <value>Show quick task menú</value>
+    <value>Mostrar menú de tareas rápidas</value>
   </data>
   <data name="AfterCaptureTasks_UploadImageToHost" xml:space="preserve">
-    <value>Subir imagen a host</value>
+    <value>Subir imagen al host</value>
   </data>
   <data name="AfterUploadTasks_CopyURLToClipboard" xml:space="preserve">
     <value>Copiar URL al portapapeles</value>
@@ -143,22 +143,22 @@
     <value>Compartir URL</value>
   </data>
   <data name="AfterUploadTasks_ShowAfterUploadWindow" xml:space="preserve">
-    <value>Show "After subida" ventana</value>
+    <value>Mostrar ventana "Después de la subida"</value>
   </data>
   <data name="AfterUploadTasks_ShowQRCode" xml:space="preserve">
-    <value>Mostrar ventana de QR código</value>
+    <value>Mostrar ventana de código QR</value>
   </data>
   <data name="AfterUploadTasks_UseURLShortener" xml:space="preserve">
     <value>Acortar URL</value>
   </data>
   <data name="AppVeyorUpdateChecker_Deployment_file_not_found" xml:space="preserve">
-    <value>No se pudo encontrar el archivo «{0}».</value>
+    <value>No se ha encontrado el archivo "{0}".</value>
   </data>
   <data name="AppVeyorUpdateChecker_Latest_build_unsuccessful" xml:space="preserve">
     <value>La compilación más reciente del proyecto no se completó correctamente.</value>
   </data>
   <data name="AppVeyorUpdateChecker_Release_build_not_found" xml:space="preserve">
-    <value>No se pudo encontrar una compilación de versión correcta.</value>
+    <value>No se ha encontrado ninguna compilación Release satisfactoria.</value>
   </data>
   <data name="ArrowHeadDirection_Both" xml:space="preserve">
     <value>Ambos</value>
@@ -194,7 +194,7 @@
     <value>Sólido</value>
   </data>
   <data name="CMYK_ToString_Cyan___0_0_0____Magenta___1_0_0____Yellow___2_0_0____Key___3_0_0__" xml:space="preserve">
-    <value>Cian: {0:0.0}%, Magenta: {1:0.0}%, Amarillo: {2:0.0}%, Clave: {3:0.0}%</value>
+    <value>Cian: {0:0.0}%, Magenta: {1:0.0}%, Amarillo: {2:0.0}%, Negro: {3:0.0}%</value>
   </data>
   <data name="CodeMenuEntryFilename_RandomAdjective" xml:space="preserve">
     <value>Adjetivo aleatorio</value>
@@ -212,7 +212,7 @@
     <value>Valor hexadecimal azul (00-FF)</value>
   </data>
   <data name="CodeMenuEntryPixelInfo_Blue_normalized" xml:space="preserve">
-    <value>Color azul (0-1). Especifique la precisión decimal con {n}; el valor predeterminado es 3.</value>
+    <value>Color azul (0-1). Especificar precisión decimal con {n}; el valor por defecto es 3.</value>
   </data>
   <data name="CodeMenuEntryPixelInfo_Color_name" xml:space="preserve">
     <value>Nombre del color</value>
@@ -230,7 +230,7 @@
     <value>Valor hexadecimal verde (00-FF)</value>
   </data>
   <data name="CodeMenuEntryPixelInfo_Green_normalized" xml:space="preserve">
-    <value>Color verde (0-1). Especifique la precisión decimal con {n}; el valor predeterminado es 3.</value>
+    <value>Color verde (0-1). Especificar precisión decimal con {n}; el valor por defecto es 3.</value>
   </data>
   <data name="CodeMenuEntryPixelInfo_Hex_lowercase" xml:space="preserve">
     <value>Valor hexadecimal del color (minúsculas)</value>
@@ -257,7 +257,7 @@
     <value>Valor hexadecimal rojo (00-FF)</value>
   </data>
   <data name="CodeMenuEntryPixelInfo_Red_normalized" xml:space="preserve">
-    <value>Color rojo (0-1). Especifique la precisión decimal con {n}; el valor predeterminado es 3.</value>
+    <value>Color rojo (0-1). Especificar precisión decimal con {n}; el valor por defecto es 3.</value>
   </data>
   <data name="CodeMenuEntryPixelInfo_X_position" xml:space="preserve">
     <value>Posición X</value>
@@ -341,10 +341,10 @@
     <value>Aceptar</value>
   </data>
   <data name="ColorPickerWindow_Pick_from_clipboard" xml:space="preserve">
-    <value>Elegir color del portapapeles</value>
+    <value>Elegir color desde el portapapeles</value>
   </data>
   <data name="ColorPickerWindow_Pick_from_screen" xml:space="preserve">
-    <value>Elegir color de la pantalla...</value>
+    <value>Elegir color desde la pantalla...</value>
   </data>
   <data name="ColorPickerWindow_Previous" xml:space="preserve">
     <value>Anterior</value>
@@ -371,13 +371,13 @@
     <value>Amarillo %</value>
   </data>
   <data name="CustomUploaderDestinationType_FileUploader" xml:space="preserve">
-    <value>Archivo subidaer</value>
+    <value>Cargador de archivos</value>
   </data>
   <data name="CustomUploaderDestinationType_ImageUploader" xml:space="preserve">
-    <value>Imagen subidaer</value>
+    <value>Cargador de imágenes</value>
   </data>
   <data name="CustomUploaderDestinationType_TextUploader" xml:space="preserve">
-    <value>Text subidaer</value>
+    <value>Cargador de texto</value>
   </data>
   <data name="CustomUploaderDestinationType_URLSharingService" xml:space="preserve">
     <value>URL sharing servicio</value>
@@ -404,10 +404,10 @@
     <value>Nombre del archivo: {0}</value>
   </data>
   <data name="DownloaderForm_DownloaderForm_Waiting_" xml:space="preserve">
-    <value>Esperando.</value>
+    <value>Esperando...</value>
   </data>
   <data name="DownloaderForm_FileDownloader_ProgressChanged_DownloadSpeed" xml:space="preserve">
-    <value>Descargar speed</value>
+    <value>Velocidad de descarga</value>
   </data>
   <data name="DownloaderForm_FileDownloader_ProgressChanged_FileSize" xml:space="preserve">
     <value>Archivo tamaño</value>
@@ -419,19 +419,19 @@
     <value>Cancelar</value>
   </data>
   <data name="DownloaderForm_StartDownload_Downloading_" xml:space="preserve">
-    <value>Descargando.</value>
+    <value>Descargando...</value>
   </data>
   <data name="DownloaderForm_StartDownload_Getting_file_size_" xml:space="preserve">
-    <value>Obtener el tamaño del archivo.</value>
+    <value>Determinando el tamaño del archivo...</value>
   </data>
   <data name="DownloaderForm_fileDownloader_DownloadCompleted_Download_completed_" xml:space="preserve">
-    <value>Descarga completa</value>
+    <value>Descarga finalizada.</value>
   </data>
   <data name="DownloaderForm_fileDownloader_DownloadCompleted_Install" xml:space="preserve">
     <value>Instalar</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>Descargue actualizaciones de ShareX y otros archivos necesarios.</value>
+    <value>Descarga las actualizaciones de ShareX y el resto de archivos necesarios.</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>Descargar</value>
@@ -443,24 +443,24 @@
     <value>Firma digital no válida</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>Windows no pudo comprobar una firma digital válida para el instalador descargado. Es posible que el archivo se haya modificado o que no sea un instalador oficial de ShareX.
+    <value>Windows no pudo verificar que el instalador descargado tuviera una firma digital válida. Es posible que el archivo haya sido modificado o que no sea un instalador oficial de ShareX.
 
-¿Desea ejecutarlo de todos modos?</value>
+¿Ejecutar de todos modos?</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
     <value>ShareX - Descargador de archivos</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
-    <value>Absolute tamaño</value>
+    <value>Tamaño absoluto</value>
   </data>
   <data name="DrawImageSizeMode_DontResize" xml:space="preserve">
-    <value>Don't retamaño</value>
+    <value>Sin cambio de tamaño</value>
   </data>
   <data name="DrawImageSizeMode_PercentageOfCanvas" xml:space="preserve">
     <value>Porcentaje del lienzo</value>
   </data>
   <data name="DrawImageSizeMode_PercentageOfWatermark" xml:space="preserve">
-    <value>Percentage of imagen</value>
+    <value>Porcentaje de la imagen</value>
   </data>
   <data name="EDataType_Default" xml:space="preserve">
     <value>Predeterminado</value>
@@ -487,7 +487,7 @@
     <value>Error</value>
   </data>
   <data name="ErrorWindow_Description" xml:space="preserve">
-    <value>Revise los detalles siguientes o utilice las opciones de asistencia disponibles.</value>
+    <value>Revisar los detalles que aparecen a continuación o usar las opciones de asistencia disponibles.</value>
   </data>
   <data name="ErrorWindow_Heading" xml:space="preserve">
     <value>Se produjo un error</value>
@@ -517,13 +517,13 @@
     <value>Cargador de archivos personalizado</value>
   </data>
   <data name="FileDestination_Email" xml:space="preserve">
-    <value>Email</value>
+    <value>Correo electrónico</value>
   </data>
   <data name="FileDestination_SharedFolder" xml:space="preserve">
     <value>Carpeta compartida</value>
   </data>
   <data name="FileExistAction_Ask" xml:space="preserve">
-    <value>Preguntarle qué hacer</value>
+    <value>Preguntar qué hacer</value>
   </data>
   <data name="FileExistAction_Cancel" xml:space="preserve">
     <value>No guardar</value>
@@ -541,10 +541,10 @@
     <value>Cuantificador adaptativo de 256 colores</value>
   </data>
   <data name="GIFQuality_Bit4" xml:space="preserve">
-    <value>16 colores de Octree cuantificador</value>
+    <value>Cuantificador Octree de 16 colores</value>
   </data>
   <data name="GIFQuality_Bit8" xml:space="preserve">
-    <value>256 colores de Octree cuantificador (Codificación lenta pero de mejor calidad)</value>
+    <value>Cuantificador Octree de 256 colores (codificación lenta pero de mejor calidad)</value>
   </data>
   <data name="GIFQuality_Default" xml:space="preserve">
     <value>Codificación predeterminada .NET (Codificación rápida pero de calidad media)</value>
@@ -556,7 +556,7 @@
     <value>Hue: {0:0.0}°, Saturación: {1:0.0}%, Brillo: {2:0.0}%</value>
   </data>
   <data name="Helpers_CreateDirectoryIfNotExist_Create_failed_" xml:space="preserve">
-    <value>No se pudo crear el directorio, comprobar la configuración de ruta.</value>
+    <value>No se pudo crear el directorio.</value>
   </data>
   <data name="Helpers_OpenFile_File_not_exist_" xml:space="preserve">
     <value>Archivo does not exist:</value>
@@ -598,7 +598,7 @@
     <value>Win</value>
   </data>
   <data name="HotkeyType_AbortScreenRecording" xml:space="preserve">
-    <value>Abort grabación de pantalla</value>
+    <value>Interrumpir grabación de pantalla</value>
   </data>
   <data name="HotkeyType_ActiveMonitor" xml:space="preserve">
     <value>Capturar monitor activo</value>
@@ -607,10 +607,10 @@
     <value>Capturar ventana activa</value>
   </data>
   <data name="HotkeyType_ActiveWindowBorderless" xml:space="preserve">
-    <value>Make active ventana bordeless</value>
+    <value>Crear ventana activa sin bordes</value>
   </data>
   <data name="HotkeyType_ActiveWindowTopMost" xml:space="preserve">
-    <value>Make active ventana superior most</value>
+    <value>Colocar la ventana activa siempre encima</value>
   </data>
   <data name="HotkeyType_AnalyzeImage" xml:space="preserve">
     <value>Analizar imagen</value>
@@ -625,16 +625,16 @@
     <value>Eliminador de fondo</value>
   </data>
   <data name="HotkeyType_BorderlessWindow" xml:space="preserve">
-    <value>Bordeless ventana</value>
+    <value>Ventana sin bordes</value>
   </data>
   <data name="HotkeyType_Category_Other" xml:space="preserve">
-    <value>Otro</value>
+    <value>Otros</value>
   </data>
   <data name="HotkeyType_Category_ScreenCapture" xml:space="preserve">
-    <value>Pantalla captura</value>
+    <value>Capturar pantalla</value>
   </data>
   <data name="HotkeyType_Category_ScreenRecord" xml:space="preserve">
-    <value>Pantalla record</value>
+    <value>Grabar pantalla</value>
   </data>
   <data name="HotkeyType_Category_Tools" xml:space="preserve">
     <value>Herramientas</value>
@@ -652,22 +652,22 @@
     <value>Subir desde el portapapeles con visor de contenido</value>
   </data>
   <data name="HotkeyType_ClipboardViewer" xml:space="preserve">
-    <value>Portapapeles viewer</value>
+    <value>Visor del portapapeles</value>
   </data>
   <data name="HotkeyType_ColorPicker" xml:space="preserve">
     <value>Selector de color</value>
   </data>
   <data name="HotkeyType_CustomRegion" xml:space="preserve">
-    <value>Captura pre configured región</value>
+    <value>Capturar región pre-configurada</value>
   </data>
   <data name="HotkeyType_CustomWindow" xml:space="preserve">
-    <value>Captura pre configured ventana</value>
+    <value>Capturar ventana pre-configurada</value>
   </data>
   <data name="HotkeyType_DisableHotkeys" xml:space="preserve">
-    <value>Deshabilitar/habilitar teclas de acceso rápido</value>
+    <value>Desactivar/Activar atajos de teclado</value>
   </data>
   <data name="HotkeyType_DragDropUpload" xml:space="preserve">
-    <value>Arrastrar y soltar subida</value>
+    <value>Subir mediante arrastrar y soltar</value>
   </data>
   <data name="HotkeyType_ExitShareX" xml:space="preserve">
     <value>Salir de ShareX</value>
@@ -676,7 +676,7 @@
     <value>Subir archivo</value>
   </data>
   <data name="HotkeyType_FolderUpload" xml:space="preserve">
-    <value>Carpeta de subir</value>
+    <value>Subir carpeta</value>
   </data>
   <data name="HotkeyType_HashCheck" xml:space="preserve">
     <value>Verificación hash</value>
@@ -685,10 +685,10 @@
     <value>Convertidor de iconos</value>
   </data>
   <data name="HotkeyType_ImageBeautifier" xml:space="preserve">
-    <value>Imagen beautifier</value>
+    <value>Embellecedor de imágenes</value>
   </data>
   <data name="HotkeyType_ImageCombiner" xml:space="preserve">
-    <value>Imagen combiner</value>
+    <value>Combinador de imágenes</value>
   </data>
   <data name="HotkeyType_ImageComparer" xml:space="preserve">
     <value>Comparador de imágenes</value>
@@ -697,31 +697,31 @@
     <value>Convertidor de imágenes</value>
   </data>
   <data name="HotkeyType_ImageEditor" xml:space="preserve">
-    <value>Editaror de imágenes</value>
+    <value>Editor de imágenes</value>
   </data>
   <data name="HotkeyType_ImageEffects" xml:space="preserve">
-    <value>Efectos de imagen</value>
+    <value>Efectos de imágenes</value>
   </data>
   <data name="HotkeyType_ImageResizer" xml:space="preserve">
     <value>Redimensionador de imágenes</value>
   </data>
   <data name="HotkeyType_ImageSplitter" xml:space="preserve">
-    <value>Imagen splitter</value>
+    <value>Divisor de imágenes</value>
   </data>
   <data name="HotkeyType_ImageThumbnailer" xml:space="preserve">
-    <value>Imagen miniaturaer</value>
+    <value>Generador de miniaturas</value>
   </data>
   <data name="HotkeyType_ImageViewer" xml:space="preserve">
-    <value>Imagen viewer</value>
+    <value>Visor de imágenes</value>
   </data>
   <data name="HotkeyType_ImageWatermark" xml:space="preserve">
     <value>Marca de agua de imagen</value>
   </data>
   <data name="HotkeyType_IndexFolder" xml:space="preserve">
-    <value>Carpeta de índice</value>
+    <value>Indexador de carpetas</value>
   </data>
   <data name="HotkeyType_InspectWindow" xml:space="preserve">
-    <value>Inspect ventana</value>
+    <value>Inspeccionar ventana</value>
   </data>
   <data name="HotkeyType_LastRegion" xml:space="preserve">
     <value>Capturar última región</value>
@@ -733,31 +733,31 @@
     <value>Prueba de monitor</value>
   </data>
   <data name="HotkeyType_MouseHighlighter" xml:space="preserve">
-    <value>Alternar el resaltador del ratón</value>
+    <value>Activar/Desactivar resaltador del ratón</value>
   </data>
   <data name="HotkeyType_NetworkMonitor" xml:space="preserve">
     <value>Monitor de red</value>
   </data>
   <data name="HotkeyType_None" xml:space="preserve">
-    <value>Ninguno</value>
+    <value>Ninguna</value>
   </data>
   <data name="HotkeyType_OCR" xml:space="preserve">
     <value>OCR</value>
   </data>
   <data name="HotkeyType_OpenHistory" xml:space="preserve">
-    <value>Abrir history ventana</value>
+    <value>Abrir ventana del historial</value>
   </data>
   <data name="HotkeyType_OpenImageHistory" xml:space="preserve">
-    <value>Abrir imagen history ventana</value>
+    <value>Abrir ventana del historial de imágenes</value>
   </data>
   <data name="HotkeyType_OpenMainWindow" xml:space="preserve">
-    <value>Abrir main ventana</value>
+    <value>Abrir ventana principal</value>
   </data>
   <data name="HotkeyType_OpenScreenshotsFolder" xml:space="preserve">
-    <value>Abrir la carpeta de capturas de pantalla</value>
+    <value>Abrir carpeta de capturas de pantalla</value>
   </data>
   <data name="HotkeyType_PauseScreenRecording" xml:space="preserve">
-    <value>Pause grabación de pantalla</value>
+    <value>Pausar grabación de pantalla</value>
   </data>
   <data name="HotkeyType_PhotoEditor" xml:space="preserve">
     <value>Editor de fotos</value>
@@ -766,16 +766,16 @@
     <value>Anclar a la pantalla</value>
   </data>
   <data name="HotkeyType_PinToScreenCloseAll" xml:space="preserve">
-    <value>Pin to pantalla (Close all)</value>
+    <value>Anclar a la pantalla (cerrar todo)</value>
   </data>
   <data name="HotkeyType_PinToScreenFromClipboard" xml:space="preserve">
-    <value>Pin to pantalla (From portapapeles)</value>
+    <value>Anclar a la pantalla (desde el portapapeles)</value>
   </data>
   <data name="HotkeyType_PinToScreenFromFile" xml:space="preserve">
-    <value>Pin to pantalla (From archivo)</value>
+    <value>Anclar a la pantalla (desde un archivo)</value>
   </data>
   <data name="HotkeyType_PinToScreenFromScreen" xml:space="preserve">
-    <value>Pin to pantalla (From pantalla)</value>
+    <value>Anclar a la pantalla (desde la pantalla)</value>
   </data>
   <data name="HotkeyType_PixelEditor" xml:space="preserve">
     <value>Editor de píxeles</value>
@@ -784,16 +784,16 @@
     <value>Capturar pantalla completa</value>
   </data>
   <data name="HotkeyType_QRCode" xml:space="preserve">
-    <value>QR código</value>
+    <value>Código QR</value>
   </data>
   <data name="HotkeyType_QRCodeDecodeFromScreen" xml:space="preserve">
-    <value>QR code (Scan pantalla)</value>
+    <value>Código QR (Escanear pantalla)</value>
   </data>
   <data name="HotkeyType_QRCodeScanRegion" xml:space="preserve">
-    <value>QR code (Scan región)</value>
+    <value>Código QR (Escanear región)</value>
   </data>
   <data name="HotkeyType_RectangleRegion" xml:space="preserve">
-    <value>Capturar región rectángulo</value>
+    <value>Capturar región</value>
   </data>
   <data name="HotkeyType_RectangleTransparent" xml:space="preserve">
     <value>Capturar región (transparente)</value>
@@ -802,61 +802,61 @@
     <value>Medir</value>
   </data>
   <data name="HotkeyType_ScreenColorPicker" xml:space="preserve">
-    <value>Pantalla de selector de color</value>
+    <value>Selector de color en pantalla</value>
   </data>
   <data name="HotkeyType_ScreenRecorder" xml:space="preserve">
-    <value>Grabación de la pantalla (FFmpeg)</value>
+    <value>Iniciar/Detener grabación de pantalla</value>
   </data>
   <data name="HotkeyType_ScreenRecorderActiveWindow" xml:space="preserve">
-    <value>Iniciar/Detener grabación de pantalla using active ventana región</value>
+    <value>Iniciar/Detener grabación de pantalla usando región de ventana activa</value>
   </data>
   <data name="HotkeyType_ScreenRecorderCustomRegion" xml:space="preserve">
-    <value>Iniciar/Detener grabación de pantalla using pre configured región</value>
+    <value>Iniciar/Detener grabación de pantalla usando región pre-configurada</value>
   </data>
   <data name="HotkeyType_ScreenRecorderGIF" xml:space="preserve">
-    <value>Grabación de la pantalla (GIF)</value>
+    <value>Iniciar/Detener grabación de pantalla (GIF)</value>
   </data>
   <data name="HotkeyType_ScreenRecorderGIFActiveWindow" xml:space="preserve">
-    <value>Iniciar/Detener grabación de pantalla (GIF) using active ventana región</value>
+    <value>Iniciar/Detener grabación de pantalla (GIF) usando región de ventana activa</value>
   </data>
   <data name="HotkeyType_ScreenRecorderGIFCustomRegion" xml:space="preserve">
-    <value>Iniciar/Detener grabación de pantalla (GIF) using pre configured región</value>
+    <value>Iniciar/Detener grabación de pantalla (GIF) usando región pre-configurada</value>
   </data>
   <data name="HotkeyType_ScrollingCapture" xml:space="preserve">
-    <value>Iniciar/Detener scrolling captura</value>
+    <value>Iniciar/Detener captura con desplazamiento</value>
   </data>
   <data name="HotkeyType_ShortenURL" xml:space="preserve">
     <value>Acortar URL</value>
   </data>
   <data name="HotkeyType_StartAutoCapture" xml:space="preserve">
-    <value>Iniciar captura automática utilizando última región</value>
+    <value>Iniciar captura automática usando última región</value>
   </data>
   <data name="HotkeyType_StartScreenRecorder" xml:space="preserve">
-    <value>Iniciar grabación de la pantalla (FFmpeg) utilizando la última región</value>
+    <value>Iniciar/Detener grabación de pantalla (FFmpeg) usando la última región</value>
   </data>
   <data name="HotkeyType_StartScreenRecorderGIF" xml:space="preserve">
-    <value>Iniciar grabación de la pantalla (GIF) utilizando la última región</value>
+    <value>Iniciar/Detener grabación de pantalla (GIF) usando la última región</value>
   </data>
   <data name="HotkeyType_StopAutoCapture" xml:space="preserve">
-    <value>Detener auto captura</value>
+    <value>Detener captura automática</value>
   </data>
   <data name="HotkeyType_StopScreenRecording" xml:space="preserve">
     <value>Detener grabación de pantalla</value>
   </data>
   <data name="HotkeyType_StopUploads" xml:space="preserve">
-    <value>Detener todas las subidas activos</value>
+    <value>Detener todas las subidas activas</value>
   </data>
   <data name="HotkeyType_StripMetadata" xml:space="preserve">
     <value>Quitar metadatos</value>
   </data>
   <data name="HotkeyType_ToggleActionsToolbar" xml:space="preserve">
-    <value>Alternar barra de herramientas de acciones</value>
+    <value>Mostrar/Ocultar barra de herramientas de acciones</value>
   </data>
   <data name="HotkeyType_ToggleTrayMenu" xml:space="preserve">
-    <value>Toggle tray menú</value>
+    <value>Activar/Desactivar menú de la bandeja</value>
   </data>
   <data name="HotkeyType_UploadText" xml:space="preserve">
-    <value>Subir text</value>
+    <value>Subir texto</value>
   </data>
   <data name="HotkeyType_UploadURL" xml:space="preserve">
     <value>Subir desde URL</value>
@@ -865,13 +865,13 @@
     <value>Convertidor de vídeo</value>
   </data>
   <data name="HotkeyType_VideoThumbnailer" xml:space="preserve">
-    <value>Video miniaturaer</value>
+    <value>Generador de miniaturas de vídeo</value>
   </data>
   <data name="HotkeyType_VideoTrimmer" xml:space="preserve">
     <value>Recortador de vídeo</value>
   </data>
   <data name="ImageDestination_CustomImageUploader" xml:space="preserve">
-    <value>Cargador de imágenes personalizados</value>
+    <value>Cargador de imágenes personalizado</value>
   </data>
   <data name="ImageDestination_FileUploader" xml:space="preserve">
     <value>Cargador de archivos</value>
@@ -904,19 +904,19 @@
     <value>Cuadrado grande</value>
   </data>
   <data name="ImgurThumbnailType_Huge_Thumbnail" xml:space="preserve">
-    <value>Huge miniatura</value>
+    <value>Miniatura muy grande</value>
   </data>
   <data name="ImgurThumbnailType_Large_Thumbnail" xml:space="preserve">
-    <value>Large miniatura</value>
+    <value>Miniatura grande</value>
   </data>
   <data name="ImgurThumbnailType_Medium_Thumbnail" xml:space="preserve">
-    <value>Medium miniatura</value>
+    <value>Miniatura mediana</value>
   </data>
   <data name="ImgurThumbnailType_Small_Square" xml:space="preserve">
     <value>Cuadrado pequeño</value>
   </data>
   <data name="ImgurThumbnailType_Small_Thumbnail" xml:space="preserve">
-    <value>Small miniatura</value>
+    <value>Miniatura pequeña</value>
   </data>
   <data name="InputBoxWindow_Default_title" xml:space="preserve">
     <value>Entrada</value>
@@ -931,7 +931,7 @@
     <value>No</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_OK" xml:space="preserve">
-    <value>OK</value>
+    <value>Aceptar</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Yes" xml:space="preserve">
     <value>Sí</value>
@@ -1009,7 +1009,7 @@
     <value>Imprimir</value>
   </data>
   <data name="PrintHelper_Invalid_printer_message" xml:space="preserve">
-    <value>La impresora «{0}» no existe. Se continuará con la impresora predeterminada de Windows. Puede establecer otra impresora predeterminada en la configuración de la aplicación.</value>
+    <value>La impresora "{0}" no existe. Se continuará con la impresora predeterminada de Windows. Se puede establecer otra impresora predeterminada en la configuración de la aplicación.</value>
   </data>
   <data name="PrintHelper_Invalid_printer_name" xml:space="preserve">
     <value>Nombre de impresora no válido</value>
@@ -1027,7 +1027,7 @@
     <value>Centrar la posición de la imagen</value>
   </data>
   <data name="PrintWindow_Description" xml:space="preserve">
-    <value>Configure la posición y la escala de la imagen.</value>
+    <value>Configura el emplazamiento y escalado de las imágenes.</value>
   </data>
   <data name="PrintWindow_Heading" xml:space="preserve">
     <value>Opciones de impresión</value>
@@ -1040,9 +1040,6 @@
   </data>
   <data name="PrintWindow_Preview" xml:space="preserve">
     <value>Vista previa...</value>
-  </data>
-  <data name="PrintWindow_PrintingUnavailable" xml:space="preserve">
-    <value>La impresión no está disponible en este entorno de escritorio.</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
     <value>ShareX - Opciones de impresión</value>
@@ -1096,16 +1093,16 @@
     <value>Carácter alfanumérico no ambiguo aleatorio (repetir usando {n})</value>
   </data>
   <data name="RegionCaptureAction_CancelCapture" xml:space="preserve">
-    <value>Cancel captura</value>
+    <value>Cancelar captura</value>
   </data>
   <data name="RegionCaptureAction_CaptureActiveMonitor" xml:space="preserve">
-    <value>Captura active monitor</value>
+    <value>Capturar monitor activo</value>
   </data>
   <data name="RegionCaptureAction_CaptureFullscreen" xml:space="preserve">
-    <value>Captura fullpantalla</value>
+    <value>Capturar pantalla completa</value>
   </data>
   <data name="RegionCaptureAction_CaptureLastRegion" xml:space="preserve">
-    <value>Captura last región</value>
+    <value>Capturar última región</value>
   </data>
   <data name="RegionCaptureAction_CaptureSelection" xml:space="preserve">
     <value>Capturar región seleccionada</value>
@@ -1114,10 +1111,10 @@
     <value>No hacer nada</value>
   </data>
   <data name="RegionCaptureAction_RemoveShape" xml:space="preserve">
-    <value>Quitar shape</value>
+    <value>Quitar forma</value>
   </data>
   <data name="RegionCaptureAction_RemoveShapeCancelCapture" xml:space="preserve">
-    <value>Quitar shape or cancel captura</value>
+    <value>Quitar forma o cancelar captura</value>
   </data>
   <data name="RegionCaptureAction_SwapToolType" xml:space="preserve">
     <value>Cambiar tipo de herramienta</value>
@@ -1126,7 +1123,7 @@
     <value>Cambiar el tamaño de la lupa</value>
   </data>
   <data name="RegionCaptureMagnifierScrollAction_Zoom" xml:space="preserve">
-    <value>Ampliar la lupa</value>
+    <value>Lupa con zoom</value>
   </data>
   <data name="ReplCodeMenuCategory_Computer" xml:space="preserve">
     <value>Equipo</value>
@@ -1150,52 +1147,52 @@
     <value>Nombre de equipo</value>
   </data>
   <data name="ReplCodeMenuEntry_d_Current_day" xml:space="preserve">
-    <value>Día actual</value>
+    <value>Día</value>
   </data>
   <data name="ReplCodeMenuEntry_guid_Random_guid" xml:space="preserve">
     <value>GUID aleatorio</value>
   </data>
   <data name="ReplCodeMenuEntry_h_Current_hour" xml:space="preserve">
-    <value>Hora actual</value>
+    <value>Hora</value>
   </data>
   <data name="ReplCodeMenuEntry_height_Gets_image_height" xml:space="preserve">
     <value>Altura de la imagen</value>
   </data>
   <data name="ReplCodeMenuEntry_iAa_Auto_increment_alphanumeric_all" xml:space="preserve">
-    <value>Auto increment alphanumeric case-sensitive (0 pad izquierda using {n})</value>
+    <value>Incremento automático alfanumérico con distinción entre mayúsculas y minúsculas (relleno a la izquierda con 0 usando {n})</value>
   </data>
   <data name="ReplCodeMenuEntry_i_Auto_increment_number" xml:space="preserve">
-    <value>Incrementar número automáticamente (rellenar con 0 a la izquierda usando {n})</value>
+    <value>Incremento automático numérico (relleno a la izquierda con 0 usando {n})</value>
   </data>
   <data name="ReplCodeMenuEntry_ia_Auto_increment_alphanumeric" xml:space="preserve">
-    <value>Auto increment alphanumeric case-insensitive (0 pad izquierda using {n})</value>
+    <value>Incremento automático alfanumérico sin distinción entre mayúsculas y minúsculas (relleno a la izquierda con 0 usando {n})</value>
   </data>
   <data name="ReplCodeMenuEntry_ib_Auto_increment_base_alphanumeric" xml:space="preserve">
     <value>Incremento automático en base {n} usando alfanuméricos (1 &lt; n &lt; 63)</value>
   </data>
   <data name="ReplCodeMenuEntry_ix_Auto_increment_hexadecimal" xml:space="preserve">
-    <value>Auto increment hexadecimal (0 pad izquierda using {n})</value>
+    <value>Incremento automático hexadecimal (relleno a la izquierda con 0 usando {n})</value>
   </data>
   <data name="ReplCodeMenuEntry_mi_Current_minute" xml:space="preserve">
-    <value>Minuto actual</value>
+    <value>Minuto</value>
   </data>
   <data name="ReplCodeMenuEntry_mo_Current_month" xml:space="preserve">
-    <value>Mes actual</value>
+    <value>Mes</value>
   </data>
   <data name="ReplCodeMenuEntry_mon2_Current_month_name__English_" xml:space="preserve">
-    <value>Nombre actual mes (Inglés)</value>
+    <value>Nombre del mes (inglés)</value>
   </data>
   <data name="ReplCodeMenuEntry_mon_Current_month_name__Local_language_" xml:space="preserve">
-    <value>Nombre del mes actual (lengua local)</value>
+    <value>Nombre del mes (idioma local)</value>
   </data>
   <data name="ReplCodeMenuEntry_ms_Current_millisecond" xml:space="preserve">
-    <value>Milisegundo actual</value>
+    <value>Milisegundo</value>
   </data>
   <data name="ReplCodeMenuEntry_n_New_line" xml:space="preserve">
     <value>Nueva línea</value>
   </data>
   <data name="ReplCodeMenuEntry_pm_Gets_AM_PM" xml:space="preserve">
-    <value>Obtiene AM / PM</value>
+    <value>AM/PM</value>
   </data>
   <data name="ReplCodeMenuEntry_pn_Process_name_of_active_window" xml:space="preserve">
     <value>Nombre del proceso de la ventana activa</value>
@@ -1213,7 +1210,7 @@
     <value>Carácter hexadecimal aleatorio (repetir usando {n})</value>
   </data>
   <data name="ReplCodeMenuEntry_s_Current_second" xml:space="preserve">
-    <value>Segundo actual</value>
+    <value>Segundo</value>
   </data>
   <data name="ReplCodeMenuEntry_t_Title_of_active_window" xml:space="preserve">
     <value>Título de la ventana activa</value>
@@ -1228,10 +1225,10 @@
     <value>Marca de tiempo Unix</value>
   </data>
   <data name="ReplCodeMenuEntry_w2_Current_week_name__English_" xml:space="preserve">
-    <value>Nombre de la semana actual (Inglés)</value>
+    <value>Nombre del día de la semana (inglés)</value>
   </data>
   <data name="ReplCodeMenuEntry_w_Current_week_name__Local_language_" xml:space="preserve">
-    <value>Nombre de la semana actual (idioma local)</value>
+    <value>Nombre del día de la semana (idioma local)</value>
   </data>
   <data name="ReplCodeMenuEntry_width_Gets_image_width" xml:space="preserve">
     <value>Anchura de imagen</value>
@@ -1240,10 +1237,10 @@
     <value>Semana del año</value>
   </data>
   <data name="ReplCodeMenuEntry_y_Current_year" xml:space="preserve">
-    <value>Año actual</value>
+    <value>Año</value>
   </data>
   <data name="ReplCodeMenuEntry_yy_Current_year__2_digits_" xml:space="preserve">
-    <value>Año actual (2 dígitos)</value>
+    <value>Año (2 dígitos)</value>
   </data>
   <data name="ScrollMethod_DownArrow" xml:space="preserve">
     <value>Flecha abajo</value>
@@ -1273,10 +1270,10 @@
     <value>Cargador de archivos</value>
   </data>
   <data name="ThumbnailTitleLocation_Bottom" xml:space="preserve">
-    <value>Inferior</value>
+    <value>Abajo</value>
   </data>
   <data name="ThumbnailTitleLocation_Top" xml:space="preserve">
-    <value>Superior</value>
+    <value>Arriba</value>
   </data>
   <data name="ThumbnailViewClickAction_Default" xml:space="preserve">
     <value>Predeterminado</value>
@@ -1291,7 +1288,7 @@
     <value>Abrir carpeta</value>
   </data>
   <data name="ThumbnailViewClickAction_OpenImageViewer" xml:space="preserve">
-    <value>Abrir imagen viewer</value>
+    <value>Abrir visor de imágenes</value>
   </data>
   <data name="ThumbnailViewClickAction_OpenURL" xml:space="preserve">
     <value>Abrir URL</value>
@@ -1309,7 +1306,7 @@
     <value>Copiar archivo</value>
   </data>
   <data name="ToastClickAction_CopyFilePath" xml:space="preserve">
-    <value>Copiar archivo ruta</value>
+    <value>Copiar ruta del archivo</value>
   </data>
   <data name="ToastClickAction_CopyImageToClipboard" xml:space="preserve">
     <value>Copiar imagen</value>
@@ -1318,7 +1315,7 @@
     <value>Copiar enlace</value>
   </data>
   <data name="ToastClickAction_DeleteFile" xml:space="preserve">
-    <value>Eliminar archivo locally</value>
+    <value>Eliminar archivo localmente</value>
   </data>
   <data name="ToastClickAction_OpenFile" xml:space="preserve">
     <value>Abrir archivo</value>
@@ -1363,10 +1360,10 @@
     <value>Búsqueda visual de Bing</value>
   </data>
   <data name="URLSharingServices_CustomURLSharingService" xml:space="preserve">
-    <value>Personalizado URL sharing servicio</value>
+    <value>Servicio para compartir URLs personalizadas</value>
   </data>
   <data name="URLSharingServices_Email" xml:space="preserve">
-    <value>Email</value>
+    <value>Correo electrónico</value>
   </data>
   <data name="URLSharingServices_GoogleImageSearch" xml:space="preserve">
     <value>Google Lens</value>
@@ -1378,7 +1375,7 @@
     <value>Release</value>
   </data>
   <data name="UpdateMessageBox_UpdateMessageBox_" xml:space="preserve">
-    <value>¿Quieres descargarla e instalarla?</value>
+    <value>¿Descargar e instalar?</value>
   </data>
   <data name="UpdateMessageBox_UpdateMessageBox_CurrentVersion" xml:space="preserve">
     <value>Versión actual</value>
@@ -1387,7 +1384,7 @@
     <value>Última versión</value>
   </data>
   <data name="UpdateMessageBox_UpdateMessageBox_Portable" xml:space="preserve">
-    <value>¿Quieres descargarla?</value>
+    <value>¿Descargar?</value>
   </data>
   <data name="UpdateMessageBox_UpdateMessageBox_update_is_available" xml:space="preserve">
     <value>Hay una actualización disponible</value>

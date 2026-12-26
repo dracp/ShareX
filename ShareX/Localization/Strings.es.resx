@@ -65,7 +65,7 @@
     <value>Buscando actualizaciones...</value>
   </data>
   <data name="AboutWindow_Copyright" xml:space="preserve">
-    <value>Copyright © 2007–2026 Equipo de ShareX</value>
+    <value>Copyright © 2007–2026 ShareX Team</value>
   </data>
   <data name="AboutWindow_Donate" xml:space="preserve">
     <value>Donar</value>
@@ -98,13 +98,13 @@
     <value>ShareX está actualizado.</value>
   </data>
   <data name="AboutWindow_UpdateCheckFailed" xml:space="preserve">
-    <value>No se pudo buscar actualizaciones.</value>
+    <value>Error al buscar actualizaciones.</value>
   </data>
   <data name="AboutWindow_Website" xml:space="preserve">
     <value>Sitio web</value>
   </data>
   <data name="ActionsForm_btnOK_Click_File_path_can_t_be_empty_" xml:space="preserve">
-    <value>Ruta de archivo no puede estar vacío.</value>
+    <value>La ruta del archivo no puede estar vacía.</value>
   </data>
   <data name="ActionsForm_btnOK_Click_Name_can_t_be_empty_" xml:space="preserve">
     <value>El nombre no puede estar vacío.</value>
@@ -128,13 +128,13 @@
     <value>Separador</value>
   </data>
   <data name="ActionsToolbarEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - Editar barra de acciones</value>
+    <value>ShareX - Editor de barra de acciones</value>
   </data>
   <data name="ActionsToolbarWindow_Close" xml:space="preserve">
     <value>Cerrar</value>
   </data>
   <data name="ActionsToolbarWindow_DropToUpload" xml:space="preserve">
-    <value>Suelta para subir</value>
+    <value>Soltar para subir</value>
   </data>
   <data name="ActionsToolbarWindow_Edit" xml:space="preserve">
     <value>Editar...</value>
@@ -149,13 +149,13 @@
     <value>Mantener encima</value>
   </data>
   <data name="ActionsToolbarWindow_Tip" xml:space="preserve">
-    <value>Arrastra para mover; haz clic derecho para abrir el menú</value>
+    <value>Arrastrar para mover. Hacer clic derecho para abrir el menú</value>
   </data>
   <data name="ActionsToolbarWindow_Title" xml:space="preserve">
     <value>ShareX - Barra de acciones</value>
   </data>
   <data name="AfterCaptureWindow_AfterUpload" xml:space="preserve">
-    <value>Después de subir</value>
+    <value>Después de la subida</value>
   </data>
   <data name="AfterCaptureWindow_AlsoHeading" xml:space="preserve">
     <value>Además</value>
@@ -196,9 +196,6 @@
   <data name="AfterCaptureWindow_GoalCopyFolderPath" xml:space="preserve">
     <value>Copiar ruta de la carpeta</value>
   </data>
-  <data name="AfterCaptureWindow_GoalCopyFolderPathDescription" xml:space="preserve">
-    <value>Copia la carpeta del archivo guardado.</value>
-  </data>
   <data name="AfterCaptureWindow_GoalCopyImage" xml:space="preserve">
     <value>Copiar imagen</value>
   </data>
@@ -209,16 +206,16 @@
     <value>Copiar URL</value>
   </data>
   <data name="AfterCaptureWindow_GoalCopyUrlDescription" xml:space="preserve">
-    <value>Lo sube y luego copia el enlace.</value>
+    <value>La sube y luego copia el enlace.</value>
   </data>
   <data name="AfterCaptureWindow_GoalDescription" xml:space="preserve">
-    <value>Los pasos necesarios dependen de tu objetivo. Añade los extras que quieras.</value>
+    <value>Los pasos necesarios dependen del objetivo. Añadir los extras que se deseen.</value>
   </data>
   <data name="AfterCaptureWindow_GoalHeading" xml:space="preserve">
-    <value>¿Qué quieres en el portapapeles?</value>
+    <value>¿Qué hacer en el portapapeles?</value>
   </data>
   <data name="AfterCaptureWindow_Heading" xml:space="preserve">
-    <value>Después de capturar</value>
+    <value>Después de la captura</value>
   </data>
   <data name="AfterCaptureWindow_NoPreview" xml:space="preserve">
     <value>Vista previa de imagen no disponible</value>
@@ -227,13 +224,13 @@
     <value>Necesario para este objetivo</value>
   </data>
   <data name="AfterCaptureWindow_Subtitle" xml:space="preserve">
-    <value>Revisa el contenido capturado y elige qué sucederá después.</value>
+    <value>Revisar el contenido capturado y decidir qué hacer a continuación.</value>
   </data>
   <data name="AfterCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - Después de capturar</value>
+    <value>ShareX - Después de la captura</value>
   </data>
   <data name="AfterUploadWindow_ClipboardFormats" xml:space="preserve">
-    <value>Formatos del portapapeles</value>
+    <value>Formato portapapeles</value>
   </data>
   <data name="AfterUploadWindow_Close" xml:space="preserve">
     <value>Cerrar</value>
@@ -272,22 +269,22 @@
     <value>Abrir enlace</value>
   </data>
   <data name="AfterUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Después de subir</value>
+    <value>ShareX - Después de la subida</value>
   </data>
   <data name="AfterUploadWindow_UploadComplete" xml:space="preserve">
-    <value>Subida completada</value>
+    <value>Subida finalizada</value>
   </data>
   <data name="ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetShareXSettings" xml:space="preserve">
-    <value>¿Desea restablecer la configuración de ShareX?</value>
+    <value>¿Restablecer la configuración de ShareX?</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_DisabledByPolicy_Text" xml:space="preserve">
-    <value>Iniciarup has been disabled by your organization</value>
+    <value>Inicio automático ha sido desactivado por la Organización</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_DisabledByUser_Text" xml:space="preserve">
-    <value>Iniciarup has been disabled in Task Manager</value>
+    <value>Inicio automático ha sido desactivado en el Administrador de tareas</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_EnabledByPolicy_Text" xml:space="preserve">
-    <value>Iniciarup has been enabled by your organization</value>
+    <value>Inicio automático ha sido activado por la Organización</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_Text" xml:space="preserve">
     <value>Ejecutar ShareX al iniciar Windows</value>
@@ -329,7 +326,7 @@
     <value>Rutas</value>
   </data>
   <data name="ApplicationSettingsWindow_AdvancedUpload" xml:space="preserve">
-    <value>Carga</value>
+    <value>Subir</value>
   </data>
   <data name="ApplicationSettingsWindow_AlwaysExpandScrollBars" xml:space="preserve">
     <value>Mostrar siempre las barras de desplazamiento con ancho completo</value>
@@ -344,7 +341,7 @@
     <value>Limpieza automática</value>
   </data>
   <data name="ApplicationSettingsWindow_AutomaticallyCheckForUpdates" xml:space="preserve">
-    <value>Buscar actualizaciones automáticamente</value>
+    <value>Buscar automáticamente actualizaciones</value>
   </data>
   <data name="ApplicationSettingsWindow_AutomaticallyCleanupOldBackupFiles" xml:space="preserve">
     <value>Limpiar automáticamente archivos de copia de seguridad antiguos</value>
@@ -359,7 +356,7 @@
     <value>Copia de seguridad exportada a {0}</value>
   </data>
   <data name="ApplicationSettingsWindow_BackupImportFailed" xml:space="preserve">
-    <value>Error al importar la copia de seguridad.</value>
+    <value>No se pudo importar la copia de seguridad.</value>
   </data>
   <data name="ApplicationSettingsWindow_BackupImportedFrom" xml:space="preserve">
     <value>Copia de seguridad importada desde {0}</value>
@@ -377,7 +374,7 @@
     <value>Inferior derecha</value>
   </data>
   <data name="ApplicationSettingsWindow_Browse" xml:space="preserve">
-    <value>Examinar...</value>
+    <value>Buscar...</value>
   </data>
   <data name="ApplicationSettingsWindow_BrowserPath" xml:space="preserve">
     <value>Ruta del navegador</value>
@@ -401,22 +398,26 @@
     <value>Extensión de Chrome</value>
   </data>
   <data name="ApplicationSettingsWindow_ClipboardFormats" xml:space="preserve">
-    <value>Formatos del portapapeles</value>
+    <value>Formato portapapeles</value>
+    <comment>Modificado por falta de espacio en interfaz.</comment>
   </data>
   <data name="ApplicationSettingsWindow_CompactMode" xml:space="preserve">
     <value>Modo compacto</value>
   </data>
   <data name="ApplicationSettingsWindow_CustomHotkeysConfigPath" xml:space="preserve">
-    <value>Ruta personalizada de configuración de atajos</value>
+    <value>Configuración de atajos personalizados</value>
+    <comment>Modificado por falta de espacio en interfaz.</comment>
   </data>
   <data name="ApplicationSettingsWindow_CustomScreenshotsPath2" xml:space="preserve">
-    <value>Ruta secundaria de capturas de pantalla</value>
+    <value>Capturas de pantalla secundarias</value>
+    <comment>Modificado por coherencia con el resto del texto de la interfaz.</comment>
   </data>
   <data name="ApplicationSettingsWindow_CustomUploadersConfigPath" xml:space="preserve">
-    <value>Ruta personalizada de configuración de cargadores</value>
+    <value>Configuración cargadores personalizados</value>
+    <comment>Modificado por falta de espacio en interfaz.</comment>
   </data>
   <data name="ApplicationSettingsWindow_CustomizeTheTextCopiedFromCompletedUploads" xml:space="preserve">
-    <value>Personaliza el texto copiado de las subidas completadas.</value>
+    <value>Personaliza el texto copiado de las subidas finalizadas.</value>
   </data>
   <data name="ApplicationSettingsWindow_Dark" xml:space="preserve">
     <value>Oscuro</value>
@@ -437,16 +438,16 @@
     <value>Modo desarrollador</value>
   </data>
   <data name="ApplicationSettingsWindow_DisableHotkeys" xml:space="preserve">
-    <value>Desactivar los atajos de teclado</value>
+    <value>Desactivar atajos de teclado</value>
   </data>
   <data name="ApplicationSettingsWindow_DisableHotkeysOnFullscreen" xml:space="preserve">
-    <value>Desactivar los atajos en aplicaciones de pantalla completa</value>
+    <value>Desactivar los atajos en aplicaciones a pantalla completa</value>
   </data>
   <data name="ApplicationSettingsWindow_DisableUpload" xml:space="preserve">
-    <value>Desactivar las cargas</value>
+    <value>Desactivar subidas</value>
   </data>
   <data name="ApplicationSettingsWindow_DoNotShareAnExportedBackupItCanContainPrivateInformationSuchAsAccountDetailsAndUploadHistory" xml:space="preserve">
-    <value>No compartas una copia de seguridad exportada. Puede contener información privada, como datos de cuentas e historial de subidas.</value>
+    <value>No se debe compartir una copia de seguridad exportada. Puede contener información privada, como datos de cuentas e historial de subidas.</value>
   </data>
   <data name="ApplicationSettingsWindow_DontShowImagePrintSettingsDialog" xml:space="preserve">
     <value>No mostrar el diálogo de configuración de impresión de imagen</value>
@@ -455,19 +456,19 @@
     <value>No mostrar el diálogo de impresión de Windows</value>
   </data>
   <data name="ApplicationSettingsWindow_DropAlignment" xml:space="preserve">
-    <value>Posición de la ventana de arrastrar y soltar</value>
+    <value>Posición de la ventana</value>
   </data>
   <data name="ApplicationSettingsWindow_DropHoverOpacity" xml:space="preserve">
-    <value>Opacidad al pasar sobre la ventana de arrastrar y soltar</value>
+    <value>Opacidad al pasar sobre la ventana</value>
   </data>
   <data name="ApplicationSettingsWindow_DropOffset" xml:space="preserve">
-    <value>Desplazamiento de la ventana de arrastrar y soltar</value>
+    <value>Desplazamiento de la ventana</value>
   </data>
   <data name="ApplicationSettingsWindow_DropOpacity" xml:space="preserve">
-    <value>Opacidad de la ventana de arrastrar y soltar</value>
+    <value>Opacidad de la ventana</value>
   </data>
   <data name="ApplicationSettingsWindow_DropSize" xml:space="preserve">
-    <value>Tamaño de la ventana de arrastrar y soltar</value>
+    <value>Tamaño de la ventana</value>
   </data>
   <data name="ApplicationSettingsWindow_Edit" xml:space="preserve">
     <value>Editar...</value>
@@ -491,7 +492,7 @@
     <value>Exportar...</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportAndImport" xml:space="preserve">
-    <value>Exportar e importar</value>
+    <value>Exportación e importación</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportShareXBackup" xml:space="preserve">
     <value>Exportar copia de seguridad de ShareX</value>
@@ -524,7 +525,7 @@
     <value>Host:</value>
   </data>
   <data name="ApplicationSettingsWindow_HotkeyRepeatLimit" xml:space="preserve">
-    <value>Intervalo de repetición de atajos (milisegundos)</value>
+    <value>Intervalo de repetición de atajos (ms)</value>
   </data>
   <data name="ApplicationSettingsWindow_IconPackLabel" xml:space="preserve">
     <value>Paquete de iconos:</value>
@@ -539,13 +540,14 @@
     <value>Iconos</value>
   </data>
   <data name="ApplicationSettingsWindow_ImagePreviewLabel" xml:space="preserve">
-    <value>Visibilidad de la vista previa de imagen:</value>
+    <value>Vistas previas de imágenes:</value>
   </data>
   <data name="ApplicationSettingsWindow_ImagePreviewLocationLabel" xml:space="preserve">
-    <value>Ubicación de la vista previa de imagen:</value>
+    <value>Ubicación de vistas de imágenes:</value>
+    <comment>Modificado por falta de espacio en interfaz.</comment>
   </data>
   <data name="ApplicationSettingsWindow_ImagePrintSettings" xml:space="preserve">
-    <value>Configuración de impresión de imagen...</value>
+    <value>Configuración de impresión de imágenes...</value>
   </data>
   <data name="ApplicationSettingsWindow_Import" xml:space="preserve">
     <value>Importar...</value>
@@ -584,7 +586,7 @@
     <value>Ventana principal</value>
   </data>
   <data name="ApplicationSettingsWindow_MaximumNumberOfTasksToSaveLabel" xml:space="preserve">
-    <value>Número máximo de tareas que guardar:</value>
+    <value>Número máximo de tareas a guardar:</value>
   </data>
   <data name="ApplicationSettingsWindow_MiddleCenter" xml:space="preserve">
     <value>Centro</value>
@@ -599,19 +601,19 @@
     <value>Minimizar a la bandeja al iniciar</value>
   </data>
   <data name="ApplicationSettingsWindow_NumberOfFilesToKeepLabel" xml:space="preserve">
-    <value>Número de archivos que conservar:</value>
+    <value>Número de archivos a conservar:</value>
   </data>
   <data name="ApplicationSettingsWindow_NumberOfTimesToRetryIfUploadFailsLabel" xml:space="preserve">
     <value>Número de reintentos si falla la subida:</value>
   </data>
   <data name="ApplicationSettingsWindow_OnTrayIconDoubleLeftClickLabel" xml:space="preserve">
-    <value>Al hacer doble clic izquierdo en el icono de bandeja:</value>
+    <value>Doble clic izquierdo en icono bandeja:</value>
   </data>
   <data name="ApplicationSettingsWindow_OnTrayIconLeftClickLabel" xml:space="preserve">
-    <value>Al hacer clic izquierdo en el icono de bandeja:</value>
+    <value>Clic izquierdo en icono de bandeja:</value>
   </data>
   <data name="ApplicationSettingsWindow_OnTrayIconMiddleClickLabel" xml:space="preserve">
-    <value>Al hacer clic central en el icono de bandeja:</value>
+    <value>Clic central en icono de bandeja:</value>
   </data>
   <data name="ApplicationSettingsWindow_OnlySaveIfUrlIsNotEmpty" xml:space="preserve">
     <value>Guardar solo si la URL no está vacía</value>
@@ -620,7 +622,7 @@
     <value>Abrir...</value>
   </data>
   <data name="ApplicationSettingsWindow_PNGStripColorSpaceInformation" xml:space="preserve">
-    <value>Eliminar la información de espacio de color PNG</value>
+    <value>Quitar la información de espacio de color PNG</value>
   </data>
   <data name="ApplicationSettingsWindow_PasswordLabel" xml:space="preserve">
     <value>Contraseña:</value>
@@ -650,7 +652,7 @@
     <value>Recordar tamaño de la ventana principal</value>
   </data>
   <data name="ApplicationSettingsWindow_Remove" xml:space="preserve">
-    <value>Quitar</value>
+    <value>Eliminar</value>
   </data>
   <data name="ApplicationSettingsWindow_Reset" xml:space="preserve">
     <value>Restablecer</value>
@@ -662,28 +664,25 @@
     <value>Reiniciar ahora</value>
   </data>
   <data name="ApplicationSettingsWindow_RestartShareXToApplyThisChange" xml:space="preserve">
-    <value>Reinicia ShareX para aplicar este cambio.</value>
+    <value>Reiniciar ShareX para aplicar este cambio.</value>
   </data>
   <data name="ApplicationSettingsWindow_RightClickToInsertAVariable" xml:space="preserve">
-    <value>Haz clic derecho para insertar una variable.</value>
+    <value>Hacer clic derecho para insertar una variable.</value>
   </data>
   <data name="ApplicationSettingsWindow_RotateImageByExifOrientationData" xml:space="preserve">
     <value>Girar las imágenes según la orientación EXIF</value>
-  </data>
-  <data name="ApplicationSettingsWindow_RunAtSignIn" xml:space="preserve">
-    <value>Ejecutar ShareX al iniciar sesión</value>
   </data>
   <data name="ApplicationSettingsWindow_Save" xml:space="preserve">
     <value>Guardar</value>
   </data>
   <data name="ApplicationSettingsWindow_SaveOCRTextToHistory" xml:space="preserve">
-    <value>Permitir buscar el texto de las capturas en el historial</value>
+    <value>Hacer que el texto de las capturas se pueda buscar en el historial</value>
   </data>
   <data name="ApplicationSettingsWindow_SaveRecentTasks" xml:space="preserve">
     <value>Guardar tareas recientes</value>
   </data>
   <data name="ApplicationSettingsWindow_SaveSettingsAfterTaskCompleted" xml:space="preserve">
-    <value>Guardar la configuración al completarse una tarea</value>
+    <value>Guardar la configuración al finalizar una tarea</value>
   </data>
   <data name="ApplicationSettingsWindow_SaveTasksToHistory" xml:space="preserve">
     <value>Guardar tareas en el historial</value>
@@ -692,7 +691,8 @@
     <value>Carpeta de capturas de pantalla</value>
   </data>
   <data name="ApplicationSettingsWindow_Settings" xml:space="preserve">
-    <value>Configuración</value>
+    <value>Copia de seguridad</value>
+    <comment>Modificado por coherencia con el resto del texto de la interfaz.</comment>
   </data>
   <data name="ApplicationSettingsWindow_SettingsReset" xml:space="preserve">
     <value>Configuración restablecida.</value>
@@ -709,26 +709,24 @@
   <data name="ApplicationSettingsWindow_ShowColumns" xml:space="preserve">
     <value>Mostrar columnas</value>
   </data>
-  <data name="ApplicationSettingsWindow_ShowEditInFileManager" xml:space="preserve">
-    <value>Mostrar «Editar con ShareX» en el menú contextual del gestor de archivos</value>
-  </data>
   <data name="ApplicationSettingsWindow_ShowEditWithShareXButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Mostrar el botón "Editar en el editor de imágenes de ShareX" en el menú contextual del Explorador de Windows</value>
+    <value>Mostrar la opción "Editar con Editor de imágenes de Sharex" en el menú contextual del Explorador de Windows</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithShareXPhotoEditorButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Mostrar el botón "Editar en el editor de fotos de ShareX" en el menú contextual del Explorador de Windows</value>
+    <value>Mostrar la opción "Editar con Editor de fotos de Sharex" en el menú contextual del Explorador de Windows</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowFileDeleteConfirmation" xml:space="preserve">
     <value>Pedir confirmación antes de eliminar archivos</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowLargeFileSizeWarning" xml:space="preserve">
-    <value>Umbral de aviso para archivos grandes (MB)</value>
+    <value>Advertencia para archivos grandes (MB)</value>
+    <comment>Modificado por falta de espacio en interfaz.</comment>
   </data>
   <data name="ApplicationSettingsWindow_ShowMostRecentTaskFirst" xml:space="preserve">
     <value>Mostrar primero la tarea más reciente</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowMultiUploadWarning" xml:space="preserve">
-    <value>Advertir antes de cargar más de 10 archivos</value>
+    <value>Advertir antes de subir más de 10 archivos</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowProgressInTaskbarButton" xml:space="preserve">
     <value>Mostrar progreso en el botón de la barra de tareas</value>
@@ -743,19 +741,16 @@
     <value>Mostrar tareas recientes en el menú de bandeja</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowShareXInSendToMenu" xml:space="preserve">
-    <value>Mostrar ShareX en el menú "Enviar a"</value>
+    <value>Mostrar la opción "ShareX" en el menú 'Enviar a'</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowTitle" xml:space="preserve">
     <value>Mostrar título</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowTrayIcon" xml:space="preserve">
-    <value>Mostrar icono de bandeja</value>
-  </data>
-  <data name="ApplicationSettingsWindow_ShowUploadInFileManager" xml:space="preserve">
-    <value>Mostrar «Subir con ShareX» en el menú contextual del gestor de archivos</value>
+    <value>Mostrar icono en la bandeja</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowUploadWithShareXButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Mostrar el botón "Subir con ShareX" en el menú contextual del Explorador de Windows</value>
+    <value>Mostrar la opción "Subir con ShareX" en el menú contextual del Explorador de Windows</value>
   </data>
   <data name="ApplicationSettingsWindow_SimultaneousUploadLimitLabel" xml:space="preserve">
     <value>Límite de subidas simultáneas:</value>
@@ -767,7 +762,7 @@
     <value>Compacto</value>
   </data>
   <data name="ApplicationSettingsWindow_SpacingDefault" xml:space="preserve">
-    <value>Predeterminado</value>
+    <value>Por defecto</value>
   </data>
   <data name="ApplicationSettingsWindow_SpacingMenus" xml:space="preserve">
     <value>Menús</value>
@@ -797,7 +792,7 @@
     <value>Steam</value>
   </data>
   <data name="ApplicationSettingsWindow_SubFolderPatternForWindowLabel" xml:space="preserve">
-    <value>Patrón de subcarpeta para ventanas:</value>
+    <value>Patrón de subcarpeta para ventana:</value>
   </data>
   <data name="ApplicationSettingsWindow_SubFolderPatternLabel" xml:space="preserve">
     <value>Patrón de subcarpeta:</value>
@@ -815,10 +810,10 @@
     <value>Estos formatos aparecen en el submenú Copiar del menú contextual de la ventana principal.</value>
   </data>
   <data name="ApplicationSettingsWindow_ThumbnailClickActionLabel" xml:space="preserve">
-    <value>Acción al hacer clic en miniatura:</value>
+    <value>Acción del clic en la miniatura:</value>
   </data>
   <data name="ApplicationSettingsWindow_ThumbnailSizeLabel" xml:space="preserve">
-    <value>Tamaño de miniatura:</value>
+    <value>Tamaño de la miniatura:</value>
   </data>
   <data name="ApplicationSettingsWindow_ThumbnailView" xml:space="preserve">
     <value>Vista de miniaturas</value>
@@ -836,13 +831,10 @@
     <value>Superior derecha</value>
   </data>
   <data name="ApplicationSettingsWindow_TrayActions" xml:space="preserve">
-    <value>Acciones de bandeja</value>
+    <value>Acciones en la bandeja</value>
   </data>
   <data name="ApplicationSettingsWindow_TrayAutoExpandCaptureMenu" xml:space="preserve">
     <value>Expandir automáticamente el menú de captura</value>
-  </data>
-  <data name="ApplicationSettingsWindow_TrayMiddleClickUnavailable" xml:space="preserve">
-    <value>La bandeja del sistema no proporciona eventos de clic con el botón central.</value>
   </data>
   <data name="ApplicationSettingsWindow_URLEncodeIgnoreEmoji" xml:space="preserve">
     <value>Ignorar emojis al codificar URL</value>
@@ -878,7 +870,7 @@
     <value>Nombre de usuario:</value>
   </data>
   <data name="ApplicationSettingsWindow_WhileShareXIsOpenShowInAppInSteam" xml:space="preserve">
-    <value>Mientras ShareX esté abierto, mostrar "En la aplicación" en Steam</value>
+    <value>Mientras ShareX esté abierto, mostrar en Steam "En la aplicación"</value>
   </data>
   <data name="ApplicationSettingsWindow_WindowTitle" xml:space="preserve">
     <value>ShareX - Configuración de la aplicación</value>
@@ -893,7 +885,7 @@
     <value>0 desactiva el límite</value>
   </data>
   <data name="AutoCaptureWindow_AutoMinimize" xml:space="preserve">
-    <value>Minimizar automáticamente al área de notificación</value>
+    <value>Minimizar automáticamente a la bandeja del sistema</value>
   </data>
   <data name="AutoCaptureWindow_CustomRegion" xml:space="preserve">
     <value>Región personalizada</value>
@@ -908,7 +900,7 @@
     <value>Listo</value>
   </data>
   <data name="AutoCaptureWindow_Region" xml:space="preserve">
-    <value>X: {0}, Y: {1}, ancho: {2}, alto: {3}</value>
+    <value>X: {0}, Y: {1}, Anchura: {2}, Altura: {3}</value>
   </data>
   <data name="AutoCaptureWindow_RepeatTime" xml:space="preserve">
     <value>Tiempo de repetición:</value>
@@ -932,13 +924,13 @@
     <value>ShareX - Captura automática</value>
   </data>
   <data name="AutoCaptureWindow_WaitTasks" xml:space="preserve">
-    <value>Esperar hasta que terminen las tareas</value>
+    <value>Esperar a que finalicen las tareas</value>
   </data>
   <data name="BeforeUploadWindow_Cancel" xml:space="preserve">
     <value>Cancelar</value>
   </data>
   <data name="BeforeUploadWindow_ChooseDestination" xml:space="preserve">
-    <value>Elige un destino.</value>
+    <value>Elegir destino.</value>
   </data>
   <data name="BeforeUploadWindow_CopyPreviewImage" xml:space="preserve">
     <value>Copiar imagen de vista previa</value>
@@ -950,28 +942,28 @@
     <value>Destino</value>
   </data>
   <data name="BeforeUploadWindow_Heading" xml:space="preserve">
-    <value>Antes de subir</value>
+    <value>Antes de la subida</value>
   </data>
   <data name="BeforeUploadWindow_NoPreview" xml:space="preserve">
     <value>Vista previa no disponible</value>
   </data>
   <data name="BeforeUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Antes de subir</value>
+    <value>ShareX - Antes de la subida</value>
   </data>
   <data name="BeforeUploadWindow_Upload" xml:space="preserve">
     <value>Subir</value>
   </data>
   <data name="BeforeUploadWindow_UploadPrompt" xml:space="preserve">
-    <value>{0} se va a subir a {1}. Puedes elegir otro destino.</value>
+    <value>{0} está a punto de subirse a {1}. Se puede elegir otro destino.</value>
   </data>
   <data name="ClipboardDoesNotContainAnImage" xml:space="preserve">
-    <value>Portapapeles does not contain an imagen.</value>
+    <value>No hay ninguna imagen en el portapapeles.</value>
   </data>
   <data name="ClipboardFormatForm_ClipboardFormatForm_Supported_variables___0__and_other_variables_such_as__1__etc_" xml:space="preserve">
     <value>Variables soportadas: {0} y otras variables como {1} etc.</value>
   </data>
   <data name="ClipboardUpload" xml:space="preserve">
-    <value>Portapapeles subida</value>
+    <value>Subir desde el portapapeles</value>
   </data>
   <data name="ClipboardUploadWindow_Cancel" xml:space="preserve">
     <value>Cancelar</value>
@@ -1007,13 +999,13 @@
     <value>Nombre</value>
   </data>
   <data name="CustomUploaderKeyValueEditor_Remove" xml:space="preserve">
-    <value>Quitar</value>
+    <value>Eliminar</value>
   </data>
   <data name="CustomUploaderKeyValueEditor_Value" xml:space="preserve">
     <value>Valor</value>
   </data>
   <data name="CustomUploaderSettingsWindow_AllRemoved" xml:space="preserve">
-    <value>Se eliminaron todos los cargadores personalizados.</value>
+    <value>Se han eliminado todos los cargadores personalizados.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Arguments" xml:space="preserve">
     <value>Argumentos</value>
@@ -1049,10 +1041,10 @@
     <value>ShareX - Confirmación</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CreateOrImport" xml:space="preserve">
-    <value>Crea un cargador personalizado o importa un archivo .sxcu.</value>
+    <value>Crear un cargador personalizado o importar un archivo .sxcu.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CustomUploaderFileType" xml:space="preserve">
-    <value>Cargador personalizado de ShareX</value>
+    <value>Cargador personalizado ShareX</value>
   </data>
   <data name="CustomUploaderSettingsWindow_DeletionURL" xml:space="preserve">
     <value>URL de eliminación</value>
@@ -1070,10 +1062,10 @@
     <value>No se permiten nombres duplicados.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Duplicated" xml:space="preserve">
-    <value>Se duplicó el cargador personalizado.</value>
+    <value>Cargador personalizado duplicado.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Endpoint" xml:space="preserve">
-    <value>Punto de conexión</value>
+    <value>Dispositivo final</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Error" xml:space="preserve">
     <value>Error</value>
@@ -1094,16 +1086,16 @@
     <value>Exportar cargador personalizado</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ExportedCount" xml:space="preserve">
-    <value>Se exportaron {0} cargadores personalizados.</value>
+    <value>Exportado(s) {0} cargador(es) personalizado(s).</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ExportedOne" xml:space="preserve">
-    <value>Se exportó {0}.</value>
+    <value>Expportado {0}.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_FileFormName" xml:space="preserve">
     <value>Nombre de formulario del archivo</value>
   </data>
   <data name="CustomUploaderSettingsWindow_FileFormNameDescription" xml:space="preserve">
-    <value>Nombre del campo multipart utilizado para enviar el archivo cargado.</value>
+    <value>Nombre del campo multipart usado para enviar el archivo cargado.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_FileUploader" xml:space="preserve">
     <value>Cargador de archivos</value>
@@ -1130,7 +1122,7 @@
     <value>Importar cargadores personalizados</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ImportedCount" xml:space="preserve">
-    <value>Se importaron {0} cargadores personalizados.</value>
+    <value>Importado(s) {0} cargador(es) personalizado(s).</value>
   </data>
   <data name="CustomUploaderSettingsWindow_JSONPathResponseValue" xml:space="preserve">
     <value>Valor de respuesta JSONPath</value>
@@ -1151,7 +1143,7 @@
     <value>Nuevo</value>
   </data>
   <data name="CustomUploaderSettingsWindow_NewCreated" xml:space="preserve">
-    <value>Se creó un nuevo cargador personalizado.</value>
+    <value>Creado un nuevo cargador personalizado.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_NoAdditionalBodyFields" xml:space="preserve">
     <value>Este tipo de cuerpo no tiene campos adicionales.</value>
@@ -1160,7 +1152,7 @@
     <value>Ningún cargador coincide con esta búsqueda.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Overview" xml:space="preserve">
-    <value>Resumen</value>
+    <value>Vista general</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Parameters" xml:space="preserve">
     <value>Parámetros</value>
@@ -1169,13 +1161,13 @@
     <value>Selección aleatoria</value>
   </data>
   <data name="CustomUploaderSettingsWindow_RegularExpressionResult" xml:space="preserve">
-    <value>Resultado de expresión regular</value>
+    <value>Resultado de la expresión regular</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Remove" xml:space="preserve">
-    <value>Quitar el cargador seleccionado</value>
+    <value>Eliminar cargador seleccionado</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Removed" xml:space="preserve">
-    <value>Se eliminó el cargador personalizado.</value>
+    <value>Se ha eliminado el cargador personalizado.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Request" xml:space="preserve">
     <value>Solicitud</value>
@@ -1211,10 +1203,10 @@
     <value>Buscar cargadores</value>
   </data>
   <data name="CustomUploaderSettingsWindow_SelectToExport" xml:space="preserve">
-    <value>Seleccione un cargador personalizado para exportar.</value>
+    <value>Seleccionar un cargador personalizado para exportar.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_SelectUploaderToEdit" xml:space="preserve">
-    <value>Seleccione un cargador para editar</value>
+    <value>Seleccionar un cargador para editar</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Test" xml:space="preserve">
     <value>Prueba</value>
@@ -1223,10 +1215,10 @@
     <value>Prueba cancelada.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TestCompleted" xml:space="preserve">
-    <value>Prueba completada.</value>
+    <value>Prueba finalizada.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TestFailed" xml:space="preserve">
-    <value>La prueba falló.</value>
+    <value>Error en la prueba.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TestURLSyntax" xml:space="preserve">
     <value>Probar sintaxis de URL</value>
@@ -1241,16 +1233,16 @@
     <value>Entrada de texto o URL</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploadSample" xml:space="preserve">
-    <value>Prueba de carga de texto de ShareX</value>
+    <value>Prueba de subida de texto ShareX</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploader" xml:space="preserve">
     <value>Cargador de texto</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ThumbnailURL" xml:space="preserve">
-    <value>URL de miniatura</value>
+    <value>URL de la miniatura</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Title" xml:space="preserve">
-    <value>ShareX - Ajustes de cargadores personalizados</value>
+    <value>ShareX - Configuración de cargador personalizado</value>
   </data>
   <data name="CustomUploaderSettingsWindow_URLSharingService" xml:space="preserve">
     <value>Servicio para compartir URL</value>
@@ -1268,13 +1260,13 @@
     <value>Actualizar carpeta de cargadores personalizados</value>
   </data>
   <data name="CustomUploaderSettingsWindow_UpdatedCount" xml:space="preserve">
-    <value>Se actualizaron {0} archivos de cargador personalizado.</value>
+    <value>Se actualizaron {0} archivos del cargador personalizado.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_UploadedFile" xml:space="preserve">
-    <value>Archivo cargado</value>
+    <value>Archivo subido</value>
   </data>
   <data name="CustomUploaderSettingsWindow_UploadedFileName" xml:space="preserve">
-    <value>Nombre del archivo cargado</value>
+    <value>Nombre del archivo subido</value>
   </data>
   <data name="CustomUploaderSettingsWindow_UploaderCount" xml:space="preserve">
     <value>{0} cargador</value>
@@ -1328,7 +1320,7 @@
     <value>Copiar al portapapeles</value>
   </data>
   <data name="DisplayDiagnosticsWindow_Description" xml:space="preserve">
-    <value>Incluye este informe cuando informes de un problema con el escalado, varios monitores o capturas en el lugar equivocado.</value>
+    <value>Incluir este informe cuando se notifique un problema relacionado con el escalado, el uso de varios monitores o capturas en una ubicación incorrecta.</value>
   </data>
   <data name="DisplayDiagnosticsWindow_DisplayLayout" xml:space="preserve">
     <value>Disposición de pantallas</value>
@@ -1343,7 +1335,7 @@
     <value>Actualizar</value>
   </data>
   <data name="DisplayDiagnosticsWindow_ReservedArea" xml:space="preserve">
-    <value>Barra de tareas o barra de aplicación</value>
+    <value>Barra de tareas o barra de la aplicación</value>
   </data>
   <data name="DisplayDiagnosticsWindow_SaveAs" xml:space="preserve">
     <value>Guardar como .txt...</value>
@@ -1361,22 +1353,22 @@
     <value>ShareX - Diagnóstico de pantallas</value>
   </data>
   <data name="DragDropUploadWindow_DropHere" xml:space="preserve">
-    <value>Suelta aquí</value>
+    <value>Soltar aquí</value>
   </data>
   <data name="DragDropUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Carga mediante arrastrar y soltar</value>
+    <value>ShareX - Subida mediante arrastrar y soltar</value>
   </data>
   <data name="Error" xml:space="preserve">
     <value>Error</value>
   </data>
   <data name="FFmpegDoesNotExistAtTheFollowingPath" xml:space="preserve">
-    <value>FFmpeg does not exist at the following ruta:</value>
+    <value>FFmpeg no se encuentra en la siguiente ruta:</value>
   </data>
   <data name="FFmpegIsMissing" xml:space="preserve">
     <value>Falta FFmpeg</value>
   </data>
   <data name="FFmpegOnlySupports64BitOperatingSystems" xml:space="preserve">
-    <value>El FFmpeg incluido con ShareX solo admite sistemas operativos de 64 bits.</value>
+    <value>FFmpeg incluido con ShareX solo admite sistemas operativos de 64 bits.</value>
   </data>
   <data name="FFmpeg_FFmpeg_error" xml:space="preserve">
     <value>Error de FFmpeg</value>
@@ -1385,10 +1377,10 @@
     <value>Las fuentes de vídeo y audio de FFmpeg no pueden ser ambas "Ninguna".</value>
   </data>
   <data name="FailedToSaveSettings" xml:space="preserve">
-    <value>Failed to guardar configuración</value>
+    <value>No se pudo guardar la configuración</value>
   </data>
   <data name="FileDeleteConfirmation_DontRemindAgain" xml:space="preserve">
-    <value>No volver a recordármelo</value>
+    <value>No volver a recordar</value>
   </data>
   <data name="FileExistWindow_Cancel" xml:space="preserve">
     <value>Cancelar</value>
@@ -1397,7 +1389,7 @@
     <value>Ya existe un archivo con este nombre</value>
   </data>
   <data name="FileExistWindow_Instruction" xml:space="preserve">
-    <value>Elige un nuevo nombre de archivo o selecciona cómo debe continuar ShareX.</value>
+    <value>Elegir un nuevo nombre de archivo o seleccionar cómo debe continuar ShareX.</value>
   </data>
   <data name="FileExistWindow_NewFileName" xml:space="preserve">
     <value>Nuevo nombre de archivo</value>
@@ -1409,32 +1401,32 @@
     <value>ShareX - ¿Cómo se debe guardar el archivo?</value>
   </data>
   <data name="FileExistWindow_UseNewName" xml:space="preserve">
-    <value>Usar el nombre nuevo</value>
+    <value>Usar un nombre nuevo</value>
   </data>
   <data name="FileExistWindow_UseUniqueName" xml:space="preserve">
     <value>Usar un nombre único</value>
   </data>
   <data name="HotkeyManager_ShowFailedHotkeys_Hotkey_registration_failed" xml:space="preserve">
-    <value>Registro tecla de acceso rápido fracasó</value>
+    <value>Error al registrar el atajo de teclado</value>
   </data>
   <data name="HotkeyManager_ShowFailedHotkeys_Unable_to_register_hotkey" xml:space="preserve">
-    <value>No se puede registrar {0}:
+    <value>No se ha podido registrar {0}:
 
 {1}
 
-Por favor seleccione una tecla de acceso directo diferente o salir de la aplicación en conflicto y vuelva a abrir ShareX.</value>
+Seleccionar un atajo de teclado diferente o salir de la aplicación en conflicto y volver a abrir ShareX.</value>
   </data>
   <data name="HotkeyManager_ShowFailedHotkeys_hotkey" xml:space="preserve">
-    <value>Tecla de acceso rápido</value>
+    <value>Atajo de teclado</value>
   </data>
   <data name="HotkeyManager_ShowFailedHotkeys_hotkeys" xml:space="preserve">
-    <value>Teclas de acceso rápido</value>
+    <value>Atajos de teclado</value>
   </data>
   <data name="HotkeySettingsWindow_Add" xml:space="preserve">
     <value>Añadir</value>
   </data>
   <data name="HotkeySettingsWindow_AddAHotkeyToCreateAWorkflow" xml:space="preserve">
-    <value>Añade un atajo para crear un flujo de trabajo</value>
+    <value>Añadir un atajo para crear un flujo de trabajo</value>
   </data>
   <data name="HotkeySettingsWindow_Cancel" xml:space="preserve">
     <value>Cancelar</value>
@@ -1446,10 +1438,10 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>Editar tarea...</value>
   </data>
   <data name="HotkeySettingsWindow_EditTaskSettings" xml:space="preserve">
-    <value>Editar configuración de la tarea...</value>
+    <value>Editar configuración de tarea...</value>
   </data>
   <data name="HotkeySettingsWindow_EnableHotkeys" xml:space="preserve">
-    <value>Activar atajos</value>
+    <value>Activar atajos de teclado</value>
   </data>
   <data name="HotkeySettingsWindow_GlobalHotkeysAreCurrentlyDisabled" xml:space="preserve">
     <value>Los atajos globales están desactivados actualmente.</value>
@@ -1467,7 +1459,7 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>Sin configurar</value>
   </data>
   <data name="HotkeySettingsWindow_PressAHotkey" xml:space="preserve">
-    <value>Pulsa un atajo...</value>
+    <value>Teclear atajo...</value>
   </data>
   <data name="HotkeySettingsWindow_Registered" xml:space="preserve">
     <value>Registrado</value>
@@ -1482,7 +1474,7 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>Restablecer</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysDescription" xml:space="preserve">
-    <value>Todos los atajos y sus configuraciones de tarea personalizadas se reemplazarán por los valores predeterminados de ShareX.</value>
+    <value>Todos los atajos de teclado y sus configuraciones de tareas personalizadas se sustituirán por los valores predeterminados de ShareX.</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysQuestion" xml:space="preserve">
     <value>¿Restablecer los atajos?</value>
@@ -1500,31 +1492,31 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>ShareX - Configuración de atajos de teclado</value>
   </data>
   <data name="IconPackPrompt_ChangeLater" xml:space="preserve">
-    <value>Puedes cambiar esto en cualquier momento en la configuración de la aplicación.</value>
+    <value>Se puede cambiar en cualquier momento en la configuración de la aplicación.</value>
   </data>
   <data name="IconPackPrompt_LegacyDescription" xml:space="preserve">
     <value>Iconos coloridos y detallados con un estilo clásico.</value>
   </data>
   <data name="IconPackPrompt_ModernDescription" xml:space="preserve">
-    <value>Iconos de líneas limpias que siguen los colores de tu tema.</value>
+    <value>Iconos de líneas limpias que siguen los colores del tema.</value>
   </data>
   <data name="IconPackPrompt_Subtitle" xml:space="preserve">
-    <value>ShareX tiene iconos nuevos. Elige el aspecto que prefieras.</value>
+    <value>ShareX tiene nuevos iconos. Elegir el aspecto que se desee.</value>
   </data>
   <data name="IconPackPrompt_Title" xml:space="preserve">
-    <value>Elige tus iconos</value>
+    <value>Elegir iconos</value>
   </data>
   <data name="ImageData_Write_Error_Message" xml:space="preserve">
-    <value>Could not write imagen to ruta:</value>
+    <value>No se pudo guardar la imagen en la ruta:</value>
   </data>
   <data name="IntegrationHelpers_EditWithShareX" xml:space="preserve">
-    <value>Editar en el editor de imágenes de ShareX</value>
+    <value>Editar con editor de imágenes de ShareX</value>
   </data>
   <data name="IntegrationHelpers_EditWithShareXPhotoEditor" xml:space="preserve">
-    <value>Editar en el editor de fotos de ShareX</value>
+    <value>Editar con editor de fotos de ShareX</value>
   </data>
   <data name="IntegrationHelpers_UploadWithShareX" xml:space="preserve">
-    <value>Subir with ShareX</value>
+    <value>Subir con ShareX</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Cancel" xml:space="preserve">
     <value>Cancelar</value>
@@ -1536,22 +1528,22 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>No volver a mostrar este mensaje.</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Message" xml:space="preserve">
-    <value>Estás intentando subir un archivo grande.</value>
+    <value>Se está intentando subir un archivo grande.</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Title" xml:space="preserve">
-    <value>ShareX - Subir un archivo grande</value>
+    <value>ShareX - Subida de un archivo grande</value>
   </data>
   <data name="MainForm_UploadDebugLogWarning" xml:space="preserve">
-    <value>El registro de depuración puede contener información confidencial. ¿Seguro que desea continuar?</value>
+    <value>El registro de depuración puede contener información confidencial. ¿Continuar?</value>
   </data>
   <data name="MainForm_tsmiDeleteSelectedFile_Click_Do_you_really_want_to_delete_this_file_" xml:space="preserve">
-    <value>¿Está seguro de que desea eliminar este archivo?</value>
+    <value>¿Realmente se desea eliminar este archivo?</value>
   </data>
   <data name="MainForm_tsmiDeleteSelectedFile_Click_File_delete_confirmation" xml:space="preserve">
     <value>Confirmación de la eliminación de archivo</value>
   </data>
   <data name="MainForm_tsmiTestTextUpload_Click_Text_upload_test" xml:space="preserve">
-    <value>Prueba de cargador de texto</value>
+    <value>Prueba de subida de texto</value>
   </data>
   <data name="MainMenuBuilder_About" xml:space="preserve">
     <value>Acerca de...</value>
@@ -1560,16 +1552,16 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>Barra de herramientas de acciones</value>
   </data>
   <data name="MainMenuBuilder_AddWorkflowsFromHotkeySettings" xml:space="preserve">
-    <value>Añadir flujos de trabajo desde la configuración de teclas de acceso rápido...</value>
+    <value>Añadir flujos de trabajo desde la configuración de atajos de teclado...</value>
   </data>
   <data name="MainMenuBuilder_AfterCaptureTasks" xml:space="preserve">
-    <value>Tareas posteriores a la captura</value>
+    <value>Tareas después de la captura</value>
   </data>
   <data name="MainMenuBuilder_AfterUploadTasks" xml:space="preserve">
-    <value>Tareas posteriores a la subida</value>
+    <value>Tareas después de la subida</value>
   </data>
   <data name="MainMenuBuilder_AnalyzeImage" xml:space="preserve">
-    <value>Analizar imagen</value>
+    <value>Analizar imagen...</value>
   </data>
   <data name="MainMenuBuilder_AnimatedGifMaker" xml:space="preserve">
     <value>Creador de GIF animados...</value>
@@ -1581,25 +1573,25 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>Configuración de la aplicación...</value>
   </data>
   <data name="MainMenuBuilder_AutoCapture" xml:space="preserve">
-    <value>Captura automática</value>
+    <value>Captura automática...</value>
   </data>
   <data name="MainMenuBuilder_BackgroundRemover" xml:space="preserve">
     <value>Eliminador de fondo...</value>
   </data>
   <data name="MainMenuBuilder_BorderlessWindow" xml:space="preserve">
-    <value>Bordeless ventana</value>
+    <value>Ventana sin bordes...</value>
   </data>
   <data name="MainMenuBuilder_Capture" xml:space="preserve">
     <value>Captura</value>
   </data>
   <data name="MainMenuBuilder_ClassicRuler" xml:space="preserve">
-    <value>Regla</value>
+    <value>Regla...</value>
   </data>
   <data name="MainMenuBuilder_ClipboardViewer" xml:space="preserve">
-    <value>Portapapeles viewer</value>
+    <value>Visor del portapapeles...</value>
   </data>
   <data name="MainMenuBuilder_ColorPicker" xml:space="preserve">
-    <value>Selector de color</value>
+    <value>Selector de color...</value>
   </data>
   <data name="MainMenuBuilder_Copy" xml:space="preserve">
     <value>Copiar</value>
@@ -1617,7 +1609,7 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>Destinos</value>
   </data>
   <data name="MainMenuBuilder_DisableHotkeys" xml:space="preserve">
-    <value>Deshabilitar teclas de acceso rápido</value>
+    <value>Desactivar atajos de teclado</value>
   </data>
   <data name="MainMenuBuilder_Discord" xml:space="preserve">
     <value>Discord...</value>
@@ -1626,16 +1618,16 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>Diagnóstico de pantallas...</value>
   </data>
   <data name="MainMenuBuilder_Donate" xml:space="preserve">
-    <value>Donar</value>
+    <value>Donar...</value>
   </data>
   <data name="MainMenuBuilder_DragAndDropUpload" xml:space="preserve">
-    <value>Arrastrar y soltar subida</value>
+    <value>Subir mediante arrastrar y soltar...</value>
   </data>
   <data name="MainMenuBuilder_EditTools" xml:space="preserve">
     <value>Editar</value>
   </data>
   <data name="MainMenuBuilder_EnableHotkeys" xml:space="preserve">
-    <value>Habilitar teclas de acceso rápido</value>
+    <value>Activar atajos de teclado</value>
   </data>
   <data name="MainMenuBuilder_Exit" xml:space="preserve">
     <value>Salir</value>
@@ -1647,37 +1639,37 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>Seguir a ShareX...</value>
   </data>
   <data name="MainMenuBuilder_Fullscreen" xml:space="preserve">
-    <value>Fullpantalla</value>
+    <value>Pantalla completa</value>
   </data>
   <data name="MainMenuBuilder_HashChecker" xml:space="preserve">
-    <value>Verificación hash</value>
+    <value>Comprobador de hash...</value>
   </data>
   <data name="MainMenuBuilder_History" xml:space="preserve">
-    <value>Historial</value>
+    <value>Historial...</value>
   </data>
   <data name="MainMenuBuilder_HotkeySettings" xml:space="preserve">
-    <value>Configuración de teclas de acceso rápido...</value>
+    <value>Configuración de atajos de teclado...</value>
   </data>
   <data name="MainMenuBuilder_IconConverter" xml:space="preserve">
     <value>Convertidor de iconos...</value>
   </data>
   <data name="MainMenuBuilder_ImageBeautifier" xml:space="preserve">
-    <value>Imagen beautifier</value>
+    <value>Embellecedor de imágenes...</value>
   </data>
   <data name="MainMenuBuilder_ImageCombiner" xml:space="preserve">
-    <value>Imagen combiner</value>
+    <value>Combinador de imágenes...</value>
   </data>
   <data name="MainMenuBuilder_ImageComparer" xml:space="preserve">
-    <value>Comparador de imágenes</value>
+    <value>Comparador de imágenes...</value>
   </data>
   <data name="MainMenuBuilder_ImageConverter" xml:space="preserve">
     <value>Convertidor de imágenes...</value>
   </data>
   <data name="MainMenuBuilder_ImageEditor" xml:space="preserve">
-    <value>Editaror de imágenes</value>
+    <value>Editor de imágenes...</value>
   </data>
   <data name="MainMenuBuilder_ImageEffects" xml:space="preserve">
-    <value>Efectos de imagen</value>
+    <value>Efectos de imágenes...</value>
   </data>
   <data name="MainMenuBuilder_ImageHistory" xml:space="preserve">
     <value>Historial de imágenes...</value>
@@ -1686,13 +1678,13 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>Redimensionador de imágenes...</value>
   </data>
   <data name="MainMenuBuilder_ImageSplitter" xml:space="preserve">
-    <value>Imagen splitter</value>
+    <value>Divisor de imágenes...</value>
   </data>
   <data name="MainMenuBuilder_ImageThumbnailer" xml:space="preserve">
-    <value>Imagen miniaturaer</value>
+    <value>Generador de miniaturas...</value>
   </data>
   <data name="MainMenuBuilder_ImageViewer" xml:space="preserve">
-    <value>Imagen viewer</value>
+    <value>Visor de imágenes...</value>
   </data>
   <data name="MainMenuBuilder_ImageWatermark" xml:space="preserve">
     <value>Marca de agua de imagen...</value>
@@ -1701,19 +1693,19 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>Indexar carpeta...</value>
   </data>
   <data name="MainMenuBuilder_InspectWindow" xml:space="preserve">
-    <value>Inspect ventana</value>
+    <value>Inspeccionar ventana...</value>
   </data>
   <data name="MainMenuBuilder_LastRegion" xml:space="preserve">
     <value>Última región</value>
   </data>
   <data name="MainMenuBuilder_Metadata" xml:space="preserve">
-    <value>Metadatos</value>
+    <value>Metadatos...</value>
   </data>
   <data name="MainMenuBuilder_Monitor" xml:space="preserve">
     <value>Monitor</value>
   </data>
   <data name="MainMenuBuilder_MonitorTest" xml:space="preserve">
-    <value>Prueba de monitor</value>
+    <value>Prueba de monitor...</value>
   </data>
   <data name="MainMenuBuilder_MouseHighlighter" xml:space="preserve">
     <value>Resaltador del ratón...</value>
@@ -1731,22 +1723,22 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>No se encontraron ventanas</value>
   </data>
   <data name="MainMenuBuilder_OCR" xml:space="preserve">
-    <value>OCR</value>
+    <value>OCR...</value>
   </data>
   <data name="MainMenuBuilder_Open" xml:space="preserve">
     <value>Abrir</value>
   </data>
   <data name="MainMenuBuilder_PhotoEditor" xml:space="preserve">
-    <value>Editor de fotos</value>
+    <value>Editor de fotos...</value>
   </data>
   <data name="MainMenuBuilder_PinToScreenDialog" xml:space="preserve">
-    <value>Anclar a la pantalla</value>
+    <value>Anclar a la pantalla...</value>
   </data>
   <data name="MainMenuBuilder_PixelEditor" xml:space="preserve">
     <value>Editor de píxeles...</value>
   </data>
   <data name="MainMenuBuilder_QRCode" xml:space="preserve">
-    <value>QR código</value>
+    <value>Código QR...</value>
   </data>
   <data name="MainMenuBuilder_RecentItems" xml:space="preserve">
     <value>Elementos recientes</value>
@@ -1764,10 +1756,10 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>Reiniciar como administrador</value>
   </data>
   <data name="MainMenuBuilder_Ruler" xml:space="preserve">
-    <value>Medir</value>
+    <value>Medir...</value>
   </data>
   <data name="MainMenuBuilder_ScreenColorPicker" xml:space="preserve">
-    <value>Pantalla de selector de color</value>
+    <value>Selector de color en pantalla...</value>
   </data>
   <data name="MainMenuBuilder_ScreenRecording" xml:space="preserve">
     <value>Grabación de pantalla...</value>
@@ -1785,7 +1777,7 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>Captura con desplazamiento...</value>
   </data>
   <data name="MainMenuBuilder_ShortenUrl" xml:space="preserve">
-    <value>Acortar URL</value>
+    <value>Acortar URL...</value>
   </data>
   <data name="MainMenuBuilder_ShowCursor" xml:space="preserve">
     <value>Mostrar cursor</value>
@@ -1794,25 +1786,25 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>Mostrar registro de depuración...</value>
   </data>
   <data name="MainMenuBuilder_ShowShareX" xml:space="preserve">
-    <value>Mostrar ShareX</value>
+    <value>Mostrar ventana principal</value>
   </data>
   <data name="MainMenuBuilder_Stats" xml:space="preserve">
     <value>Estadísticas...</value>
   </data>
   <data name="MainMenuBuilder_TaskSettings" xml:space="preserve">
-    <value>Configuración de la tarea</value>
+    <value>Configuración de tareas...</value>
   </data>
   <data name="MainMenuBuilder_TestFileUpload" xml:space="preserve">
-    <value>Probar subida de archivo</value>
+    <value>Probar subida de archivos</value>
   </data>
   <data name="MainMenuBuilder_TestImageUpload" xml:space="preserve">
-    <value>Probar subida de imagen</value>
+    <value>Probar subida de imágenes</value>
   </data>
   <data name="MainMenuBuilder_TestTextUpload" xml:space="preserve">
     <value>Probar subida de texto</value>
   </data>
   <data name="MainMenuBuilder_TestUrlSharing" xml:space="preserve">
-    <value>Probar uso compartido de URL</value>
+    <value>Probar compartir URL</value>
   </data>
   <data name="MainMenuBuilder_TestUrlShortener" xml:space="preserve">
     <value>Probar acortador de URL</value>
@@ -1836,31 +1828,31 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>Herramientas</value>
   </data>
   <data name="MainMenuBuilder_Upload" xml:space="preserve">
-    <value>Subir</value>
+    <value>Subida</value>
   </data>
   <data name="MainMenuBuilder_UploadClipboard" xml:space="preserve">
-    <value>Subir portapapeles...</value>
+    <value>Subir desde el portapapeles...</value>
   </data>
   <data name="MainMenuBuilder_UploadFile" xml:space="preserve">
-    <value>Subir archivo</value>
+    <value>Subir archivo...</value>
   </data>
   <data name="MainMenuBuilder_UploadFolder" xml:space="preserve">
-    <value>Carpeta de subir</value>
+    <value>Subir carpeta...</value>
   </data>
   <data name="MainMenuBuilder_UploadText" xml:space="preserve">
-    <value>Subir text</value>
+    <value>Subir texto...</value>
   </data>
   <data name="MainMenuBuilder_UploadUrl" xml:space="preserve">
     <value>Subir URL...</value>
   </data>
   <data name="MainMenuBuilder_VideoConverter" xml:space="preserve">
-    <value>Convertidor de vídeo</value>
+    <value>Convertidor de vídeo...</value>
   </data>
   <data name="MainMenuBuilder_VideoPlayer" xml:space="preserve">
     <value>Reproductor de vídeo...</value>
   </data>
   <data name="MainMenuBuilder_VideoThumbnailer" xml:space="preserve">
-    <value>Video miniaturaer</value>
+    <value>Generador de miniaturas de vídeo...</value>
   </data>
   <data name="MainMenuBuilder_VideoTrimmer" xml:space="preserve">
     <value>Recortador de vídeo...</value>
@@ -1872,16 +1864,16 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>Flujos de trabajo</value>
   </data>
   <data name="MainWindow_AddImageEffects" xml:space="preserve">
-    <value>Añadir efectos de imagen...</value>
+    <value>Añadir efectos de imágenes...</value>
   </data>
   <data name="MainWindow_AlwaysOnTop" xml:space="preserve">
     <value>Siempre en primer plano</value>
   </data>
   <data name="MainWindow_AnalyzeImage" xml:space="preserve">
-    <value>Analizar imagen</value>
+    <value>Analizar imagen...</value>
   </data>
   <data name="MainWindow_BeautifyImage" xml:space="preserve">
-    <value>Embellecer imagen</value>
+    <value>Embellecer imagen...</value>
   </data>
   <data name="MainWindow_ClearTaskList" xml:space="preserve">
     <value>Borrar lista</value>
@@ -1902,7 +1894,7 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>Eliminar elemento de forma remota...</value>
   </data>
   <data name="MainWindow_DeleteItemRemotelyConfirmation" xml:space="preserve">
-    <value>¿Realmente quieres eliminar este elemento de forma remota?</value>
+    <value>¿Realmente se desea eliminar este elemento de forma remota?</value>
   </data>
   <data name="MainWindow_DeleteSelectedFile" xml:space="preserve">
     <value>Eliminar archivo seleccionado...</value>
@@ -1917,7 +1909,7 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>Descargar URL seleccionada</value>
   </data>
   <data name="MainWindow_EditImage" xml:space="preserve">
-    <value>Editar imagen</value>
+    <value>Editar imagen...</value>
   </data>
   <data name="MainWindow_EditImageInPhotoEditor" xml:space="preserve">
     <value>Editar en el editor de fotos...</value>
@@ -1959,7 +1951,7 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>Horizontalmente</value>
   </data>
   <data name="MainWindow_HotkeyHint" xml:space="preserve">
-    <value>Usa una tecla de acceso rápido para capturar o subir. Tus resultados aparecerán aquí como miniaturas.</value>
+    <value>Usar atajo de teclado para capturar o subir. Los resultados aparecerán aquí como miniaturas.</value>
   </data>
   <data name="MainWindow_HtmlImage" xml:space="preserve">
     <value>Imagen HTML</value>
@@ -2001,10 +1993,10 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>Anclar a la pantalla</value>
   </data>
   <data name="MainWindow_ReleaseToUploadFiles" xml:space="preserve">
-    <value>Suelta para subir archivos</value>
+    <value>Liberar para subir archivos</value>
   </data>
   <data name="MainWindow_ReleaseToUploadText" xml:space="preserve">
-    <value>Suelta para subir texto</value>
+    <value>Liberar para subir texto</value>
   </data>
   <data name="MainWindow_RemoteDeleteFailed" xml:space="preserve">
     <value>No se pudo eliminar el elemento de forma remota.</value>
@@ -2031,7 +2023,7 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>Compartir URL seleccionada</value>
   </data>
   <data name="MainWindow_ShareXHotkeys" xml:space="preserve">
-    <value>Teclas de acceso rápido de ShareX</value>
+    <value>Atajos de teclado de ShareX</value>
   </data>
   <data name="MainWindow_ShortenSelectedUrl" xml:space="preserve">
     <value>Acortar URL seleccionada</value>
@@ -2070,13 +2062,13 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>Imagen en miniatura</value>
   </data>
   <data name="MainWindow_ThumbnailUrl" xml:space="preserve">
-    <value>Miniatura URL</value>
+    <value>URL de la miniatura</value>
   </data>
   <data name="MainWindow_TrimAnimatedGif" xml:space="preserve">
-    <value>Recortar GIF animado...</value>
+    <value>Ajustar GIF animado...</value>
   </data>
   <data name="MainWindow_TrimVideo" xml:space="preserve">
-    <value>Recortar vídeo...</value>
+    <value>Ajustar vídeo...</value>
   </data>
   <data name="MainWindow_UploadSelectedFile" xml:space="preserve">
     <value>Subir archivo seleccionado</value>
@@ -2100,10 +2092,10 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>No volver a mostrar este mensaje.</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Message" xml:space="preserve">
-    <value>¿Seguro que quieres subir {0} archivos?</value>
+    <value>¿Seguro que se desea subir {0} archivos?</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX - Subir archivos</value>
+    <value>ShareX - Subida de archivos</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Upload" xml:space="preserve">
     <value>Subir</value>
@@ -2112,11 +2104,11 @@ Por favor seleccione una tecla de acceso directo diferente o salir de la aplicac
     <value>Anclar a la pantalla</value>
   </data>
   <data name="Program_Run_Unable_to_create_folder_" xml:space="preserve">
-    <value>No se puede crear la carpeta:</value>
+    <value>No se ha podido crear la carpeta:</value>
   </data>
   <data name="Program_WritePersonalPathConfig_Cant_access_to_file" xml:space="preserve">
-    <value>No se puede acceder "{0}" archivo.
-Por favor ejecute ShareX como administrador para cambiar ruta de la carpeta personal.</value>
+    <value>No se puede acceder al archivo "{0}".
+Ejecutar ShareX como administrador para cambiar la ruta de la carpeta personal.</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Add" xml:space="preserve">
     <value>Añadir...</value>
@@ -2125,19 +2117,19 @@ Por favor ejecute ShareX como administrador para cambiar ruta de la carpeta pers
     <value>Añadir tarea rápida</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_AfterCaptureTasks" xml:space="preserve">
-    <value>Tareas posteriores a la captura</value>
+    <value>Tareas después de la captura</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_AfterUploadSummary" xml:space="preserve">
-    <value>{0}  •  Después de subir: {1}</value>
+    <value>{0}  •  Después de la subida: {1}</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_AfterUploadTasks" xml:space="preserve">
-    <value>Tareas posteriores a la subida</value>
+    <value>Tareas después de la subida</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Cancel" xml:space="preserve">
     <value>Cancelar</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_ChooseActions" xml:space="preserve">
-    <value>Elige las acciones que debe ejecutar este elemento del menú de tareas rápidas.</value>
+    <value>Seleccionar las acciones que debe ejecutar este elemento del menú "Tareas rápidas".</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Close" xml:space="preserve">
     <value>Cerrar</value>
@@ -2152,7 +2144,7 @@ Por favor ejecute ShareX como administrador para cambiar ruta de la carpeta pers
     <value>Texto del menú</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_MenuTextHint" xml:space="preserve">
-    <value>Déjalo vacío para generar el texto del menú a partir de las acciones seleccionadas.</value>
+    <value>Dejar vacío para generar el texto del menú a partir de las acciones seleccionadas.</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_MoveDown" xml:space="preserve">
     <value>Bajar</value>
@@ -2161,7 +2153,7 @@ Por favor ejecute ShareX como administrador para cambiar ruta de la carpeta pers
     <value>Subir</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Remove" xml:space="preserve">
-    <value>Quitar</value>
+    <value>Eliminar</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Reset" xml:space="preserve">
     <value>Restablecer...</value>
@@ -2182,7 +2174,7 @@ Por favor ejecute ShareX como administrador para cambiar ruta de la carpeta pers
     <value>Separador</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_SeparatorHint" xml:space="preserve">
-    <value>Una tarea sin acciones posteriores a la captura aparece como separador en el menú de tareas rápidas.</value>
+    <value>Una tarea sin acciones después de la captura representa un separador en el menú "Tareas rápidas".</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Title" xml:space="preserve">
     <value>ShareX - Editor del menú de tareas rápidas</value>
@@ -2197,7 +2189,7 @@ Por favor ejecute ShareX como administrador para cambiar ruta de la carpeta pers
     <value>Editar este menú...</value>
   </data>
   <data name="ScreenColorPicker" xml:space="preserve">
-    <value>Pantalla color picker</value>
+    <value>Selector de color en pantalla</value>
   </data>
   <data name="ScreenRecorderBar_Bar" xml:space="preserve">
     <value>Barra</value>
@@ -2206,7 +2198,7 @@ Por favor ejecute ShareX como administrador para cambiar ruta de la carpeta pers
     <value>Cámara</value>
   </data>
   <data name="ScreenRecorderBar_Capture" xml:space="preserve">
-    <value>Captura</value>
+    <value>Capturar</value>
   </data>
   <data name="ScreenRecorderBar_Cursor" xml:space="preserve">
     <value>Cursor</value>
@@ -2236,13 +2228,13 @@ Por favor ejecute ShareX como administrador para cambiar ruta de la carpeta pers
     <value>Actualizar dispositivos</value>
   </data>
   <data name="ScreenRecorderBar_ShowBeforeRecording" xml:space="preserve">
-    <value>Mostrar la barra antes de grabar</value>
+    <value>Mostrar barra del grabador antes de grabar</value>
   </data>
   <data name="ScreenRecorderBar_SourceOptions" xml:space="preserve">
     <value>Opciones de {0}</value>
   </data>
   <data name="ScreenRecorderBar_StartDelay" xml:space="preserve">
-    <value>Retardo de inicio</value>
+    <value>Retraso de inicio</value>
   </data>
   <data name="ScreenRecorderBar_StartDelay_1Second" xml:space="preserve">
     <value>1 segundo</value>
@@ -2269,7 +2261,7 @@ Por favor ejecute ShareX como administrador para cambiar ruta de la carpeta pers
     <value>Volumen de grabación (%)</value>
   </data>
   <data name="ScreenshotDelay0S" xml:space="preserve">
-    <value>Captura de pantalla delay: {0}s</value>
+    <value>Retraso de captura de pantalla: {0}s</value>
   </data>
   <data name="SettingManager_ErrorTitle" xml:space="preserve">
     <value>ShareX - Error</value>
@@ -2283,9 +2275,9 @@ Por favor ejecute ShareX como administrador para cambiar ruta de la carpeta pers
 {0}</value>
   </data>
   <data name="ShareXCannotBeClosedWhileScreenRecordingIsActive" xml:space="preserve">
-    <value>ShareX cannot be closed while grabación de pantalla is active.
+    <value>No se puede cerrar ShareX mientras la grabación de pantalla está activa.
 
-Do you want to abort the active grabación de pantalla?</value>
+¿Interrumpir la grabación de pantalla activa?</value>
   </data>
   <data name="ShareXIsMinimizedToTheSystemTray" xml:space="preserve">
     <value>ShareX está minimizado en la bandeja del sistema.</value>
@@ -2309,28 +2301,13 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>URL</value>
   </data>
   <data name="ShortenURLWindow_Validation" xml:space="preserve">
-    <value>Introduce una URL HTTP, HTTPS o FTP válida.</value>
+    <value>Introducir URL HTTP, HTTPS o FTP válida.</value>
   </data>
   <data name="StartScreen_GetStarted" xml:space="preserve">
     <value>Comenzar</value>
   </data>
-  <data name="StartScreen_PersonalizeSubtitle" xml:space="preserve">
-    <value>Elige cómo quieres que se vea y se sienta la aplicación.</value>
-  </data>
-  <data name="StartScreen_PersonalizeTitle" xml:space="preserve">
-    <value>Haz que ShareX sea tuyo</value>
-  </data>
-  <data name="StartScreen_PlatformNote" xml:space="preserve">
-    <value>Código abierto • Creado para Windows</value>
-  </data>
-  <data name="StartScreen_PlatformNoteLinux" xml:space="preserve">
-    <value>Código abierto • Creado para Linux</value>
-  </data>
-  <data name="StartScreen_PlatformNoteMacOS" xml:space="preserve">
-    <value>Código abierto • Creado para macOS</value>
-  </data>
   <data name="StartScreen_SettingsNote" xml:space="preserve">
-    <value>Puedes cambiar estas opciones en cualquier momento en la configuración de la aplicación.</value>
+    <value>Se pueden cambiar estas opciones en cualquier momento en la configuración de la aplicación.</value>
   </data>
   <data name="StartScreen_Spacious" xml:space="preserve">
     <value>Amplio</value>
@@ -2345,7 +2322,7 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Te damos la bienvenida a ShareX</value>
   </data>
   <data name="TaskHelpers_AddCustomUploaderConfirmation" xml:space="preserve">
-    <value>¿Desea agregar el cargador personalizado «{0}»?</value>
+    <value>¿Añadir el cargador personalizado "{0}"?</value>
   </data>
   <data name="TaskHelpers_CustomUploaderConfirmationTitle" xml:space="preserve">
     <value>ShareX - Confirmación de cargador personalizado</value>
@@ -2358,16 +2335,16 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Copiado al portapapeles: {0}</value>
   </data>
   <data name="TaskHelpers_RemoteStorageNotConfigured" xml:space="preserve">
-    <value>Configure un cargador de Amazon S3, FTP, FTPS o SFTP en la configuración de Destino antes de abrir el navegador de almacenamiento remoto.</value>
+    <value>Configurar un cargador de Amazon S3, FTP, FTPS o SFTP en la Configuración de destinos antes de abrir el navegador de almacenamiento remoto.</value>
   </data>
   <data name="TaskHelpers_SetActiveCustomUploaderConfirmation" xml:space="preserve">
-    <value>¿Desea establecer «{0}» como cargador personalizado activo para {1}?</value>
+    <value>¿Establecer "{0}" como cargador personalizado activo para {1}?</value>
   </data>
   <data name="TaskHelpers_ToggleHotkeys_Hotkeys_disabled_" xml:space="preserve">
-    <value>Teclas de acceso rápido deshabilitadas.</value>
+    <value>Atajos de teclado desactivados.</value>
   </data>
   <data name="TaskHelpers_ToggleHotkeys_Hotkeys_enabled_" xml:space="preserve">
-    <value>Teclas de acceso rápido habilitadas.</value>
+    <value>Atajos de teclado activados.</value>
   </data>
   <data name="TaskListView_Elapsed" xml:space="preserve">
     <value>Transcurrido</value>
@@ -2397,13 +2374,13 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>URL</value>
   </data>
   <data name="TaskManager_UploadCompletedURL" xml:space="preserve">
-    <value>Carga completada. URL: {0}</value>
+    <value>Subida finalizada. URL: {0}</value>
   </data>
   <data name="TaskManager_task_UploadCompleted_Error" xml:space="preserve">
     <value>Error</value>
   </data>
   <data name="TaskManager_task_UploadCompleted_ShareX___Task_completed" xml:space="preserve">
-    <value>Tarea completada</value>
+    <value>Tarea finalizada</value>
   </data>
   <data name="TaskSettingsForm_UpdateUploaderMenuNames_File_uploader___0_" xml:space="preserve">
     <value>Cargador de archivos: {0}</value>
@@ -2436,19 +2413,19 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Añadir...</value>
   </data>
   <data name="TaskSettingsWindow_AdjustJPEGQualityAutomaticallyToKeepImageSizeNearTheSpecifiedSize" xml:space="preserve">
-    <value>Ajustar automáticamente la calidad JPEG para mantener el tamaño de la imagen cerca del tamaño especificado</value>
+    <value>Ajustar automáticamente la calidad del JPEG para mantener el tamaño de la imagen cercano al especificado</value>
   </data>
   <data name="TaskSettingsWindow_Advanced" xml:space="preserve">
     <value>Avanzado</value>
   </data>
   <data name="TaskSettingsWindow_AfterCaptureTasks" xml:space="preserve">
-    <value>Tareas posteriores a la captura</value>
+    <value>Tareas después de la captura</value>
   </data>
   <data name="TaskSettingsWindow_AfterUpload" xml:space="preserve">
-    <value>Después de la carga</value>
+    <value>Después de la subida</value>
   </data>
   <data name="TaskSettingsWindow_AfterUploadTasks" xml:space="preserve">
-    <value>Tareas posteriores a la carga</value>
+    <value>Tareas después de la subida</value>
   </data>
   <data name="TaskSettingsWindow_AlsoDetectControlsInsideWindows" xml:space="preserve">
     <value>Detectar también controles dentro de las ventanas</value>
@@ -2463,10 +2440,10 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Borrar automáticamente el portapapeles</value>
   </data>
   <data name="TaskSettingsWindow_AutoCloseAfterUploadForm" xml:space="preserve">
-    <value>Cerrar automáticamente la ventana posterior a la carga</value>
+    <value>Cerrar automáticamente la ventana después de la subida</value>
   </data>
   <data name="TaskSettingsWindow_AutoCloseEditorOnTask" xml:space="preserve">
-    <value>Cerrar automáticamente el editor después de la tarea</value>
+    <value>Cerrar automáticamente el editor al finalizar la tarea</value>
   </data>
   <data name="TaskSettingsWindow_AutoCopyImageToClipboard" xml:space="preserve">
     <value>Copiar automáticamente la imagen al portapapeles</value>
@@ -2478,7 +2455,8 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Número autoincremental:</value>
   </data>
   <data name="TaskSettingsWindow_AutoShortenURLLength" xml:space="preserve">
-    <value>Longitud para acortamiento automático de URL</value>
+    <value>Longitud auto-acortamiento de URL</value>
+    <comment>Modificado por falta de espacio en interfaz.</comment>
   </data>
   <data name="TaskSettingsWindow_AutoSizeWindow" xml:space="preserve">
     <value>Ajustar el tamaño de la ventana a la imagen</value>
@@ -2499,19 +2477,21 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Profundidad de bits BMP:</value>
   </data>
   <data name="TaskSettingsWindow_BackgroundDimStrengthPercent" xml:space="preserve">
-    <value>Intensidad de oscurecimiento del fondo (%):</value>
+    <value>Atenuación de fuerza del fondo (%):</value>
   </data>
   <data name="TaskSettingsWindow_BalloonTipContentFormat" xml:space="preserve">
-    <value>Formato del contenido de la notificación</value>
+    <value>Formato-Contenido notificaciones</value>
+    <comment>Modificado por falta de espacio en interfaz.</comment>
   </data>
   <data name="TaskSettingsWindow_BrowseWithEllipsis" xml:space="preserve">
-    <value>Examinar...</value>
+    <value>Buscar...</value>
   </data>
   <data name="TaskSettingsWindow_Cancel" xml:space="preserve">
     <value>Cancelar</value>
   </data>
   <data name="TaskSettingsWindow_CanvasFillColor" xml:space="preserve">
-    <value>Color de relleno del área de lienzo añadida:</value>
+    <value>Color del área adicional del lienzo:</value>
+    <comment>Modificado por falta de espacio en interfaz.</comment>
   </data>
   <data name="TaskSettingsWindow_Capture" xml:space="preserve">
     <value>Captura</value>
@@ -2519,11 +2499,9 @@ Do you want to abort the active grabación de pantalla?</value>
   <data name="TaskSettingsWindow_CaptureClientAreaForWindowCaptures" xml:space="preserve">
     <value>Capturar el área cliente en las capturas de ventana</value>
   </data>
-  <data name="TaskSettingsWindow_CaptureOptionUnavailable" xml:space="preserve">
-    <value>Esta opción de captura no está disponible en este entorno de escritorio.</value>
-  </data>
   <data name="TaskSettingsWindow_CaptureOrClipboardUpload" xml:space="preserve">
-    <value>Carga de captura o portapapeles:</value>
+    <value>Captura o subida desde portapapeles:</value>
+    <comment>Modificado por falta de espacio en interfaz.</comment>
   </data>
   <data name="TaskSettingsWindow_CaptureWindowWithShadow" xml:space="preserve">
     <value>Capturar ventana con sombra</value>
@@ -2541,7 +2519,7 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Elegir carpeta de capturas de pantalla</value>
   </data>
   <data name="TaskSettingsWindow_ChooseTheActionsShownAtTheBottomOfAfterCaptureNotifications" xml:space="preserve">
-    <value>Elige las acciones que se muestran en la parte inferior de las notificaciones posteriores a la captura.</value>
+    <value>Elegir las acciones que se muestran en la parte inferior de las notificaciones después de la captura.</value>
   </data>
   <data name="TaskSettingsWindow_ChooseWatchFolder" xml:space="preserve">
     <value>Elegir carpeta supervisada</value>
@@ -2550,10 +2528,12 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Contenido del portapapeles</value>
   </data>
   <data name="TaskSettingsWindow_ClipboardContentFormat" xml:space="preserve">
-    <value>Formato del contenido del portapapeles</value>
+    <value>Formato-Contenido portapapeles</value>
+    <comment>Modificado por falta de espacio en interfaz.</comment>
   </data>
   <data name="TaskSettingsWindow_ClipboardUpload" xml:space="preserve">
-    <value>Carga del portapapeles</value>
+    <value>Desde portapapeles</value>
+    <comment>Modificado por falta de espacio en interfaz.</comment>
   </data>
   <data name="TaskSettingsWindow_Close" xml:space="preserve">
     <value>Cerrar</value>
@@ -2607,7 +2587,7 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Duración (segundos):</value>
   </data>
   <data name="TaskSettingsWindow_EarlyCopyURL" xml:space="preserve">
-    <value>Copiar URL antes de cargar</value>
+    <value>Copiar URL antes de subir</value>
   </data>
   <data name="TaskSettingsWindow_EditAction" xml:space="preserve">
     <value>Editar acción</value>
@@ -2637,13 +2617,13 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Extensiones:</value>
   </data>
   <data name="TaskSettingsWindow_FFmpegRecorderOnly" xml:space="preserve">
-    <value>Solo lo usa el grabador de FFmpeg. Desactiva el grabador de pantalla integrado para cambiarlo.</value>
+    <value>Solo se usa con el grabador de FFmpeg. Desactivar el grabador de pantalla integrado para cambiarlo.</value>
   </data>
   <data name="TaskSettingsWindow_FTPAccount" xml:space="preserve">
     <value>Cuenta FTP:</value>
   </data>
   <data name="TaskSettingsWindow_FadeDurationSeconds" xml:space="preserve">
-    <value>Duración del desvanecimiento (segundos):</value>
+    <value>Duración del desvanecimiento (s):</value>
   </data>
   <data name="TaskSettingsWindow_FileNaming" xml:space="preserve">
     <value>Nombres de archivo</value>
@@ -2676,7 +2656,7 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>General</value>
   </data>
   <data name="TaskSettingsWindow_HDRScreenshotColorCorrector" xml:space="preserve">
-    <value>Corrector de color para capturas HDR</value>
+    <value>Corrector de color de capturas de pantalla HDR</value>
   </data>
   <data name="TaskSettingsWindow_Height" xml:space="preserve">
     <value>Altura:</value>
@@ -2691,13 +2671,13 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Iniciar automáticamente el resaltador del ratón</value>
   </data>
   <data name="TaskSettingsWindow_IfClipboardContainsAFileURLDownloadAndUploadIt" xml:space="preserve">
-    <value>Si el portapapeles contiene una URL de archivo, descargarlo y cargarlo</value>
+    <value>Si el portapapeles contiene una URL de archivo, descargar y subir</value>
   </data>
   <data name="TaskSettingsWindow_IfClipboardContainsAFolderPathIndexAndUploadIt" xml:space="preserve">
-    <value>Si el portapapeles contiene una ruta de carpeta, indexarla y cargarla</value>
+    <value>Si el portapapeles contiene una ruta de carpeta, indexar y subir</value>
   </data>
   <data name="TaskSettingsWindow_IfClipboardContainsAURLShareItUsingURLSharingService" xml:space="preserve">
-    <value>Si el portapapeles contiene una URL, compartirla mediante el servicio para compartir URL</value>
+    <value>Si el portapapeles contiene una URL, compartir mediante el servicio para compartir URL</value>
   </data>
   <data name="TaskSettingsWindow_IfClipboardContainsAURLUseURLShortener" xml:space="preserve">
     <value>Si el portapapeles contiene una URL, usar el acortador de URL</value>
@@ -2709,13 +2689,13 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Imagen</value>
   </data>
   <data name="TaskSettingsWindow_ImageEditor" xml:space="preserve">
-    <value>Editaror de imágenes</value>
+    <value>Editor de imágenes</value>
   </data>
   <data name="TaskSettingsWindow_ImageEffects" xml:space="preserve">
-    <value>Efectos de imagen</value>
+    <value>Efectos de imágenes</value>
   </data>
   <data name="TaskSettingsWindow_ImageEffectsConfigurationWithEllipsis" xml:space="preserve">
-    <value>Configuración de efectos de imagen...</value>
+    <value>Configuración de efectos de imágenes...</value>
   </data>
   <data name="TaskSettingsWindow_ImageExtensions" xml:space="preserve">
     <value>Extensiones de imagen</value>
@@ -2760,7 +2740,7 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Acción del clic izquierdo:</value>
   </data>
   <data name="TaskSettingsWindow_MagnifierPixelCount" xml:space="preserve">
-    <value>Cantidad de píxeles de la lupa:</value>
+    <value>Número de píxeles de la lupa:</value>
   </data>
   <data name="TaskSettingsWindow_MagnifierSize" xml:space="preserve">
     <value>Tamaño de la lupa:</value>
@@ -2811,10 +2791,12 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Patrón de nombre</value>
   </data>
   <data name="TaskSettingsWindow_NamePatternMaxLength" xml:space="preserve">
-    <value>Longitud máxima del patrón de nombre</value>
+    <value>Longitud máxima del patrón</value>
+    <comment>Modificado por falta de espacio en interfaz.</comment>
   </data>
   <data name="TaskSettingsWindow_NamePatternMaxTitleLength" xml:space="preserve">
-    <value>Longitud máxima del título del patrón de nombre</value>
+    <value>Longitud máxima título del patrón</value>
+    <comment>Modificado por falta de espacio en interfaz.</comment>
   </data>
   <data name="TaskSettingsWindow_NamePatterns" xml:space="preserve">
     <value>Patrones de nombre</value>
@@ -2862,7 +2844,7 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Cámara no disponible</value>
   </data>
   <data name="TaskSettingsWindow_NativeRecorderCamera_Width" xml:space="preserve">
-    <value>Ancho (% de la grabación):</value>
+    <value>Anchura (% de la grabación):</value>
   </data>
   <data name="TaskSettingsWindow_NativeRecorderDefaultMicrophone" xml:space="preserve">
     <value>Micrófono predeterminado</value>
@@ -2904,7 +2886,8 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>No hay botones configurados. La barra de notificaciones estará oculta.</value>
   </data>
   <data name="TaskSettingsWindow_NotificationButtonSize" xml:space="preserve">
-    <value>Tamaño de los botones de notificación:</value>
+    <value>Tamaño de botones de notificación:</value>
+    <comment>Modificado por falta de espacio en interfaz.</comment>
   </data>
   <data name="TaskSettingsWindow_NotificationButtons" xml:space="preserve">
     <value>Botones de notificación</value>
@@ -2922,7 +2905,8 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Aplicar efectos únicamente a capturas de región</value>
   </data>
   <data name="TaskSettingsWindow_OpenURLFormat" xml:space="preserve">
-    <value>Formato para abrir URL</value>
+    <value>Formato-URL de apertura</value>
+    <comment>Modificado por coherencia con el resto del texto de la interfaz.</comment>
   </data>
   <data name="TaskSettingsWindow_OpticalCharacterRecognition" xml:space="preserve">
     <value>Reconocimiento óptico de caracteres</value>
@@ -2937,10 +2921,10 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Reemplazar configuración avanzada</value>
   </data>
   <data name="TaskSettingsWindow_OverrideAfterCaptureTasks" xml:space="preserve">
-    <value>Reemplazar tareas posteriores a la captura</value>
+    <value>Reemplazar tareas después de la captura</value>
   </data>
   <data name="TaskSettingsWindow_OverrideAfterUploadTasks" xml:space="preserve">
-    <value>Reemplazar tareas posteriores a la carga</value>
+    <value>Reemplazar tareas después de la subida</value>
   </data>
   <data name="TaskSettingsWindow_OverrideCaptureSettings" xml:space="preserve">
     <value>Reemplazar configuración de captura</value>
@@ -2967,7 +2951,7 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Reemplazar configuración de herramientas</value>
   </data>
   <data name="TaskSettingsWindow_OverrideUploadSettings" xml:space="preserve">
-    <value>Reemplazar configuración de carga</value>
+    <value>Reemplazar configuración de subida</value>
   </data>
   <data name="TaskSettingsWindow_PNGBitDepth" xml:space="preserve">
     <value>Profundidad de bits PNG:</value>
@@ -2988,7 +2972,7 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Promedio (izquierda y arriba)</value>
   </data>
   <data name="TaskSettingsWindow_PNGFilterNone" xml:space="preserve">
-    <value>Sin filtrado</value>
+    <value>Sin filtro</value>
   </data>
   <data name="TaskSettingsWindow_PNGFilterPaeth" xml:space="preserve">
     <value>Paeth (predicción)</value>
@@ -3003,34 +2987,34 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Patrón:</value>
   </data>
   <data name="TaskSettingsWindow_Placement" xml:space="preserve">
-    <value>Ubicación:</value>
+    <value>Emplazamiento:</value>
   </data>
   <data name="TaskSettingsWindow_PlaySoundAfterActionIsCompleted" xml:space="preserve">
-    <value>Reproducir sonido después de completar una acción</value>
+    <value>Reproducir un sonido al finalizar la acción</value>
   </data>
   <data name="TaskSettingsWindow_PlaySoundAfterCaptureIsMade" xml:space="preserve">
     <value>Reproducir sonido después de realizar una captura</value>
   </data>
   <data name="TaskSettingsWindow_PlaySoundAfterTaskIsCompleted" xml:space="preserve">
-    <value>Reproducir sonido después de completar una tarea</value>
+    <value>Reproducir un sonido al finalizar la tarea</value>
   </data>
   <data name="TaskSettingsWindow_PreconfiguredRegion" xml:space="preserve">
-    <value>Región preconfigurada</value>
+    <value>Región pre-configurada</value>
   </data>
   <data name="TaskSettingsWindow_PreconfiguredWindow" xml:space="preserve">
-    <value>Ventana preconfigurada</value>
+    <value>Ventana pre-configurada</value>
   </data>
   <data name="TaskSettingsWindow_Preview" xml:space="preserve">
     <value>Vista previa:</value>
   </data>
   <data name="TaskSettingsWindow_ProcessImagesDuringClipboardUpload" xml:space="preserve">
-    <value>Procesar imágenes durante la carga desde el portapapeles</value>
+    <value>Procesar imágenes durante la subida desde el portapapeles</value>
   </data>
   <data name="TaskSettingsWindow_ProcessImagesDuringExtensionUpload" xml:space="preserve">
-    <value>Procesar imágenes durante la carga desde extensiones</value>
+    <value>Procesar imágenes durante la subida de extensiones</value>
   </data>
   <data name="TaskSettingsWindow_ProcessImagesDuringFileUpload" xml:space="preserve">
-    <value>Procesar imágenes durante la carga de archivos</value>
+    <value>Procesar imágenes durante la subida de archivos</value>
   </data>
   <data name="TaskSettingsWindow_ProcessOCRSilently" xml:space="preserve">
     <value>Procesar OCR silenciosamente</value>
@@ -3060,13 +3044,13 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Eliminar</value>
   </data>
   <data name="TaskSettingsWindow_ReplaceResultURLUsingARegularExpression" xml:space="preserve">
-    <value>Reemplazar la URL resultante mediante una expresión regular</value>
+    <value>Sustituir la URL del resultado utilizando una expresión regular</value>
   </data>
   <data name="TaskSettingsWindow_ReplaceURLProblematicCharactersWithUnderscores" xml:space="preserve">
-    <value>Reemplazar por guiones bajos los caracteres problemáticos para URL</value>
+    <value>Sustituir los caracteres problemáticos de la URL por guiones bajos</value>
   </data>
   <data name="TaskSettingsWindow_Replacement" xml:space="preserve">
-    <value>Reemplazo:</value>
+    <value>Sustitución:</value>
   </data>
   <data name="TaskSettingsWindow_RestrictCaptureAndCursorToTheActiveMonitor" xml:space="preserve">
     <value>Restringir la captura y el cursor al monitor activo</value>
@@ -3081,10 +3065,10 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Acción del clic derecho:</value>
   </data>
   <data name="TaskSettingsWindow_RightClickDeletesShape" xml:space="preserve">
-    <value>Al hacer clic derecho se elimina la forma bajo el cursor</value>
+    <value>Hacer clic derecho para eliminar la forma bajo el cursor</value>
   </data>
   <data name="TaskSettingsWindow_RightClickToInsertAnInputOrOutputFileToken" xml:space="preserve">
-    <value>Haz clic con el botón derecho para insertar un token de archivo de entrada o salida.</value>
+    <value>Hacer clic derecho para insertar un token de archivo de entrada o salida.</value>
   </data>
   <data name="TaskSettingsWindow_RunAnExternalProgramAsPartOfACaptureWorkflow" xml:space="preserve">
     <value>Ejecuta un programa externo como parte de un flujo de trabajo de captura.</value>
@@ -3093,7 +3077,7 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Guardar</value>
   </data>
   <data name="TaskSettingsWindow_ScreenColorPicker" xml:space="preserve">
-    <value>Selector de color de pantalla</value>
+    <value>Selector de color en pantalla</value>
   </data>
   <data name="TaskSettingsWindow_ScreenRecorder" xml:space="preserve">
     <value>Grabador de pantalla</value>
@@ -3105,7 +3089,8 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Opciones de grabación de pantalla...</value>
   </data>
   <data name="TaskSettingsWindow_ScreenshotDelaySeconds" xml:space="preserve">
-    <value>Retraso de la captura de pantalla (segundos):</value>
+    <value>Retraso de captura de pantalla (s):</value>
+    <comment>Modificado por falta de espacio en interfaz.</comment>
   </data>
   <data name="TaskSettingsWindow_Screenshots" xml:space="preserve">
     <value>Capturas de pantalla</value>
@@ -3120,7 +3105,7 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Selección</value>
   </data>
   <data name="TaskSettingsWindow_SeparateExtensionsWithCommasForExamplePngJpgJpeg" xml:space="preserve">
-    <value>Separe las extensiones con comas, por ejemplo: png, jpg, jpeg</value>
+    <value>Separar las extensiones con comas, por ejemplo: png, jpg, jpeg</value>
   </data>
   <data name="TaskSettingsWindow_ShadowOffset" xml:space="preserve">
     <value>Desplazamiento de sombra:</value>
@@ -3132,7 +3117,7 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>ShareX - Configuración de tareas para {0}</value>
   </data>
   <data name="TaskSettingsWindow_ShowCenterCrosshair" xml:space="preserve">
-    <value>Mostrar cruz central</value>
+    <value>Mostrar punto central como retículo</value>
   </data>
   <data name="TaskSettingsWindow_ShowCursorInRecording" xml:space="preserve">
     <value>Mostrar el cursor en la grabación</value>
@@ -3144,7 +3129,7 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Mostrar confirmación al salir</value>
   </data>
   <data name="TaskSettingsWindow_ShowImageEffectsWindowAfterCapture" xml:space="preserve">
-    <value>Mostrar la ventana de efectos de imagen después de la captura</value>
+    <value>Mostrar la ventana de efectos de imágenes después de la captura</value>
   </data>
   <data name="TaskSettingsWindow_ShowInsertImageDialog" xml:space="preserve">
     <value>Mostrar diálogo para insertar imagen</value>
@@ -3168,16 +3153,13 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Mostrar temporizador de grabación</value>
   </data>
   <data name="TaskSettingsWindow_ShowScreenWideCrosshair" xml:space="preserve">
-    <value>Mostrar cruz en toda la pantalla</value>
+    <value>Mostrar cursor como retículo con ejes abarcando toda la pantalla</value>
   </data>
   <data name="TaskSettingsWindow_ShowToastNotificationAfterTaskIsCompleted" xml:space="preserve">
-    <value>Mostrar notificación emergente después de completar una tarea</value>
+    <value>Mostrar notificación emergente después de finalizar una tarea</value>
   </data>
   <data name="TaskSettingsWindow_SizeLimitKB" xml:space="preserve">
     <value>Límite de tamaño (kB):</value>
-  </data>
-  <data name="TaskSettingsWindow_SoundUnavailable" xml:space="preserve">
-    <value>Los sonidos no están disponibles en este entorno de escritorio.</value>
   </data>
   <data name="TaskSettingsWindow_Sounds" xml:space="preserve">
     <value>Sonidos</value>
@@ -3231,25 +3213,26 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Notificación emergente</value>
   </data>
   <data name="TaskSettingsWindow_ToolbarButtonSizePixels" xml:space="preserve">
-    <value>Tamaño de los botones de la barra de herramientas (píxeles):</value>
+    <value>Tamaño de los botones (píxeles):</value>
+    <comment>Modificado por falta de espacio en interfaz.</comment>
   </data>
   <data name="TaskSettingsWindow_Tools" xml:space="preserve">
     <value>Herramientas</value>
   </data>
   <data name="TaskSettingsWindow_URLReplacement" xml:space="preserve">
-    <value>Reemplazo de URL</value>
+    <value>Sustitución de URL</value>
   </data>
   <data name="TaskSettingsWindow_Update" xml:space="preserve">
     <value>Actualizar</value>
   </data>
   <data name="TaskSettingsWindow_Upload" xml:space="preserve">
-    <value>Carga</value>
+    <value>Subida</value>
   </data>
   <data name="TaskSettingsWindow_UploadFilesWhenTheyAreCreatedInThisFolder" xml:space="preserve">
-    <value>Carga los archivos cuando se creen en esta carpeta.</value>
+    <value>Subir los archivos cuando se creen en esta carpeta.</value>
   </data>
   <data name="TaskSettingsWindow_UploadText" xml:space="preserve">
-    <value>Carga de texto</value>
+    <value>Subida de texto</value>
   </data>
   <data name="TaskSettingsWindow_Uploader" xml:space="preserve">
     <value>Cargador:</value>
@@ -3258,25 +3241,25 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Cuentas de cargadores</value>
   </data>
   <data name="TaskSettingsWindow_UploaderFilters" xml:space="preserve">
-    <value>Filtros de cargador</value>
+    <value>Filtros del cargador</value>
   </data>
   <data name="TaskSettingsWindow_UseAfterCaptureTasksDuringFileUpload" xml:space="preserve">
-    <value>Usar tareas posteriores a la captura durante la carga de archivos</value>
+    <value>Usar tareas después de la captura al subir archivos</value>
   </data>
   <data name="TaskSettingsWindow_UseCustomActionCompletedSound" xml:space="preserve">
-    <value>Usar sonido personalizado de acción completada</value>
+    <value>Usar sonido personalizado de acción finalizada</value>
   </data>
   <data name="TaskSettingsWindow_UseCustomCaptureSound" xml:space="preserve">
-    <value>Usar sonido de captura personalizado</value>
+    <value>Usar sonido personalizado de captura</value>
   </data>
   <data name="TaskSettingsWindow_UseCustomErrorSound" xml:space="preserve">
-    <value>Usar sonido de error personalizado</value>
+    <value>Usar sonido personalizado de error</value>
   </data>
   <data name="TaskSettingsWindow_UseCustomInfoText" xml:space="preserve">
     <value>Usar texto informativo personalizado</value>
   </data>
   <data name="TaskSettingsWindow_UseCustomTaskCompletedSound" xml:space="preserve">
-    <value>Usar sonido personalizado de tarea completada</value>
+    <value>Usar sonido personalizado de tarea finalizada</value>
   </data>
   <data name="TaskSettingsWindow_UseCustomTimeZone" xml:space="preserve">
     <value>Usar zona horaria personalizada</value>
@@ -3285,13 +3268,13 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Usar un tamaño personalizado para los botones de la barra de herramientas</value>
   </data>
   <data name="TaskSettingsWindow_UseFixedDuration" xml:space="preserve">
-    <value>Usar duración fija</value>
+    <value>Usar duración concreta</value>
   </data>
   <data name="TaskSettingsWindow_UseJPEGIfImageSizeIsBiggerThanTheSpecifiedSize" xml:space="preserve">
     <value>Usar JPEG si la imagen supera el tamaño especificado</value>
   </data>
   <data name="TaskSettingsWindow_UseNamePatternForFileUploads" xml:space="preserve">
-    <value>Usar patrón de nombre para cargas de archivos</value>
+    <value>Usar patrón de nombre para subidas de archivos</value>
   </data>
   <data name="TaskSettingsWindow_UseRandomImageEffect" xml:space="preserve">
     <value>Usar un efecto de imagen aleatorio</value>
@@ -3300,7 +3283,7 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Usar lupa cuadrada</value>
   </data>
   <data name="TaskSettingsWindow_UseStartDelay" xml:space="preserve">
-    <value>Usar retardo de inicio</value>
+    <value>Usar retraso de inicio</value>
   </data>
   <data name="TaskSettingsWindow_WatchFolderSummary" xml:space="preserve">
     <value>{0} — {1} — Incluir subcarpetas: {2}</value>
@@ -3309,7 +3292,7 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Carpetas supervisadas</value>
   </data>
   <data name="TaskSettingsWindow_WatchFoldersAndUploadNewlyCreatedFiles" xml:space="preserve">
-    <value>Supervisar carpetas y cargar los archivos recién creados</value>
+    <value>Supervisar carpetas y subir los archivos recién creados</value>
   </data>
   <data name="TaskSettingsWindow_WaveAudio" xml:space="preserve">
     <value>Audio Wave</value>
@@ -3345,16 +3328,16 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Sí</value>
   </data>
   <data name="TaskSettingsWindow_YouCanEnableOrDisableActionsFromAfterCaptureTasksPerformActions" xml:space="preserve">
-    <value>Puede activar o desactivar las acciones en Tareas posteriores a la captura → Realizar acciones.</value>
+    <value>Activar o desactivar acciones desde Tareas después de la captura → Realizar acciones.</value>
   </data>
   <data name="TaskSettingsWindow_YouCanEnableOrDisableImageEffectsFromAfterCaptureTasksAddImageEffects" xml:space="preserve">
-    <value>Puede activar o desactivar los efectos de imagen en Tareas posteriores a la captura → Añadir efectos de imagen.</value>
+    <value>Activar o desactivar efectos de imágenes desde Tareas después de la captura → Añadir efectos de imágenes.</value>
   </data>
   <data name="TaskSettingsWindow_ZoomToFitOnOpen" xml:space="preserve">
-    <value>Ajustar a la ventana al abrir</value>
+    <value>Ajustar zoom a la pantalla al abrir</value>
   </data>
   <data name="ThisFeatureWillNotWorkWhenDisableUploadOptionIsEnabled" xml:space="preserve">
-    <value>¡Esta función no funcionará cuando la opción "DisableUpload" esté habilitada!</value>
+    <value>¡Esta función no funcionará cuando la opción "DisableUpload" esté activada!</value>
   </data>
   <data name="ThumbnailItemViewModel_UntitledTask" xml:space="preserve">
     <value>Tarea sin título</value>
@@ -3366,10 +3349,7 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Subir URL</value>
   </data>
   <data name="URLUploadWindow_Prompt" xml:space="preserve">
-    <value>URL que se descargará y subirá</value>
-  </data>
-  <data name="URLUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Subir URL</value>
+    <value>URL para descargar y luego subir</value>
   </data>
   <data name="URLUploadWindow_URL" xml:space="preserve">
     <value>URL</value>
@@ -3378,22 +3358,23 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Subir</value>
   </data>
   <data name="URLUploadWindow_Validation" xml:space="preserve">
-    <value>Introduce una URL HTTP, HTTPS o FTP válida.</value>
+    <value>Introducir URL HTTP, HTTPS o FTP válida.</value>
   </data>
   <data name="UnableToFindAWindowWithSpecifiedWindowTitle" xml:space="preserve">
-    <value>Unable to find a ventana with specified ventana title.</value>
+    <value>No se ha encontrado ninguna ventana con el título especificado.</value>
   </data>
   <data name="UploadInfoManager_ShowErrors_Upload_errors" xml:space="preserve">
-    <value>Errores de subir</value>
+    <value>Errores al subir</value>
   </data>
   <data name="UploadManager_DownloadAndUploadFile_Download_failed" xml:space="preserve">
-    <value>Descarga fallida: {0}</value>
+    <value>Error al descargar:
+ {0}</value>
   </data>
   <data name="UploadManager_UploadFile_File_upload" xml:space="preserve">
-    <value>Carga de archivo</value>
+    <value>Subir archivo</value>
   </data>
   <data name="UploadManager_UploadFolder_Folder_upload" xml:space="preserve">
-    <value>Carga de carpeta</value>
+    <value>Subir carpeta</value>
   </data>
   <data name="UploadTask_CreateShareURLTask_Share_URL___0__" xml:space="preserve">
     <value>Compartir URL ({0})</value>
@@ -3402,13 +3383,13 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Acortar URL ({0})</value>
   </data>
   <data name="UploadTask_DoAfterCaptureJobs_Choose_a_folder_to_save" xml:space="preserve">
-    <value>Seleccione una carpeta para guardar</value>
+    <value>Elegir una carpeta donde guardar</value>
   </data>
   <data name="UploadTask_DoUploadJob_Uploading" xml:space="preserve">
     <value>Subiendo</value>
   </data>
   <data name="UploadTask_DownloadAndUpload_Downloading" xml:space="preserve">
-    <value>Descargaring</value>
+    <value>Descargando</value>
   </data>
   <data name="UploadTask_OnUploadCompleted_Done" xml:space="preserve">
     <value>Hecho</value>
@@ -3423,7 +3404,7 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Iniciando</value>
   </data>
   <data name="UploadTask_Stop_Stopping" xml:space="preserve">
-    <value>Parada</value>
+    <value>Deteniendo</value>
   </data>
   <data name="UploadTask_ThreadDoWork_URL_is_empty_" xml:space="preserve">
     <value>URL está vacía.</value>
@@ -3435,20 +3416,26 @@ Do you want to abort the active grabación de pantalla?</value>
     <value>Error de {0}</value>
   </data>
   <data name="WorkerTask_GetInvalidConfigResult__0__configuration_is_invalid_or_missing__Please_check__Destination_settings__window_to_configure_it_" xml:space="preserve">
-    <value>La configuración de {0} no es válida o falta. Revise la ventana "Configuración de destino" para configurarla.</value>
+    <value>La configuración de {0} no es válida o no existe. Comprobar la ventana "Configuración de destinos" para establecer su configuración.</value>
   </data>
   <data name="WouldYouLikeToEnableImageEffects" xml:space="preserve">
-    <value>Would you like to enable imagen effects?
+    <value>¿Activar los efectos de imágenes?
 
-You can later disable it from "After captura tasks" menú.</value>
-  </data>
-  <data name="WouldYouLikeToRetryClipboardUpload" xml:space="preserve">
-    <value>Would you like to retry portapapeles subida?</value>
+Se pueden desactivar desde el menú "Tareas después de la captura".</value>
   </data>
   <data name="YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingShareX" xml:space="preserve">
-    <value>Your anti-virus software or the controlled carpeta access feature in Ventanas could be blocking ShareX.</value>
+    <value>Es posible que el programa antivirus o la función "Control de acceso a carpetas" de Windows estén bloqueando ShareX.</value>
   </data>
   <data name="YourSystemAdminDisabledTheUploadFeature" xml:space="preserve">
-    <value>Your system admin disabled the subida feature.</value>
+    <value>El administrador del sistema ha desactivado la función de subida de archivos.</value>
+  </data>
+  <data name="WouldYouLikeToRetryClipboardUpload" xml:space="preserve">
+    <value>¿Volver a intentar subir el contenido desde el portapapeles?</value>
+  </data>
+  <data name="URLUploadWindow_Title" xml:space="preserve">
+    <value>ShareX - Subida de URL</value>
+  </data>
+  <data name="AfterCaptureWindow_GoalCopyFolderPathDescription" xml:space="preserve">
+    <value>Copia la carpeta del archivo guardado.</value>
   </data>
 </root>

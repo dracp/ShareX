@@ -13,7 +13,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Blend_Addition" xml:space="preserve">
-    <value>Suma</value>
+    <value>Adición</value>
   </data>
   <data name="Blend_Color" xml:space="preserve">
     <value>Color</value>
@@ -67,7 +67,7 @@
     <value>Luz suave</value>
   </data>
   <data name="Blend_Subtract" xml:space="preserve">
-    <value>Restar</value>
+    <value>Sustraer</value>
   </data>
   <data name="Checker_Black" xml:space="preserve">
     <value>Negro</value>
@@ -85,7 +85,7 @@
     <value>Blanco</value>
   </data>
   <data name="Color_RecentTip" xml:space="preserve">
-    <value>Usados recientemente. Haga clic para el color frontal y clic derecho para el color de fondo.</value>
+    <value>Usados recientemente. Hacer clic para el color de primer plano y clic derecho para el color de fondo.</value>
   </data>
   <data name="CommandPalette_NoResults" xml:space="preserve">
     <value>No hay comandos que coincidan</value>
@@ -100,7 +100,7 @@
     <value>Tamaño real (100 %)</value>
   </data>
   <data name="Command_AlphaThreshold" xml:space="preserve">
-    <value>Quitar bordes suaves...</value>
+    <value>Quitar bordes suavizados...</value>
   </data>
   <data name="Command_BorderSelection" xml:space="preserve">
     <value>Borde...</value>
@@ -157,7 +157,7 @@
     <value>Copiar imagen al portapapeles</value>
   </data>
   <data name="Command_CopyMerged" xml:space="preserve">
-    <value>Copiar combinado</value>
+    <value>Copiar fusionado</value>
   </data>
   <data name="Command_Crop" xml:space="preserve">
     <value>Recortar a la selección</value>
@@ -202,13 +202,13 @@
     <value>Exportar mapa de mosaicos...</value>
   </data>
   <data name="Command_Fill" xml:space="preserve">
-    <value>Rellenar con el color frontal</value>
+    <value>Rellenar con el color de primer plano</value>
   </data>
   <data name="Command_FirstFrame" xml:space="preserve">
     <value>Primer fotograma</value>
   </data>
   <data name="Command_FitOnScreen" xml:space="preserve">
-    <value>Encajar en pantalla</value>
+    <value>Ajustar a la pantalla</value>
   </data>
   <data name="Command_Flatten" xml:space="preserve">
     <value>Acoplar capas</value>
@@ -373,7 +373,7 @@
     <value>Mostrar cuadrícula de píxeles</value>
   </data>
   <data name="Command_Play" xml:space="preserve">
-    <value>Reproducir/detener animación</value>
+    <value>Reproducir/Detener animación</value>
   </data>
   <data name="Command_PlayTagOnly" xml:space="preserve">
     <value>Reproducir solo la etiqueta actual</value>
@@ -397,10 +397,10 @@
     <value>Quitar etiqueta</value>
   </data>
   <data name="Command_RemoveUnusedTiles" xml:space="preserve">
-    <value>Quitar mosaicos sin usar</value>
+    <value>Quitar mosaicos no usados</value>
   </data>
   <data name="Command_ReplaceColor" xml:space="preserve">
-    <value>Reemplazar color...</value>
+    <value>Sustituir color...</value>
   </data>
   <data name="Command_ResetPanels" xml:space="preserve">
     <value>Restablecer espacio de trabajo</value>
@@ -430,7 +430,7 @@
     <value>Seleccionar todo</value>
   </data>
   <data name="Command_SelectByColor" xml:space="preserve">
-    <value>Seleccionar el color frontal</value>
+    <value>Seleccionar el color de primer plano</value>
   </data>
   <data name="Command_SelectCelContent" xml:space="preserve">
     <value>Seleccionar contenido de la celda</value>
@@ -448,13 +448,13 @@
     <value>Desplazar arriba</value>
   </data>
   <data name="Command_Shortcuts" xml:space="preserve">
-    <value>Métodos abreviados de teclado...</value>
+    <value>Atajos de teclado...</value>
   </data>
   <data name="Command_ShowOptions" xml:space="preserve">
     <value>Barra de opciones</value>
   </data>
   <data name="Command_ShowSlices" xml:space="preserve">
-    <value>Mostrar sectores</value>
+    <value>Mostrar porciones</value>
   </data>
   <data name="Command_ShowTimeline" xml:space="preserve">
     <value>Línea de tiempo</value>
@@ -472,7 +472,7 @@
     <value>Tamaño del sprite...</value>
   </data>
   <data name="Command_Stroke" xml:space="preserve">
-    <value>Trazar selección</value>
+    <value>Contornear selección</value>
   </data>
   <data name="Command_SymmetryAxis" xml:space="preserve">
     <value>Establecer posición del eje...</value>
@@ -520,7 +520,7 @@
     <value>Subir imagen</value>
   </data>
   <data name="Command_ZoomIn" xml:space="preserve">
-    <value>Aumentar</value>
+    <value>Ampliar</value>
   </data>
   <data name="Command_ZoomOut" xml:space="preserve">
     <value>Reducir</value>
@@ -535,7 +535,7 @@
     <value>Hace que cada píxel sea totalmente opaco o totalmente transparente. Úselo para limpiar los bordes suaves de imágenes importadas.</value>
   </data>
   <data name="Dialog_Anchor" xml:space="preserve">
-    <value>Ancla</value>
+    <value>Anclaje</value>
   </data>
   <data name="Dialog_ApplyTo" xml:space="preserve">
     <value>Aplicar a</value>
@@ -664,7 +664,7 @@
     <value>Preajustes</value>
   </data>
   <data name="Dialog_ReduceColors_Note" xml:space="preserve">
-    <value>Crea una paleta con esta cantidad de colores a partir de todo el sprite y recolorea cada celda con ella. La nueva paleta sustituye a la actual.</value>
+    <value>Crea una paleta con este número de colores a partir de todo el sprite y vuelve a colorear cada celda con ella. La nueva paleta sustituye a la actual.</value>
   </data>
   <data name="Dialog_Remap_Note" xml:space="preserve">
     <value>Recolorea cada celda con los colores más cercanos de la paleta actual.</value>
@@ -673,13 +673,13 @@
     <value>Repeticiones</value>
   </data>
   <data name="Dialog_ResizeNote" xml:space="preserve">
-    <value>El vecino más cercano mantiene los píxeles nítidos. El escalado de pixel art además suaviza los bordes escalonados al ampliar 2× o más.</value>
+    <value>El valor más cercano mantiene los píxeles nítidos. El escalado de 'pixel art' también suaviza los bordes escalonados al ampliar la imagen 2 veces o más.</value>
   </data>
   <data name="Dialog_Saturation" xml:space="preserve">
     <value>Saturación</value>
   </data>
   <data name="Dialog_SymmetryAxis_Note" xml:space="preserve">
-    <value>Un valor par coloca el eje entre dos píxeles; uno impar lo hace pasar por el centro de un píxel.</value>
+    <value>Un valor par sitúa el eje entre dos píxeles; un valor impar lo sitúa en el centro de un píxel.</value>
   </data>
   <data name="Dialog_Threshold" xml:space="preserve">
     <value>Umbral</value>
@@ -688,7 +688,7 @@
     <value>Alto del mosaico</value>
   </data>
   <data name="Dialog_TileWidth" xml:space="preserve">
-    <value>Ancho del mosaico</value>
+    <value>Anchura del mosaico</value>
   </data>
   <data name="Dialog_Tilemap_Note" xml:space="preserve">
     <value>Las capas de mapa de mosaicos están formadas por mosaicos de un mismo tamaño. Pintar un mosaico lo cambia en todos los lugares donde se usa.</value>
@@ -832,7 +832,7 @@
     <value>Copiar fotogramas</value>
   </data>
   <data name="History_DeleteSlice" xml:space="preserve">
-    <value>Eliminar sector</value>
+    <value>Eliminar porción</value>
   </data>
   <data name="History_Deselect" xml:space="preserve">
     <value>Deseleccionar</value>
@@ -865,13 +865,13 @@
     <value>Mover fotogramas</value>
   </data>
   <data name="History_MoveSlice" xml:space="preserve">
-    <value>Editar sector</value>
+    <value>Editar porción</value>
   </data>
   <data name="History_New" xml:space="preserve">
     <value>Nuevo</value>
   </data>
   <data name="History_NewSlice" xml:space="preserve">
-    <value>Nuevo sector</value>
+    <value>Nueva porción</value>
   </data>
   <data name="History_Opacity" xml:space="preserve">
     <value>Opacidad de la capa</value>
@@ -883,7 +883,7 @@
     <value>Recuperado</value>
   </data>
   <data name="History_RenameSlice" xml:space="preserve">
-    <value>Propiedades del sector</value>
+    <value>Propiedades de la porción</value>
   </data>
   <data name="History_ReorderLayer" xml:space="preserve">
     <value>Reordenar capa</value>
@@ -919,7 +919,7 @@
     <value>Normal</value>
   </data>
   <data name="Ink_Replace" xml:space="preserve">
-    <value>Reemplazar</value>
+    <value>Sustituir</value>
   </data>
   <data name="Layer_CopyName" xml:space="preserve">
     <value>{0} copia</value>
@@ -973,7 +973,7 @@
     <value>Foto_grama</value>
   </data>
   <data name="Menu_Help" xml:space="preserve">
-    <value>Ay_uda</value>
+    <value>_Ayuda</value>
   </data>
   <data name="Menu_Layer" xml:space="preserve">
     <value>_Capa</value>
@@ -1009,10 +1009,10 @@
     <value>_Vista</value>
   </data>
   <data name="Message_ClipboardEmpty" xml:space="preserve">
-    <value>El portapapeles no contiene ninguna imagen.</value>
+    <value>No hay ninguna imagen en el portapapeles.</value>
   </data>
   <data name="Message_CommandFailed" xml:space="preserve">
-    <value>No se pudo completar "{0}": {1}</value>
+    <value>No se pudo finalizar "{0}": {1}</value>
   </data>
   <data name="Message_CouldNotOpen" xml:space="preserve">
     <value>No se pudo abrir "{0}": {1}</value>
@@ -1024,10 +1024,10 @@
     <value>No guardar</value>
   </data>
   <data name="Message_OperationFailed" xml:space="preserve">
-    <value>La operación falló: {0}</value>
+    <value>Error en la operación: {0}</value>
   </data>
   <data name="Message_SaveChanges" xml:space="preserve">
-    <value>¿Desea guardar los cambios de "{0}" antes de cerrar?</value>
+    <value>¿Guardar los cambios de "{0}" antes de cerrar?</value>
   </data>
   <data name="Message_TooLarge" xml:space="preserve">
     <value>La imagen es demasiado grande. Los sprites pueden tener hasta {0} píxeles de ancho y alto.</value>
@@ -1069,19 +1069,19 @@
     <value>Diagonal</value>
   </data>
   <data name="Options_Diagonal_Tip" xml:space="preserve">
-    <value>Extenderse también por los píxeles que solo se tocan en las esquinas</value>
+    <value>También se extiende a través de píxeles que solo se tocan por las esquinas</value>
   </data>
   <data name="Options_Dither" xml:space="preserve">
     <value>Tramado</value>
   </data>
   <data name="Options_EyedropperHint" xml:space="preserve">
-    <value>Clic toma el color frontal; clic derecho, el color de fondo</value>
+    <value>Al hacer clic se selecciona el color de primer plano y al hacer clic derecho se selecciona el color de fondo</value>
   </data>
   <data name="Options_Filled" xml:space="preserve">
     <value>Relleno</value>
   </data>
   <data name="Options_Height" xml:space="preserve">
-    <value>Alto</value>
+    <value>Altura</value>
   </data>
   <data name="Options_Ink" xml:space="preserve">
     <value>Tinta</value>
@@ -1090,7 +1090,7 @@
     <value>Degradado lineal</value>
   </data>
   <data name="Options_MoveHint" xml:space="preserve">
-    <value>Arrastre para mover la selección o la celda. Mantenga Alt para mover una copia.</value>
+    <value>Arrastrar para mover la selección o la celda. Con Alt se mueve una copia.</value>
   </data>
   <data name="Options_Opacity" xml:space="preserve">
     <value>Opacidad</value>
@@ -1105,7 +1105,7 @@
     <value>Píxel perfecto</value>
   </data>
   <data name="Options_PixelPerfect_Tip" xml:space="preserve">
-    <value>Elimina los píxeles de esquina sobrantes de las líneas a mano alzada dibujadas con un pincel de 1 px</value>
+    <value>Quita los píxeles de esquina sobrantes de las líneas a mano alzada dibujadas con un pincel de 1 px</value>
   </data>
   <data name="Options_Radial" xml:space="preserve">
     <value>Degradado radial</value>
@@ -1126,28 +1126,28 @@
     <value>Añadir a la selección (Mayús)</value>
   </data>
   <data name="Options_SelectIntersect" xml:space="preserve">
-    <value>Formar intersección con la selección (Mayús+Alt)</value>
+    <value>Intersección con la selección (Mayús+Alt)</value>
   </data>
   <data name="Options_SelectNew" xml:space="preserve">
     <value>Selección nueva</value>
   </data>
   <data name="Options_SelectSubtract" xml:space="preserve">
-    <value>Restar de la selección (Alt)</value>
+    <value>Sustraer de la selección (Alt)</value>
   </data>
   <data name="Options_ShadeHint" xml:space="preserve">
-    <value>Clic aclara y clic derecho oscurece, siguiendo la paleta</value>
+    <value>Hacer clic aclara y hacer clic derecho oscurece, siguiendo la paleta</value>
   </data>
   <data name="Options_Size" xml:space="preserve">
-    <value>Tamaño:</value>
+    <value>Tamaño</value>
   </data>
   <data name="Options_SliceHint" xml:space="preserve">
-    <value>Arrastre para crear un sector. Haga clic en un sector para seleccionarlo y doble clic para cambiarle el nombre.</value>
+    <value>Arrastrar para crear una porción. Hacer clic en una porción para seleccionarla o doble clic para cambiarle el nombre.</value>
   </data>
   <data name="Options_SmoothRotation" xml:space="preserve">
     <value>Rotación suave</value>
   </data>
   <data name="Options_SmoothRotationTip" xml:space="preserve">
-    <value>Mantiene limpias las líneas del pixel art rotado en lugar de dentadas</value>
+    <value>Mantiene limpias las líneas del 'pixel art' girado en lugar de mostrar bordes dentados</value>
   </data>
   <data name="Options_SquareTip" xml:space="preserve">
     <value>Punta cuadrada</value>
@@ -1156,7 +1156,7 @@
     <value>Pincel estándar (tamaño y forma)</value>
   </data>
   <data name="Options_TextHint" xml:space="preserve">
-    <value>Haga clic donde debe ir el texto</value>
+    <value>Hacer clic donde debe ir el texto</value>
   </data>
   <data name="Options_TileInfo" xml:space="preserve">
     <value>Mosaico {0}   {1} × {2} px</value>
@@ -1165,7 +1165,7 @@
     <value>A transparente</value>
   </data>
   <data name="Options_ToTransparent_Tip" xml:space="preserve">
-    <value>Desvanecer el color frontal en lugar de fundirlo con el color de fondo</value>
+    <value>Desvanecer el color de primer plano en lugar de fundirlo con el color de fondo</value>
   </data>
   <data name="Options_Tolerance" xml:space="preserve">
     <value>Tolerancia</value>
@@ -1174,10 +1174,10 @@
     <value>Transformar</value>
   </data>
   <data name="Options_Width" xml:space="preserve">
-    <value>Ancho</value>
+    <value>Anchura</value>
   </data>
   <data name="Palette_AddColor" xml:space="preserve">
-    <value>Añadir el color frontal a la paleta</value>
+    <value>Añadir el color de primer plano a la paleta</value>
   </data>
   <data name="Palette_Count" xml:space="preserve">
     <value>{0} colores</value>
@@ -1204,7 +1204,7 @@
     <value>Añadir rampa de colores...</value>
   </data>
   <data name="Palette_Ramp_Note" xml:space="preserve">
-    <value>Añade una rampa de colores desde el color frontal hasta el de fondo.</value>
+    <value>Añade un degradado de colores desde el color de primer plano hasta el color de fondo.</value>
   </data>
   <data name="Palette_Ramp_Steps" xml:space="preserve">
     <value>Pasos</value>
@@ -1219,7 +1219,7 @@
     <value>Quitar colores no usados</value>
   </data>
   <data name="Palette_ReplaceWithForeground" xml:space="preserve">
-    <value>Reemplazar por el color frontal</value>
+    <value>Sustituir por el color de primer plano</value>
   </data>
   <data name="Palette_Reverse" xml:space="preserve">
     <value>Invertir orden</value>
@@ -1240,7 +1240,7 @@
     <value>Ordenar por saturación</value>
   </data>
   <data name="Palette_SwatchTip" xml:space="preserve">
-    <value>Clic: color frontal. Clic derecho: color de fondo. Doble clic: editar. Arrastrar: reordenar. Ctrl+clic derecho: más opciones.</value>
+    <value>Hacer clic para color de primer plano. Hacer clic derecho para color de fondo. Hacer doble clic para editar. Arrastrar para reordenar. Hacer clic derecho con Ctrl para más opciones.</value>
   </data>
   <data name="Panel_Color" xml:space="preserve">
     <value>Color</value>
@@ -1324,7 +1324,7 @@
     <value>Vecino más cercano</value>
   </data>
   <data name="Resize_PixelArt" xml:space="preserve">
-    <value>Escalado de pixel art</value>
+    <value>Escalado de píxel art</value>
   </data>
   <data name="Resize_Smooth" xml:space="preserve">
     <value>Suave (bicúbico)</value>
@@ -1333,7 +1333,7 @@
     <value>Guía en {0} px</value>
   </data>
   <data name="Ruler_Tip" xml:space="preserve">
-    <value>Arrastre al lienzo para añadir una guía. Mueva las guías con la herramienta Mover y arrástrelas fuera del lienzo para quitarlas.</value>
+    <value>Arrastrar hasta el lienzo para añadir una guía. Mover las guías con la herramienta Mover y arrastrarlas fuera del lienzo para quitarlas.</value>
   </data>
   <data name="Scope_Cel" xml:space="preserve">
     <value>Celda actual</value>
@@ -1348,10 +1348,10 @@
     <value>Todo el sprite</value>
   </data>
   <data name="Sheet_CellHeight" xml:space="preserve">
-    <value>Alto del fotograma</value>
+    <value>Altura del fotograma</value>
   </data>
   <data name="Sheet_CellWidth" xml:space="preserve">
-    <value>Ancho del fotograma</value>
+    <value>Anchura del fotograma</value>
   </data>
   <data name="Sheet_Columns" xml:space="preserve">
     <value>Columnas</value>
@@ -1381,7 +1381,7 @@
     <value>Combinar fotogramas idénticos</value>
   </data>
   <data name="Sheet_Metadata" xml:space="preserve">
-    <value>Escribir datos JSON (fotogramas, etiquetas y sectores)</value>
+    <value>Escribir datos JSON (marcos, etiquetas y porciones)</value>
   </data>
   <data name="Sheet_Packed" xml:space="preserve">
     <value>Empaquetado</value>
@@ -1396,7 +1396,7 @@
     <value>Espaciado</value>
   </data>
   <data name="Sheet_Trim" xml:space="preserve">
-    <value>Recortar el espacio vacío alrededor de los fotogramas</value>
+    <value>Recortar espacio vacío alrededor de los fotogramas</value>
   </data>
   <data name="Sheet_Unique" xml:space="preserve">
     <value>{0} únicos</value>
@@ -1417,7 +1417,7 @@
     <value>botón central del ratón</value>
   </data>
   <data name="Shortcuts_Note" xml:space="preserve">
-    <value>Escriba un atajo como Ctrl+Shift+E. Separe las alternativas con comas; deje un campo vacío para quitar el atajo.</value>
+    <value>Teclear un atajo de teclado del tipo: Ctrl+Mayús+E. Separar las opciones con una coma. Dejar el campo en blanco para eliminar el atajo.</value>
   </data>
   <data name="Shortcuts_Pan" xml:space="preserve">
     <value>Desplazar la vista</value>
@@ -1444,10 +1444,10 @@
     <value>Zoom</value>
   </data>
   <data name="Slice_CenterHeight" xml:space="preserve">
-    <value>Alto del centro</value>
+    <value>Altura del centro</value>
   </data>
   <data name="Slice_CenterWidth" xml:space="preserve">
-    <value>Ancho del centro</value>
+    <value>Anchura del centro</value>
   </data>
   <data name="Slice_CenterX" xml:space="preserve">
     <value>Centro X</value>
@@ -1456,13 +1456,13 @@
     <value>Centro Y</value>
   </data>
   <data name="Slice_DefaultName" xml:space="preserve">
-    <value>Sector {0}</value>
+    <value>Porción {0}</value>
   </data>
   <data name="Slice_NineSlice" xml:space="preserve">
-    <value>Sector de 9 partes</value>
+    <value>9-slice</value>
   </data>
   <data name="Slice_Note" xml:space="preserve">
-    <value>El centro y el pivote se miden desde la esquina superior izquierda del sector. Ambos se escriben en los metadatos de la hoja de sprites.</value>
+    <value>El centro y el pivote se miden desde la esquina superior izquierda de la porción. Ambos se escriben en los metadatos de la hoja de sprites.</value>
   </data>
   <data name="Slice_Pivot" xml:space="preserve">
     <value>Punto de pivote</value>
@@ -1474,7 +1474,7 @@
     <value>Pivote Y</value>
   </data>
   <data name="Slice_Properties" xml:space="preserve">
-    <value>Propiedades del sector</value>
+    <value>Propiedades de la porción</value>
   </data>
   <data name="Sprite_Clipboard" xml:space="preserve">
     <value>Portapapeles</value>
@@ -1546,10 +1546,10 @@
     <value>Guardado {0}</value>
   </data>
   <data name="Status_SelectPixelLayer" xml:space="preserve">
-    <value>Seleccione primero una capa de píxeles</value>
+    <value>Seleccionar  primero una capa de píxeles</value>
   </data>
   <data name="Status_SelectTilemapLayer" xml:space="preserve">
-    <value>Seleccione primero una capa de mapa de mosaicos</value>
+    <value>Seleccionar  primero una capa de mapa de mosaicos</value>
   </data>
   <data name="Status_Selection" xml:space="preserve">
     <value>Selección {0} × {1}</value>
@@ -1561,7 +1561,7 @@
     <value>La capa se dividió en {0} mosaico(s)</value>
   </data>
   <data name="Status_TilesRemoved" xml:space="preserve">
-    <value>Se quitaron {0} mosaico(s) sin usar</value>
+    <value>Se ha(n) quitado {0} mosaico(s) no usado(s)</value>
   </data>
   <data name="Status_Transform" xml:space="preserve">
     <value>X {0}  Y {1}   {2} × {3}   {4}°</value>
@@ -1576,13 +1576,13 @@
     <value>Negrita</value>
   </data>
   <data name="Text_Font" xml:space="preserve">
-    <value>Fuente:</value>
+    <value>Fuente</value>
   </data>
   <data name="Text_Italic" xml:space="preserve">
     <value>Cursiva</value>
   </data>
   <data name="Text_Note" xml:space="preserve">
-    <value>El texto se coloca como una selección que puede mover antes de que forme parte de la capa.</value>
+    <value>El texto aparece como una selección que se puede mover antes de que se convierta en parte de la capa.</value>
   </data>
   <data name="Text_Text" xml:space="preserve">
     <value>Texto</value>
@@ -1633,28 +1633,28 @@
     <value>Bote de pintura</value>
   </data>
   <data name="Tool_Bucket_Hint" xml:space="preserve">
-    <value>Haga clic para rellenar un área de color similar</value>
+    <value>Hacer clic para rellenar un área de color similar</value>
   </data>
   <data name="Tool_ColorReplace" xml:space="preserve">
-    <value>Reemplazo de color</value>
+    <value>Sustitución de color</value>
   </data>
   <data name="Tool_ColorReplace_Hint" xml:space="preserve">
-    <value>Pinta el color frontal solo sobre los píxeles del color de fondo; el clic derecho hace lo contrario</value>
+    <value>Pinta el color de primer plano solo sobre los píxeles del color de fondo; hacer clic derecho hace lo contrario</value>
   </data>
   <data name="Tool_Contour" xml:space="preserve">
     <value>Contorno relleno</value>
   </data>
   <data name="Tool_Contour_Hint" xml:space="preserve">
-    <value>Dibuje un contorno a mano alzada; se cierra y se rellena al soltar</value>
+    <value>Dibujar un contorno a mano alzada; liberar para cerrar y rellenar</value>
   </data>
   <data name="Tool_Curve" xml:space="preserve">
     <value>Curva</value>
   </data>
   <data name="Tool_Curve_Bend" xml:space="preserve">
-    <value>Mueva para curvar, haga clic para terminar, Esc para cancelar</value>
+    <value>Mover para curvar, clic para terminar, Esc para cancelar</value>
   </data>
   <data name="Tool_Curve_Hint" xml:space="preserve">
-    <value>Arrastre una línea, mueva para curvarla y haga clic para terminar</value>
+    <value>Arrastrar una línea, luego moverla para curvarla y hacer clic para finalizar</value>
   </data>
   <data name="Tool_Ellipse" xml:space="preserve">
     <value>Elipse</value>
@@ -1663,67 +1663,67 @@
     <value>Marco elíptico</value>
   </data>
   <data name="Tool_Ellipse_Hint" xml:space="preserve">
-    <value>Arrastre para dibujar una elipse. Shift hace un círculo, Ctrl dibuja desde el centro</value>
+    <value>Arrastrar para dibujar una elipse. Con Mayús se dibuja un círculo y con Ctrl se dibuja desde el centro</value>
   </data>
   <data name="Tool_Eraser" xml:space="preserve">
     <value>Borrador</value>
   </data>
   <data name="Tool_Eraser_Hint" xml:space="preserve">
-    <value>Arrastre para borrar píxeles</value>
+    <value>Arrastrar para borrar píxeles</value>
   </data>
   <data name="Tool_Eyedropper" xml:space="preserve">
     <value>Cuentagotas</value>
   </data>
   <data name="Tool_Eyedropper_Hint" xml:space="preserve">
-    <value>Haga clic para tomar el color frontal y clic derecho para el color de fondo</value>
+    <value>Hacer clic para seleccionar el color de primer plano y clic derecho para seleccionar el color de fondo</value>
   </data>
   <data name="Tool_Gradient" xml:space="preserve">
     <value>Degradado</value>
   </data>
   <data name="Tool_Gradient_Hint" xml:space="preserve">
-    <value>Arrastre para rellenar con un degradado del color frontal al de fondo</value>
+    <value>Arrastrar para rellenar con un degradado desde el color de primer plano hasta el color de fondo</value>
   </data>
   <data name="Tool_Hand" xml:space="preserve">
     <value>Mano</value>
   </data>
   <data name="Tool_Hand_Hint" xml:space="preserve">
-    <value>Arrastre para desplazar la vista. Mantenga Espacio para desplazarla con cualquier herramienta</value>
+    <value>Arrastrar para desplazar la vista. Mantener pulsada la barra espaciadora con cualquier herramienta para desplazar la vista</value>
   </data>
   <data name="Tool_Lasso" xml:space="preserve">
     <value>Lazo</value>
   </data>
   <data name="Tool_Lasso_Hint" xml:space="preserve">
-    <value>Arrastre alrededor de un área para seleccionarla</value>
+    <value>Arrastrar alrededor de un área para seleccionarla</value>
   </data>
   <data name="Tool_Line" xml:space="preserve">
     <value>Línea</value>
   </data>
   <data name="Tool_Line_Hint" xml:space="preserve">
-    <value>Arrastre para dibujar una línea. Shift ajusta a ángulos de píxel limpios</value>
+    <value>Arrastrar para dibujar una línea. Con Mayús la línea se ajusta a ángulos de píxel precisos</value>
   </data>
   <data name="Tool_MagicWand" xml:space="preserve">
     <value>Varita mágica</value>
   </data>
   <data name="Tool_MagicWand_Hint" xml:space="preserve">
-    <value>Haga clic para seleccionar un área de color similar</value>
+    <value>Hacer clic para seleccionar un área de color similar</value>
   </data>
   <data name="Tool_Move" xml:space="preserve">
     <value>Mover</value>
   </data>
   <data name="Tool_Move_Hint" xml:space="preserve">
-    <value>Arrastre para mover la selección o la celda. Arrastre los tiradores para escalar y girar; Intro para aplicar</value>
+    <value>Arrastrar para mover la selección o la celda. Arrastrar los tiradores para escalar y girar. Pulsar Enter para aplicar</value>
   </data>
   <data name="Tool_Pencil" xml:space="preserve">
     <value>Lápiz</value>
   </data>
   <data name="Tool_Pencil_Hint" xml:space="preserve">
-    <value>Dibuje con el color frontal; el clic derecho dibuja con el color de fondo. Shift+clic traza una línea desde el último punto</value>
+    <value>Dibujar con el color de primer plano. Con clic derecho se dibuja con el color de fondo. Hacer clic con Mayús para dibujar una línea desde el último punto</value>
   </data>
   <data name="Tool_PolygonLasso" xml:space="preserve">
     <value>Lazo poligonal</value>
   </data>
   <data name="Tool_PolygonLasso_Hint" xml:space="preserve">
-    <value>Haga clic para añadir esquinas; doble clic o Intro para cerrar la selección</value>
+    <value>Hacer clic para añadir esquinas. Hacer doble clic o pulsar Enter para cerrar la selección</value>
   </data>
   <data name="Tool_RectSelect" xml:space="preserve">
     <value>Marco rectangular</value>
@@ -1732,46 +1732,46 @@
     <value>Rectángulo</value>
   </data>
   <data name="Tool_Rectangle_Hint" xml:space="preserve">
-    <value>Arrastre para dibujar un rectángulo. Shift hace un cuadrado, Ctrl dibuja desde el centro</value>
+    <value>Arrastrar para dibujar un rectángulo. Con Mayús se dibuja un cuadrado y con Ctrl se dibuja desde el centro</value>
   </data>
   <data name="Tool_Select_Hint" xml:space="preserve">
-    <value>Arrastre para seleccionar. Shift añade, Alt resta, Shift+Alt interseca</value>
+    <value>Arrastrar para seleccionar. Con Mayús se añade a la selección, con Alt se sustrae y con Mayús + Alt se obtiene la intersección</value>
   </data>
   <data name="Tool_Shade" xml:space="preserve">
     <value>Sombreado</value>
   </data>
   <data name="Tool_Shade_Hint" xml:space="preserve">
-    <value>Arrastre para aclarar píxeles siguiendo la paleta; el clic derecho oscurece</value>
+    <value>Arrastrar para aclarar los píxeles a lo largo de la paleta. Con clic derecho se oscurecen</value>
   </data>
   <data name="Tool_Slice" xml:space="preserve">
-    <value>Cortar en tiras</value>
+    <value>Porción</value>
   </data>
   <data name="Tool_Slice_Hint" xml:space="preserve">
-    <value>Arrastre para marcar un área con nombre que se exporta con las hojas de sprites</value>
+    <value>Arrastrar para marcar un área con nombre que se exporta con las hojas de sprites</value>
   </data>
   <data name="Tool_Spray" xml:space="preserve">
     <value>Aerosol</value>
   </data>
   <data name="Tool_Spray_Hint" xml:space="preserve">
-    <value>Mantenga pulsado para rociar píxeles dispersos</value>
+    <value>Mantener pulsado para rociar píxeles dispersos</value>
   </data>
   <data name="Tool_Text" xml:space="preserve">
     <value>Texto</value>
   </data>
   <data name="Tool_Text_Hint" xml:space="preserve">
-    <value>Haga clic para añadir texto</value>
+    <value>Hacer clic para añadir texto</value>
   </data>
   <data name="Tool_TileStamp" xml:space="preserve">
     <value>Sello de mosaicos</value>
   </data>
   <data name="Tool_TileStamp_Hint" xml:space="preserve">
-    <value>Haga clic o arrastre para colocar el mosaico seleccionado. Mayús+clic rellena las celdas conectadas. El clic derecho borra celdas. Alt+clic toma el mosaico bajo el cursor.</value>
+    <value>Hacer clic o arrastrar para colocar el mosaico seleccionado. Hacer clic con Mayús para rellenar las celdas contiguas. Hacer clic derecho para borrar las celdas. Hacer clic con Alt para seleccionar el mosaico situado debajo del cursor.</value>
   </data>
   <data name="Tool_Zoom" xml:space="preserve">
     <value>Zoom</value>
   </data>
   <data name="Tool_Zoom_Hint" xml:space="preserve">
-    <value>Haga clic para acercar; clic derecho o Alt+clic para alejar</value>
+    <value>Hacer clic para ampliar. Hacer clic derecho o hacer clic con Alt para reducir</value>
   </data>
   <data name="Toolbar_BackgroundColor" xml:space="preserve">
     <value>Color de fondo</value>
@@ -1786,10 +1786,10 @@
     <value>Expandir a dos columnas</value>
   </data>
   <data name="Toolbar_ForegroundColor" xml:space="preserve">
-    <value>Color frontal</value>
+    <value>Color de primer plano</value>
   </data>
   <data name="Toolbar_SwitchColors" xml:space="preserve">
-    <value>Intercambiar colores frontal y de fondo</value>
+    <value>Intercambiar colores de primer plano y de fondo</value>
   </data>
   <data name="Window_Name" xml:space="preserve">
     <value>Editor de píxeles</value>

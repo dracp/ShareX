@@ -83,7 +83,7 @@
     <value>El encabezado del mapa de bits del cursor no es compatible.</value>
   </data>
   <data name="MessageBox_Abort" xml:space="preserve">
-    <value>Anular</value>
+    <value>Interrumpir</value>
   </data>
   <data name="MessageBox_Cancel" xml:space="preserve">
     <value>Cancelar</value>
@@ -98,7 +98,7 @@
     <value>No</value>
   </data>
   <data name="MessageBox_OK" xml:space="preserve">
-    <value>OK</value>
+    <value>Aceptar</value>
   </data>
   <data name="MessageBox_Retry" xml:space="preserve">
     <value>Reintentar</value>
@@ -108,9 +108,6 @@
   </data>
   <data name="MessageBox_Yes" xml:space="preserve">
     <value>Sí</value>
-  </data>
-  <data name="ScreenColorPicker_Unavailable" xml:space="preserve">
-    <value>La selección de un color de la pantalla no está disponible en este escritorio.</value>
   </data>
   <data name="SettingsNavigation_Search_settings" xml:space="preserve">
     <value>Buscar en la configuración</value>

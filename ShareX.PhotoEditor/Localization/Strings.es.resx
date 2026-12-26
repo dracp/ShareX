@@ -52,7 +52,7 @@
     <value>Contraste:</value>
   </data>
   <data name="AdjustmentEditor_CurvesHint" xml:space="preserve">
-    <value>Haga clic para añadir puntos, arrastre para ajustar y arrastre un punto fuera del gráfico para eliminarlo.</value>
+    <value>Hacer clic para añadir puntos, arrastrar para ajustar y arrastrar un punto fuera del gráfico para eliminarlo.</value>
   </data>
   <data name="AdjustmentEditor_CyanColon" xml:space="preserve">
     <value>Cian:</value>
@@ -82,7 +82,7 @@
     <value>Gamma:</value>
   </data>
   <data name="AdjustmentEditor_GammaCorrectionColon" xml:space="preserve">
-    <value>Corrección de gamma:</value>
+    <value>Corrección gamma:</value>
   </data>
   <data name="AdjustmentEditor_Green" xml:space="preserve">
     <value>Verde</value>
@@ -97,7 +97,7 @@
     <value>Verdes:</value>
   </data>
   <data name="AdjustmentEditor_Highlights" xml:space="preserve">
-    <value>Iluminaciones</value>
+    <value>Resaltados</value>
   </data>
   <data name="AdjustmentEditor_HueColon" xml:space="preserve">
     <value>Tono:</value>
@@ -166,7 +166,7 @@
     <value>Rojos:</value>
   </data>
   <data name="AdjustmentEditor_ResetChannel" xml:space="preserve">
-    <value>Restaurar canal</value>
+    <value>Restablecer canal</value>
   </data>
   <data name="AdjustmentEditor_Reverse" xml:space="preserve">
     <value>Invertir</value>
@@ -193,7 +193,7 @@
     <value>Usar versión anterior</value>
   </data>
   <data name="AdjustmentEditor_VibranceColon" xml:space="preserve">
-    <value>Intensidad:</value>
+    <value>Vivacidad:</value>
   </data>
   <data name="AdjustmentEditor_Whites" xml:space="preserve">
     <value>Blancos</value>
@@ -265,7 +265,7 @@
     <value>Posterizar</value>
   </data>
   <data name="Adjustments_ReplaceColor" xml:space="preserve">
-    <value>Reemplazar color</value>
+    <value>Sustituir color</value>
   </data>
   <data name="Adjustments_SelectiveColor" xml:space="preserve">
     <value>Corrección selectiva</value>
@@ -274,7 +274,7 @@
     <value>Umbral</value>
   </data>
   <data name="Adjustments_Vibrance" xml:space="preserve">
-    <value>Intensidad</value>
+    <value>Vivacidad</value>
   </data>
   <data name="AnnotationTools_AuthorColon" xml:space="preserve">
     <value>Autor:</value>
@@ -283,19 +283,19 @@
     <value>Autor: {0}</value>
   </data>
   <data name="AnnotationTools_ClearAll" xml:space="preserve">
-    <value>Borrar todo</value>
+    <value>Limpiar todo</value>
   </data>
   <data name="AnnotationTools_ClearCount" xml:space="preserve">
-    <value>Borrar recuento</value>
+    <value>Limpiar recuento</value>
   </data>
   <data name="AnnotationTools_ClearNotes" xml:space="preserve">
-    <value>Borrar notas</value>
+    <value>Limpiar notas</value>
   </data>
   <data name="AnnotationTools_CountGroupNumber" xml:space="preserve">
     <value>Grupo de recuento {0}</value>
   </data>
   <data name="AnnotationTools_CountHint" xml:space="preserve">
-    <value>Haga clic para colocar marcadores de recuento numerados. Arrastre para mover, Alt+clic para quitar.</value>
+    <value>Hacer clic para colocar marcadores de recuento numerados. Arrastrar para moverlos o hacer clic con Alt para quitarlos.</value>
   </data>
   <data name="AnnotationTools_CountLabel" xml:space="preserve">
     <value>Recuento: {0}</value>
@@ -325,13 +325,13 @@
     <value>Tamaño de marcador:</value>
   </data>
   <data name="AnnotationTools_MoveCount" xml:space="preserve">
-    <value>Mover recuento</value>
+    <value>Número de movimientos</value>
   </data>
   <data name="AnnotationTools_MoveNote" xml:space="preserve">
     <value>Mover nota</value>
   </data>
   <data name="AnnotationTools_NewCountGroupTip" xml:space="preserve">
-    <value>Crear un grupo de recuento nuevo</value>
+    <value>Crear un nuevo grupo de recuento</value>
   </data>
   <data name="AnnotationTools_Note" xml:space="preserve">
     <value>Nota</value>
@@ -340,13 +340,13 @@
     <value>Color de la nota</value>
   </data>
   <data name="AnnotationTools_NoteHint" xml:space="preserve">
-    <value>Haga clic para añadir una nota. Haga clic en una nota para editarla, arrástrela para moverla, Alt+clic para eliminarla.</value>
+    <value>Hacer clic para añadir una nota. Hacer clic en una nota para editarla, arrastrarla para moverla y hacer clic con Alt para eliminarla.</value>
   </data>
   <data name="AnnotationTools_NoteTool" xml:space="preserve">
     <value>Herramienta Nota</value>
   </data>
   <data name="ArtboardTool_AddNewArtboard" xml:space="preserve">
-    <value>Añadir mesa de trabajo</value>
+    <value>Añadir nueva mesa de trabajo</value>
   </data>
   <data name="ArtboardTool_ArtboardNumber" xml:space="preserve">
     <value>Mesa de trabajo {0}</value>
@@ -355,10 +355,10 @@
     <value>Fondo de la mesa de trabajo</value>
   </data>
   <data name="ArtboardTool_Hint" xml:space="preserve">
-    <value>Arrastre en un lienzo vacío para crear una mesa de trabajo. Arrastre el título de una mesa de trabajo para moverla con su contenido.</value>
+    <value>Arrastrar en un lienzo vacío para crear una mesa de trabajo. Arrastrar el título de una mesa de trabajo para moverla con su contenido.</value>
   </data>
   <data name="ArtboardTool_MoveArtboard" xml:space="preserve">
-    <value>Mover mesa de trabajo</value>
+    <value>Mover la mesa de trabajo</value>
   </data>
   <data name="ArtboardTool_Name" xml:space="preserve">
     <value>Herramienta Mesa de trabajo</value>
@@ -388,7 +388,7 @@
     <value>Varita mágica</value>
   </data>
   <data name="AutoSelectionTools_MagicWandHint" xml:space="preserve">
-    <value>Haga clic para seleccionar colores similares. Mayús añade, Alt resta.</value>
+    <value>Hacer clic para seleccionar colores similares. Con Mayús se añade a la selección y con Alt se sustrae.</value>
   </data>
   <data name="AutoSelectionTools_MagicWandTool" xml:space="preserve">
     <value>Herramienta Varita mágica</value>
@@ -397,7 +397,7 @@
     <value>Selección de objetos</value>
   </data>
   <data name="AutoSelectionTools_ObjectSelectionHint" xml:space="preserve">
-    <value>Trace un rectángulo o lazo alrededor de un objeto para seleccionarlo.</value>
+    <value>Arrastrar un rectángulo o un lazo alrededor de un objeto para seleccionarlo.</value>
   </data>
   <data name="AutoSelectionTools_ObjectSelectionTool" xml:space="preserve">
     <value>Herramienta Selección de objetos</value>
@@ -406,7 +406,7 @@
     <value>Selección rápida</value>
   </data>
   <data name="AutoSelectionTools_QuickSelectionHint" xml:space="preserve">
-    <value>Pinte sobre una zona para seleccionarla; la selección crece hasta encontrar los bordes. Alt resta.</value>
+    <value>Pintar sobre una zona para seleccionarla; la selección crece hasta encontrar los bordes. Con Alt se sustrae.</value>
   </data>
   <data name="AutoSelectionTools_QuickSelectionTool" xml:space="preserve">
     <value>Herramienta Selección rápida</value>
@@ -418,7 +418,7 @@
     <value>Pincel de selección</value>
   </data>
   <data name="AutoSelectionTools_SelectionBrushHint" xml:space="preserve">
-    <value>Pinte para añadir a la selección. Alt (o el modo Restar) quita de ella.</value>
+    <value>Pintar para añadir a la selección. Con Alt (o con el modo Restar) se quitan elementos de la selección.</value>
   </data>
   <data name="AutoSelectionTools_SelectionBrushTool" xml:space="preserve">
     <value>Herramienta Pincel de selección</value>
@@ -496,7 +496,7 @@
     <value>Pasar a través</value>
   </data>
   <data name="BlendModes_PinLight" xml:space="preserve">
-    <value>Luz focal</value>
+    <value>'Pin Light'</value>
   </data>
   <data name="BlendModes_Saturation" xml:space="preserve">
     <value>Saturación</value>
@@ -508,22 +508,22 @@
     <value>Luz suave</value>
   </data>
   <data name="BlendModes_Subtract" xml:space="preserve">
-    <value>Restar</value>
+    <value>Sustraer</value>
   </data>
   <data name="BlendModes_VividLight" xml:space="preserve">
     <value>Luz intensa</value>
   </data>
   <data name="BrushToolBase_AirbrushTip" xml:space="preserve">
-    <value>Activar efectos de acumulación de estilo aerógrafo</value>
+    <value>Activar efectos de acumulación al estilo del aerógrafo</value>
   </data>
   <data name="BrushToolBase_CannotPaintOnMask" xml:space="preserve">
-    <value>«{0}» no puede pintar en una máscara de capa.</value>
+    <value>{0} no puede pintar en una máscara de capa.</value>
   </data>
   <data name="BrushToolBase_FlowTip" xml:space="preserve">
     <value>Pintura aplicada por toque</value>
   </data>
   <data name="BrushToolBase_OpacityTip" xml:space="preserve">
-    <value>Cobertura máxima de pintura por trazo (teclas 0-9)</value>
+    <value>Cobertura máxima de pintura por pincelada (teclas 0-9)</value>
   </data>
   <data name="BrushToolBase_PressureSize" xml:space="preserve">
     <value>Tamaño por presión</value>
@@ -535,10 +535,10 @@
     <value>Pincel de ajuste</value>
   </data>
   <data name="BrushTools_AdjustmentBrushHint" xml:space="preserve">
-    <value>Pinte un ajuste local. Cada trazo edita la máscara de una capa de ajuste. Alt borra el ajuste.</value>
+    <value>Pintar ajustes locales. Cada pincelada modifica la máscara de una capa de ajuste. Con Alt se borra el ajuste.</value>
   </data>
   <data name="BrushTools_AdjustmentBrushLayerName" xml:space="preserve">
-    <value>Pincel de {0}</value>
+    <value>Pincel {0}</value>
   </data>
   <data name="BrushTools_AdjustmentBrushTool" xml:space="preserve">
     <value>Herramienta Pincel de ajuste</value>
@@ -553,40 +553,40 @@
     <value>Borrado automático</value>
   </data>
   <data name="BrushTools_BrushHint" xml:space="preserve">
-    <value>Pinte con el color frontal. Mayús+clic traza una línea recta. [ ] cambian el tamaño.</value>
+    <value>Pintar con el color de primer plano. Hacer clic con Mayús para dibujar una línea recta. Pulsar [ o ] para cambiar el tamaño del pincel.</value>
   </data>
   <data name="BrushTools_BrushTool" xml:space="preserve">
     <value>Herramienta Pincel</value>
   </data>
   <data name="BrushTools_CleanAfterStroke" xml:space="preserve">
-    <value>Limpiar tras cada trazo</value>
+    <value>Limpiar tras cada pincelada</value>
   </data>
   <data name="BrushTools_ColorReplacementHint" xml:space="preserve">
-    <value>Sustituye los colores similares al color muestreado por el color frontal.</value>
+    <value>Sustituir los colores similares al color muestreado con el color de primer plano.</value>
   </data>
   <data name="BrushTools_ColorReplacementTool" xml:space="preserve">
-    <value>Herramienta Sustitución de color</value>
+    <value>Herramienta Sustitución de colores</value>
   </data>
   <data name="BrushTools_LoadColon" xml:space="preserve">
     <value>Carga:</value>
   </data>
   <data name="BrushTools_LoadColorTip" xml:space="preserve">
-    <value>Cargar color (frontal)</value>
+    <value>Cargar color (de primer plano)</value>
   </data>
   <data name="BrushTools_MixColon" xml:space="preserve">
     <value>Mezcla:</value>
   </data>
   <data name="BrushTools_MixerBrushHint" xml:space="preserve">
-    <value>Mezcla la pintura cargada con los colores del lienzo como pintura real.</value>
+    <value>Mezcla la pintura cargada con los colores del lienzo como si fuera pintura real.</value>
   </data>
   <data name="BrushTools_MixerBrushTool" xml:space="preserve">
     <value>Herramienta Pincel mezclador</value>
   </data>
   <data name="BrushTools_NewLayerPerStroke" xml:space="preserve">
-    <value>Capa nueva por trazo</value>
+    <value>Nueva capa por pincelada</value>
   </data>
   <data name="BrushTools_PencilHint" xml:space="preserve">
-    <value>Pinte líneas duras y sin suavizado con el color frontal.</value>
+    <value>Pintar líneas duras y sin suavizado con el color de de primer plano.</value>
   </data>
   <data name="BrushTools_PencilTool" xml:space="preserve">
     <value>Herramienta Lápiz</value>
@@ -604,7 +604,7 @@
     <value>Dureza</value>
   </data>
   <data name="BrushesPanel_NewBrushPresetEllipsis" xml:space="preserve">
-    <value>Nuevo valor de pincel...</value>
+    <value>Nuevo preajuste de pincel...</value>
   </data>
   <data name="BrushesPanel_PressureFlow" xml:space="preserve">
     <value>La presión de la pluma controla el flujo</value>
@@ -619,10 +619,10 @@
     <value>Dispersión</value>
   </data>
   <data name="BrushesPanel_SelectPaintingTool" xml:space="preserve">
-    <value>Seleccione una herramienta de pintura para editar su pincel.</value>
+    <value>Seleccionar una herramienta de pintura para editar pincel.</value>
   </data>
   <data name="BrushesPanel_Size" xml:space="preserve">
-    <value>Tamaño:</value>
+    <value>Tamaño</value>
   </data>
   <data name="BrushesPanel_SizeJitter" xml:space="preserve">
     <value>Variación de tamaño</value>
@@ -634,7 +634,7 @@
     <value>Punta cuadrada</value>
   </data>
   <data name="CanvasSizeDialog_AnchorColon" xml:space="preserve">
-    <value>Ancla:</value>
+    <value>Anclaje:</value>
   </data>
   <data name="CanvasSizeDialog_CurrentSize" xml:space="preserve">
     <value>Tamaño actual: {0} × {1} px</value>
@@ -643,7 +643,7 @@
     <value>Color de la extensión del lienzo:</value>
   </data>
   <data name="CanvasSizeDialog_Foreground" xml:space="preserve">
-    <value>Frontal</value>
+    <value>Primer plano</value>
   </data>
   <data name="CanvasSizeDialog_Gray" xml:space="preserve">
     <value>Gris</value>
@@ -655,7 +655,7 @@
     <value>La edición se canceló porque el documento cambió.</value>
   </data>
   <data name="CanvasView_EmptyHint" xml:space="preserve">
-    <value>Abra o cree un documento para empezar a editar (Ctrl+O / Ctrl+N), o suelte una imagen aquí.</value>
+    <value>Abrir o crear un documento para empezar a editar (Ctrl+O / Ctrl+N), o soltar una imagen aquí.</value>
   </data>
   <data name="ChannelsPanel_ChannelOptions" xml:space="preserve">
     <value>Opciones de canal</value>
@@ -712,19 +712,19 @@
     <value>Color de fondo</value>
   </data>
   <data name="ColorPanel_BackgroundTip" xml:space="preserve">
-    <value>Color de fondo. Haga doble clic para abrir el selector de color.</value>
+    <value>Color de fondo. Doble clic abre el selector de color.</value>
   </data>
   <data name="ColorPanel_ForegroundColor" xml:space="preserve">
-    <value>Color frontal</value>
+    <value>Color de primer plano</value>
   </data>
   <data name="ColorPanel_ForegroundTip" xml:space="preserve">
-    <value>Color frontal. Haga doble clic para abrir el selector de color.</value>
+    <value>Color de primer plano. Hacer doble clic para abrir el selector de color.</value>
   </data>
   <data name="ColorPickerDialog_AddToSwatches" xml:space="preserve">
-    <value>Añadir a muestras</value>
+    <value>Añadir a la paleta</value>
   </data>
   <data name="ColorPickerDialog_NotWebColorTip" xml:space="preserve">
-    <value>No es un color web. Haga clic en la muestra para usar el más cercano.</value>
+    <value>No es un color web. Hacer clic en la muestra para usar el más cercano.</value>
   </data>
   <data name="ColorPickerDialog_OnlyWebColors" xml:space="preserve">
     <value>Solo colores web</value>
@@ -733,7 +733,7 @@
     <value>Restablecer</value>
   </data>
   <data name="ColorPickerDialog_RestoreCurrentTip" xml:space="preserve">
-    <value>Haga clic para restaurar el color actual</value>
+    <value>Hacer clic para restaurar el color actual</value>
   </data>
   <data name="ColorPickerDialog_Title" xml:space="preserve">
     <value>Selector de color</value>
@@ -742,13 +742,13 @@
     <value>Selector de color ({0})</value>
   </data>
   <data name="CropTools_CropHint" xml:space="preserve">
-    <value>Arrastre para definir el área de recorte; arrastre fuera de ella para girarla. Intro confirma, Esc cancela.</value>
+    <value>Arrastrar para definir el área de recorte. Arrastrar fuera de ella para girarla. Pulsar Enter para confirmar o Esc para cancelar.</value>
   </data>
   <data name="CropTools_CropInfo" xml:space="preserve">
     <value>An: {0:0} px  Al: {1:0} px  Ángulo: {2:0.0}°</value>
   </data>
   <data name="CropTools_CropTool" xml:space="preserve">
-    <value>Herramienta Recortar</value>
+    <value>Herramienta Recorte</value>
   </data>
   <data name="CropTools_DeleteCroppedPixels" xml:space="preserve">
     <value>Eliminar píxeles recortados</value>
@@ -760,13 +760,13 @@
     <value>Proporción original</value>
   </data>
   <data name="CropTools_PerspectiveCrop" xml:space="preserve">
-    <value>Recorte con perspectiva</value>
+    <value>Recorte en perspectiva</value>
   </data>
   <data name="CropTools_PerspectiveCropHint" xml:space="preserve">
-    <value>Trace un cuadro de recorte y arrastre sus esquinas para ajustarlas a la perspectiva de un objeto. Intro recorta y endereza.</value>
+    <value>Arrastrar para crear un cuadro de recorte y luego arrastrar sus esquinas para que se adapten a la perspectiva del objeto. Pulsar Enter para recortar y enderezar.</value>
   </data>
   <data name="CropTools_PerspectiveCropTool" xml:space="preserve">
-    <value>Herramienta Recorte con perspectiva</value>
+    <value>Herramienta Recorte en perspectiva</value>
   </data>
   <data name="CropTools_Ratio" xml:space="preserve">
     <value>Proporción</value>
@@ -796,7 +796,7 @@
     <value>No</value>
   </data>
   <data name="DialogBuilder_OK" xml:space="preserve">
-    <value>OK</value>
+    <value>Aceptar</value>
   </data>
   <data name="DialogBuilder_Yes" xml:space="preserve">
     <value>Sí</value>
@@ -838,22 +838,22 @@
     <value>cambiar el tamaño de la imagen</value>
   </data>
   <data name="EditorCommands_ActionRevealAll" xml:space="preserve">
-    <value>mostrar todo</value>
+    <value>revelar todo</value>
   </data>
   <data name="EditorCommands_ActionRotateCanvas" xml:space="preserve">
     <value>girar el lienzo</value>
   </data>
   <data name="EditorCommands_ActionRunFilter" xml:space="preserve">
-    <value>aplicar el filtro</value>
+    <value>ejecutar el filtro</value>
   </data>
   <data name="EditorCommands_ActionStroke" xml:space="preserve">
     <value>contornear</value>
   </data>
   <data name="EditorCommands_ActionStrokePath" xml:space="preserve">
-    <value>contornear el trazado</value>
+    <value>trazar el trazado</value>
   </data>
   <data name="EditorCommands_ActionTrimImage" xml:space="preserve">
-    <value>cortar la imagen</value>
+    <value>recortar la imagen</value>
   </data>
   <data name="EditorCommands_AddLayerMask" xml:space="preserve">
     <value>Añadir máscara de capa</value>
@@ -940,7 +940,7 @@
     <value>Color del píxel inferior derecho</value>
   </data>
   <data name="EditorCommands_BringForward" xml:space="preserve">
-    <value>Hacia delante</value>
+    <value>Traer delante</value>
   </data>
   <data name="EditorCommands_BringToFront" xml:space="preserve">
     <value>Traer al frente</value>
@@ -1009,7 +1009,7 @@
     <value>Portapapeles</value>
   </data>
   <data name="EditorCommands_ClipboardHasNoImage" xml:space="preserve">
-    <value>El portapapeles no contiene una imagen.</value>
+    <value>No hay ninguna imagen en el portapapeles.</value>
   </data>
   <data name="EditorCommands_Clockwise" xml:space="preserve">
     <value>En sentido horario</value>
@@ -1036,7 +1036,7 @@
     <value>Gama de colores...</value>
   </data>
   <data name="EditorCommands_ColorRangeTip" xml:space="preserve">
-    <value>Consejo: tome primero una muestra de color con el cuentagotas; se usa como color frontal.</value>
+    <value>Consejo: tomar primero una muestra de color con el cuentagotas; se usa como color de primer plano.</value>
   </data>
   <data name="EditorCommands_ColumnsColon" xml:space="preserve">
     <value>Columnas:</value>
@@ -1075,7 +1075,7 @@
     <value>Copiar estilo de capa</value>
   </data>
   <data name="EditorCommands_CopyMerged" xml:space="preserve">
-    <value>Copiar combinado</value>
+    <value>Copiar fusionado</value>
   </data>
   <data name="EditorCommands_CouldNotActionReason" xml:space="preserve">
     <value>No se pudo {0}: {1}</value>
@@ -1102,7 +1102,7 @@
     <value>No se pudo guardar "{0}": {1}</value>
   </data>
   <data name="EditorCommands_CouldNotSaveSlices" xml:space="preserve">
-    <value>No se pudieron guardar los sectores: {0}</value>
+    <value>No se pudieron guardar las porciones: {0}</value>
   </data>
   <data name="EditorCommands_Count" xml:space="preserve">
     <value>Recuento</value>
@@ -1129,10 +1129,10 @@
     <value>Reducir tamaño de fuente</value>
   </data>
   <data name="EditorCommands_DefaultColors" xml:space="preserve">
-    <value>Colores frontal y de fondo por defecto</value>
+    <value>Colores de primer plano y de fondo por defecto</value>
   </data>
   <data name="EditorCommands_DefineBrushPresetEllipsis" xml:space="preserve">
-    <value>Definir valor de pincel...</value>
+    <value>Definir preajuste del pincel...</value>
   </data>
   <data name="EditorCommands_DefineCustomShapeEllipsis" xml:space="preserve">
     <value>Definir forma personalizada...</value>
@@ -1276,10 +1276,10 @@
     <value>Rellenar con color de fondo</value>
   </data>
   <data name="EditorCommands_FillWithForeground" xml:space="preserve">
-    <value>Rellenar con color frontal</value>
+    <value>Rellenar con color de primer plano</value>
   </data>
   <data name="EditorCommands_FitOnScreen" xml:space="preserve">
-    <value>Encajar en pantalla</value>
+    <value>Ajustar a la pantalla</value>
   </data>
   <data name="EditorCommands_Flatten" xml:space="preserve">
     <value>Acoplar</value>
@@ -1300,13 +1300,13 @@
     <value>Voltear vertical</value>
   </data>
   <data name="EditorCommands_FormatDoesNotSupportLayers" xml:space="preserve">
-    <value>"{0}" no admite capas. ¿Desea guardar una copia acoplada en este formato o guardarla como proyecto de ShareX Photo Editor para conservar las capas?</value>
+    <value>"{0}" no admite capas. ¿Guardar una copia sin capas en este formato o guardar el archivo como un proyecto del Editor de fotos de ShareX para conservar las capas?</value>
   </data>
   <data name="EditorCommands_FreeTransform" xml:space="preserve">
     <value>Transformación libre</value>
   </data>
   <data name="EditorCommands_FromTransparency" xml:space="preserve">
-    <value>A partir de transparencia</value>
+    <value>De transparencia</value>
   </data>
   <data name="EditorCommands_FuzzinessColon" xml:space="preserve">
     <value>Tolerancia:</value>
@@ -1345,7 +1345,7 @@
     <value>Medianil (px):</value>
   </data>
   <data name="EditorCommands_HeightPercentColon" xml:space="preserve">
-    <value>Alto (%):</value>
+    <value>Altura (%):</value>
   </data>
   <data name="EditorCommands_HideAll" xml:space="preserve">
     <value>Ocultar todo</value>
@@ -1393,7 +1393,7 @@
     <value>Invertir</value>
   </data>
   <data name="EditorCommands_KeyboardShortcutsEllipsis" xml:space="preserve">
-    <value>Métodos abreviados de teclado...</value>
+    <value>Atajos de teclado...</value>
   </data>
   <data name="EditorCommands_LastFilter" xml:space="preserve">
     <value>Último filtro</value>
@@ -1417,10 +1417,10 @@
     <value>Estilo de capa...</value>
   </data>
   <data name="EditorCommands_LayerViaCopy" xml:space="preserve">
-    <value>Capa vía copiar</value>
+    <value>Capa mediante copiar</value>
   </data>
   <data name="EditorCommands_LayerViaCut" xml:space="preserve">
-    <value>Capa vía cortar</value>
+    <value>Capa mediante cortar</value>
   </data>
   <data name="EditorCommands_Layers" xml:space="preserve">
     <value>Capas</value>
@@ -1438,7 +1438,7 @@
     <value>Vincular capas</value>
   </data>
   <data name="EditorCommands_LinkUnlinkLayers" xml:space="preserve">
-    <value>Vincular/desvincular capas</value>
+    <value>Vincular/Desvincular capas</value>
   </data>
   <data name="EditorCommands_LoadSelection" xml:space="preserve">
     <value>Cargar selección</value>
@@ -1459,13 +1459,13 @@
     <value>Bloquear capa</value>
   </data>
   <data name="EditorCommands_MakeSelection" xml:space="preserve">
-    <value>Hacer selección</value>
+    <value>Crear selección</value>
   </data>
   <data name="EditorCommands_MakeSelectionFirst" xml:space="preserve">
-    <value>Haga primero una selección.</value>
+    <value>Realizar primero una selección.</value>
   </data>
   <data name="EditorCommands_MakeWorkPath" xml:space="preserve">
-    <value>Hacer trazado de trabajo</value>
+    <value>Crear trazado de trabajo</value>
   </data>
   <data name="EditorCommands_MarginPxColon" xml:space="preserve">
     <value>Margen (px):</value>
@@ -1495,7 +1495,7 @@
     <value>_Vista</value>
   </data>
   <data name="EditorCommands_MenuWindow" xml:space="preserve">
-    <value>Ve_ntana</value>
+    <value>_Ventana</value>
   </data>
   <data name="EditorCommands_MergeDown" xml:space="preserve">
     <value>Combinar hacia abajo</value>
@@ -1576,7 +1576,7 @@
     <value>Nuevo diseño de guías...</value>
   </data>
   <data name="EditorCommands_NewGuidesFromShape" xml:space="preserve">
-    <value>Nuevas guías a partir de forma</value>
+    <value>Nuevas guías a partir de la forma</value>
   </data>
   <data name="EditorCommands_NewLayer" xml:space="preserve">
     <value>Nueva capa</value>
@@ -1594,7 +1594,7 @@
     <value>Documento siguiente</value>
   </data>
   <data name="EditorCommands_NoPathForSelection" xml:space="preserve">
-    <value>No hay ningún trazado para cargar como selección.</value>
+    <value>No hay ninguna trazado para cargar como selección.</value>
   </data>
   <data name="EditorCommands_NoSavedSelections" xml:space="preserve">
     <value>No hay selecciones guardadas (canales alfa).</value>
@@ -1687,10 +1687,10 @@
     <value>Cuadrícula de píxeles</value>
   </data>
   <data name="EditorCommands_PlaceEmbedded" xml:space="preserve">
-    <value>Colocar incrustado</value>
+    <value>Incrustar imagen</value>
   </data>
   <data name="EditorCommands_PlaceEmbeddedEllipsis" xml:space="preserve">
-    <value>Colocar incrustado...</value>
+    <value>Incrustar imagen...</value>
   </data>
   <data name="EditorCommands_PlaceImageIntoFrame" xml:space="preserve">
     <value>Colocar imagen en el marco</value>
@@ -1765,16 +1765,16 @@
     <value>Volver a seleccionar</value>
   </data>
   <data name="EditorCommands_ResetEssentials" xml:space="preserve">
-    <value>Restaurar Aspectos esenciales</value>
+    <value>Restablecer aspectos esenciales</value>
   </data>
   <data name="EditorCommands_ResetViewRotation" xml:space="preserve">
-    <value>Restaurar rotación de vista</value>
+    <value>Restablecer rotación de vista</value>
   </data>
   <data name="EditorCommands_RevealAll" xml:space="preserve">
-    <value>Mostrar todo</value>
+    <value>Revelar todo</value>
   </data>
   <data name="EditorCommands_RevealSelection" xml:space="preserve">
-    <value>Mostrar selección</value>
+    <value>Revelar selección</value>
   </data>
   <data name="EditorCommands_Revert" xml:space="preserve">
     <value>Revertir</value>
@@ -1816,7 +1816,7 @@
     <value>Pincel muestreado {0}</value>
   </data>
   <data name="EditorCommands_SampledColorsForeground" xml:space="preserve">
-    <value>Colores muestreados (frontal)</value>
+    <value>Colores muestreados (de primer plano)</value>
   </data>
   <data name="EditorCommands_Save" xml:space="preserve">
     <value>Guardar</value>
@@ -1843,10 +1843,10 @@
     <value>Guardar selección...</value>
   </data>
   <data name="EditorCommands_SaveSlices" xml:space="preserve">
-    <value>Guardar sectores</value>
+    <value>Guardar porciones</value>
   </data>
   <data name="EditorCommands_SaveSlicesEllipsis" xml:space="preserve">
-    <value>Guardar sectores...</value>
+    <value>Guardar porciones...</value>
   </data>
   <data name="EditorCommands_SaveWorkspace" xml:space="preserve">
     <value>Guardar espacio de trabajo</value>
@@ -1858,7 +1858,7 @@
     <value>Guardado {0}</value>
   </data>
   <data name="EditorCommands_SavedSlicesTo" xml:space="preserve">
-    <value>Se guardaron {0} sectores en {1}</value>
+    <value>Se guardaron {0} porciones en {1}</value>
   </data>
   <data name="EditorCommands_Scale" xml:space="preserve">
     <value>Escalar</value>
@@ -1879,16 +1879,16 @@
     <value>Seleccionar:</value>
   </data>
   <data name="EditorCommands_SelectFrameLayerFirst" xml:space="preserve">
-    <value>Seleccione primero una capa de marco (dibuje una con la herramienta Marco).</value>
+    <value>Seleccionar primero una capa de marco (dibujar una con la herramienta Marco).</value>
   </data>
   <data name="EditorCommands_SelectLayersToLink" xml:space="preserve">
-    <value>Seleccione dos o más capas (Ctrl+clic en el panel Capas) para vincularlas.</value>
+    <value>Seleccionar dos o más capas (Ctrl+clic en el panel Capas) para vincularlas.</value>
   </data>
   <data name="EditorCommands_SelectNextLayer" xml:space="preserve">
     <value>Seleccionar capa siguiente</value>
   </data>
   <data name="EditorCommands_SelectPatternTileFirst" xml:space="preserve">
-    <value>Haga primero una selección rectangular del mosaico del motivo.</value>
+    <value>Realizar primero una selección rectangular del mosaico del patrón.</value>
   </data>
   <data name="EditorCommands_SelectPreviousLayer" xml:space="preserve">
     <value>Seleccionar capa anterior</value>
@@ -1903,13 +1903,13 @@
     <value>Bordes de selección</value>
   </data>
   <data name="EditorCommands_SendBackward" xml:space="preserve">
-    <value>Hacia atrás</value>
+    <value>Enviar atrás</value>
   </data>
   <data name="EditorCommands_SendToBack" xml:space="preserve">
     <value>Enviar detrás</value>
   </data>
   <data name="EditorCommands_SendToShareX" xml:space="preserve">
-    <value>Enviar a ShareX (tareas después de la captura)</value>
+    <value>Enviar a ShareX (Tareas después de la captura)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>Establecer tamaño de fuente</value>
@@ -1942,7 +1942,7 @@
     <value>Tonos de piel</value>
   </data>
   <data name="EditorCommands_Slices" xml:space="preserve">
-    <value>Sectores</value>
+    <value>Porciones</value>
   </data>
   <data name="EditorCommands_SmartFilterHistory" xml:space="preserve">
     <value>{0} (filtro inteligente)</value>
@@ -1984,16 +1984,16 @@
     <value>Enderezar capa</value>
   </data>
   <data name="EditorCommands_Stroke" xml:space="preserve">
-    <value>Contornear</value>
+    <value>Trazo</value>
   </data>
   <data name="EditorCommands_StrokeColor" xml:space="preserve">
-    <value>Color del contorno</value>
+    <value>Color del trazo</value>
   </data>
   <data name="EditorCommands_StrokeEllipsis" xml:space="preserve">
-    <value>Contornear...</value>
+    <value>Trazo...</value>
   </data>
   <data name="EditorCommands_StrokePath" xml:space="preserve">
-    <value>Contornear trazado</value>
+    <value>Trazar trazado</value>
   </data>
   <data name="EditorCommands_Subject" xml:space="preserve">
     <value>Sujeto</value>
@@ -2002,7 +2002,7 @@
     <value>Muestras</value>
   </data>
   <data name="EditorCommands_SwitchColors" xml:space="preserve">
-    <value>Intercambiar colores frontal y de fondo</value>
+    <value>Intercambiar colores de primer plano y de fondo</value>
   </data>
   <data name="EditorCommands_ToolbarEllipsis" xml:space="preserve">
     <value>Barra de herramientas...</value>
@@ -2029,10 +2029,7 @@
     <value>Píxeles transparentes</value>
   </data>
   <data name="EditorCommands_Trim" xml:space="preserve">
-    <value>Cortar</value>
-  </data>
-  <data name="EditorCommands_TrimEllipsis" xml:space="preserve">
-    <value>Cortar...</value>
+    <value>Ajustar tramo</value>
   </data>
   <data name="EditorCommands_TwoColumnToolbar" xml:space="preserve">
     <value>Barra de herramientas de dos columnas</value>
@@ -2047,7 +2044,7 @@
     <value>Desvincular capas</value>
   </data>
   <data name="EditorCommands_UploadWithShareX" xml:space="preserve">
-    <value>Subir with ShareX</value>
+    <value>Subir con ShareX</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>Vertical</value>
@@ -2071,7 +2068,7 @@
     <value>Espacio de trabajo guardado.</value>
   </data>
   <data name="EditorCommands_ZoomIn" xml:space="preserve">
-    <value>Aumentar</value>
+    <value>Ampliar</value>
   </data>
   <data name="EditorCommands_ZoomOut" xml:space="preserve">
     <value>Reducir</value>
@@ -2185,13 +2182,13 @@
     <value>Excluir formas superpuestas</value>
   </data>
   <data name="Enum_PathCombine_Intersect" xml:space="preserve">
-    <value>Formar intersección de áreas de forma</value>
+    <value>Intersección de áreas de formas</value>
   </data>
   <data name="Enum_PathCombine_NewLayer" xml:space="preserve">
     <value>Nueva capa</value>
   </data>
   <data name="Enum_PathCombine_Subtract" xml:space="preserve">
-    <value>Restar forma frontal</value>
+    <value>Sustraer forma frontal</value>
   </data>
   <data name="Enum_PathToolMode_Path" xml:space="preserve">
     <value>Trazado</value>
@@ -2212,13 +2209,13 @@
     <value>Saturación</value>
   </data>
   <data name="Enum_ResampleMethod_Bicubic" xml:space="preserve">
-    <value>Bicúbica</value>
+    <value>Bicúbico</value>
   </data>
   <data name="Enum_ResampleMethod_BicubicSharper" xml:space="preserve">
-    <value>Bicúbica más enfocada</value>
+    <value>Bicúbico más enfocado</value>
   </data>
   <data name="Enum_ResampleMethod_BicubicSmoother" xml:space="preserve">
-    <value>Bicúbica más suavizada</value>
+    <value>Bicúbico más suavizado</value>
   </data>
   <data name="Enum_ResampleMethod_Bilinear" xml:space="preserve">
     <value>Bilinear</value>
@@ -2317,13 +2314,13 @@
     <value>Herramienta Borrador de fondos</value>
   </data>
   <data name="EraserTools_Discontiguous" xml:space="preserve">
-    <value>No contiguo</value>
+    <value>Discontiguo</value>
   </data>
   <data name="EraserTools_EraseToHistory" xml:space="preserve">
-    <value>Borrar a la historia</value>
+    <value>Borrar historial</value>
   </data>
   <data name="EraserTools_EraserHint" xml:space="preserve">
-    <value>Borra hasta la transparencia, o hasta el color de fondo en capas bloqueadas. Alt borra a la historia.</value>
+    <value>Borra hasta la transparencia, o hasta el color de fondo en capas bloqueadas. Con Alt se borra el historial.</value>
   </data>
   <data name="EraserTools_EraserTool" xml:space="preserve">
     <value>Herramienta Borrador</value>
@@ -2332,7 +2329,7 @@
     <value>Límites:</value>
   </data>
   <data name="EraserTools_ProtectForeground" xml:space="preserve">
-    <value>Proteger color frontal</value>
+    <value>Proteger color de primer plano</value>
   </data>
   <data name="ExportDialog_ExportEllipsis" xml:space="preserve">
     <value>Exportar...</value>
@@ -2341,7 +2338,7 @@
     <value>Formato:</value>
   </data>
   <data name="ExportDialog_HeightPxColon" xml:space="preserve">
-    <value>Alto (px):</value>
+    <value>Altura (px):</value>
   </data>
   <data name="ExportDialog_Lossless" xml:space="preserve">
     <value>Sin pérdidas</value>
@@ -2356,7 +2353,7 @@
     <value>Color de relleno</value>
   </data>
   <data name="FillDialog_HalfGray" xml:space="preserve">
-    <value>Gris al 50 %</value>
+    <value>50% Gris</value>
   </data>
   <data name="FillDialog_OpacityPercentColon" xml:space="preserve">
     <value>Opacidad (%):</value>
@@ -2377,7 +2374,7 @@
     <value>Degradado:</value>
   </data>
   <data name="FillTools_GradientHint" xml:space="preserve">
-    <value>Arrastre para trazar un degradado. Mayús limita el ángulo a 45 grados.</value>
+    <value>Arrastrar para trazar un degradado. Con Mayús el degradado se ajusta a intervalos de 45 grados.</value>
   </data>
   <data name="FillTools_GradientInfo" xml:space="preserve">
     <value>Ángulo: {0:0.0}°  Distancia: {1:0.0} px</value>
@@ -2392,7 +2389,7 @@
     <value>Borrador mágico</value>
   </data>
   <data name="FillTools_MagicEraserHint" xml:space="preserve">
-    <value>Haga clic para borrar hasta la transparencia los píxeles de color similar.</value>
+    <value>Hacer clic para borrar los píxeles de color similar y convertirlos en transparentes.</value>
   </data>
   <data name="FillTools_MagicEraserTool" xml:space="preserve">
     <value>Herramienta Borrador mágico</value>
@@ -2401,7 +2398,7 @@
     <value>Bote de pintura</value>
   </data>
   <data name="FillTools_PaintBucketHint" xml:space="preserve">
-    <value>Haga clic para rellenar los píxeles de color similar con el color frontal o un motivo.</value>
+    <value>Hacer clic para rellenar los píxeles de color similar con el color de primer plano o con un patrón.</value>
   </data>
   <data name="FillTools_PaintBucketTool" xml:space="preserve">
     <value>Herramienta Bote de pintura</value>
@@ -2416,16 +2413,16 @@
     <value>Promedio</value>
   </data>
   <data name="Filters_Blur" xml:space="preserve">
-    <value>Desenfocar</value>
+    <value>Desenfoque</value>
   </data>
   <data name="Filters_BlurMore" xml:space="preserve">
-    <value>Desenfocar más</value>
+    <value>Desenfoque adicional</value>
   </data>
   <data name="Filters_BoxBlur" xml:space="preserve">
     <value>Desenfoque de cuadro</value>
   </data>
   <data name="Filters_CategoryBlur" xml:space="preserve">
-    <value>Desenfocar</value>
+    <value>Desenfoque</value>
   </data>
   <data name="Filters_CategoryDistort" xml:space="preserve">
     <value>Distorsionar</value>
@@ -2434,7 +2431,7 @@
     <value>Ruido</value>
   </data>
   <data name="Filters_CategoryOther" xml:space="preserve">
-    <value>Otro</value>
+    <value>Otros</value>
   </data>
   <data name="Filters_CategoryPixelate" xml:space="preserve">
     <value>Pixelar</value>
@@ -2443,7 +2440,7 @@
     <value>Interpretar</value>
   </data>
   <data name="Filters_CategorySharpen" xml:space="preserve">
-    <value>Enfocar</value>
+    <value>Afilar</value>
   </data>
   <data name="Filters_CategoryStylize" xml:space="preserve">
     <value>Estilizar</value>
@@ -2455,7 +2452,7 @@
     <value>Cristalizar</value>
   </data>
   <data name="Filters_Despeckle" xml:space="preserve">
-    <value>Destramar</value>
+    <value>Eliminar motas</value>
   </data>
   <data name="Filters_DifferenceClouds" xml:space="preserve">
     <value>Nubes de diferencia</value>
@@ -2470,13 +2467,13 @@
     <value>Relieve</value>
   </data>
   <data name="Filters_Facet" xml:space="preserve">
-    <value>Faceta</value>
+    <value>Facetas</value>
   </data>
   <data name="Filters_Fibers" xml:space="preserve">
     <value>Fibras</value>
   </data>
   <data name="Filters_FindEdges" xml:space="preserve">
-    <value>Hallar bordes</value>
+    <value>Encontrar bordes</value>
   </data>
   <data name="Filters_GaussianBlur" xml:space="preserve">
     <value>Desenfoque gaussiano</value>
@@ -2509,7 +2506,7 @@
     <value>Pintura al óleo</value>
   </data>
   <data name="Filters_OptionGaussian" xml:space="preserve">
-    <value>Gaussiana</value>
+    <value>Gaussiano</value>
   </data>
   <data name="Filters_OptionLarge" xml:space="preserve">
     <value>Grande</value>
@@ -2560,7 +2557,7 @@
     <value>Distribución</value>
   </data>
   <data name="Filters_ParamHeight" xml:space="preserve">
-    <value>Alto</value>
+    <value>Altura</value>
   </data>
   <data name="Filters_ParamHorizontal" xml:space="preserve">
     <value>Horizontal</value>
@@ -2593,16 +2590,16 @@
     <value>Reducir ruido</value>
   </data>
   <data name="Filters_ParamSize" xml:space="preserve">
-    <value>Tamaño:</value>
+    <value>Tamaño</value>
   </data>
   <data name="Filters_ParamStrength" xml:space="preserve">
-    <value>Intensidad</value>
+    <value>Fuerza</value>
   </data>
   <data name="Filters_ParamThreshold" xml:space="preserve">
     <value>Umbral</value>
   </data>
   <data name="Filters_ParamVariance" xml:space="preserve">
-    <value>Variación</value>
+    <value>Varianza</value>
   </data>
   <data name="Filters_ParamVertical" xml:space="preserve">
     <value>Vertical</value>
@@ -2611,10 +2608,10 @@
     <value>Longitud de onda</value>
   </data>
   <data name="Filters_Pinch" xml:space="preserve">
-    <value>Pellizcar</value>
+    <value>Pellizco</value>
   </data>
   <data name="Filters_Pointillize" xml:space="preserve">
-    <value>Puntillista</value>
+    <value>Puntillismo</value>
   </data>
   <data name="Filters_PolarCoordinates" xml:space="preserve">
     <value>Coordenadas polares</value>
@@ -2626,19 +2623,19 @@
     <value>Reducir ruido</value>
   </data>
   <data name="Filters_Ripple" xml:space="preserve">
-    <value>ondulación</value>
+    <value>Ondulación</value>
   </data>
   <data name="Filters_Sharpen" xml:space="preserve">
-    <value>Enfocar</value>
+    <value>Afilar</value>
   </data>
   <data name="Filters_SharpenEdges" xml:space="preserve">
-    <value>Enfocar bordes</value>
+    <value>Afilar bordes</value>
   </data>
   <data name="Filters_SharpenMore" xml:space="preserve">
-    <value>Enfocar más</value>
+    <value>Afilar más</value>
   </data>
   <data name="Filters_SmartSharpen" xml:space="preserve">
-    <value>Enfoque suavizado</value>
+    <value>Afilado inteligente</value>
   </data>
   <data name="Filters_Solarize" xml:space="preserve">
     <value>Solarizar</value>
@@ -2674,7 +2671,7 @@
     <value>Marco {0}</value>
   </data>
   <data name="FrameTool_Hint" xml:space="preserve">
-    <value>Arrastre para crear un marcador de posición de marco. Coloque o pegue una imagen para rellenar el marco activo.</value>
+    <value>Arrastrar para crear un marcador de posición de marco. Colocar o pegar una imagen para rellenar el marco activo.</value>
   </data>
   <data name="FrameTool_Name" xml:space="preserve">
     <value>Herramienta Marco</value>
@@ -2740,7 +2737,7 @@
     <value>Radio:</value>
   </data>
   <data name="HdrToningEditor_ResetCurve" xml:space="preserve">
-    <value>Restaurar curva</value>
+    <value>Restablecer curva</value>
   </data>
   <data name="HdrToningEditor_ShadowColon" xml:space="preserve">
     <value>Sombra:</value>
@@ -2749,7 +2746,7 @@
     <value>Suavizar bordes</value>
   </data>
   <data name="HdrToningEditor_StrengthColon" xml:space="preserve">
-    <value>Intensidad:</value>
+    <value>Fuerza:</value>
   </data>
   <data name="HdrToningEditor_ToneAndDetail" xml:space="preserve">
     <value>Tono y detalle</value>
@@ -2779,22 +2776,22 @@
     <value>Área:</value>
   </data>
   <data name="HistoryBrushTools_ArtHistoryBrushHint" xml:space="preserve">
-    <value>Pinta trazos estilizados muestreados de la fuente de historia.</value>
+    <value>Pintar trazos artísticos basados en el origen del historial.</value>
   </data>
   <data name="HistoryBrushTools_ArtHistoryBrushTool" xml:space="preserve">
-    <value>Herramienta Pincel de historia del arte</value>
+    <value>Herramienta Pincel artístico del historial</value>
   </data>
   <data name="HistoryBrushTools_CanvasSizeMismatch" xml:space="preserve">
-    <value>No se pudo usar el pincel de historia porque el estado de historia no tiene el mismo tamaño de lienzo.</value>
+    <value>No se pudo usar el pincel del historial porque el estado del historial no tiene el mismo tamaño de lienzo.</value>
   </data>
   <data name="HistoryBrushTools_HistoryBrushHint" xml:space="preserve">
-    <value>Repinta píxeles desde el estado de historia seleccionado como fuente en el panel Historia.</value>
+    <value>Pintar píxeles desde el estado del historial seleccionado como fuente en el panel Historial.</value>
   </data>
   <data name="HistoryBrushTools_HistoryBrushTool" xml:space="preserve">
-    <value>Herramienta Pincel de historia</value>
+    <value>Herramienta Pincel del historial</value>
   </data>
   <data name="HistoryBrushTools_SetSourceFirst" xml:space="preserve">
-    <value>Defina primero una fuente de historia en el panel Historia.</value>
+    <value>Establecer primero una fuente de historial en el panel Historial.</value>
   </data>
   <data name="HistoryPanel_DeleteSnapshot" xml:space="preserve">
     <value>Eliminar instantánea</value>
@@ -2803,7 +2800,7 @@
     <value>Eliminar los estados posteriores al actual</value>
   </data>
   <data name="HistoryPanel_HistoryBrushSourceTip" xml:space="preserve">
-    <value>Definir el origen del pincel de historia</value>
+    <value>Establece la fuente del pincel del historial</value>
   </data>
   <data name="HistoryPanel_NewDocumentTip" xml:space="preserve">
     <value>Crear documento nuevo a partir del estado actual</value>
@@ -2830,10 +2827,10 @@
     <value>El archivo no existe.</value>
   </data>
   <data name="ImageIO_InvalidProject" xml:space="preserve">
-    <value>No se pudo abrir "{0}" porque no es un proyecto válido de ShareX Photo Editor o el archivo está dañado.</value>
+    <value>No se pudo abrir "{0}" porque no es un proyecto válido del Editor de fotos de ShareX o el archivo está dañado.</value>
   </data>
   <data name="ImageIO_ProjectFormat" xml:space="preserve">
-    <value>Proyecto de ShareX Photo Editor</value>
+    <value>Proyecto del Editor de fotos de ShareX</value>
   </data>
   <data name="ImageIO_TiffRequiresWindows" xml:space="preserve">
     <value>La exportación a TIFF requiere Windows.</value>
@@ -2851,13 +2848,13 @@
     <value>Porcentaje:</value>
   </data>
   <data name="ImageSizeDialog_ResampleColon" xml:space="preserve">
-    <value>Remuestrear:</value>
+    <value>Remuestreo:</value>
   </data>
   <data name="LassoTools_FrequencyColon" xml:space="preserve">
     <value>Frecuencia:</value>
   </data>
   <data name="LassoTools_LassoHint" xml:space="preserve">
-    <value>Arrastre para trazar una selección a mano alzada. Suelte para cerrarla.</value>
+    <value>Arrastrar para dibujar una selección a mano alzada. Liberar para cerrarla.</value>
   </data>
   <data name="LassoTools_LassoTool" xml:space="preserve">
     <value>Herramienta Lazo</value>
@@ -2866,7 +2863,7 @@
     <value>Lazo magnético</value>
   </data>
   <data name="LassoTools_MagneticLassoHint" xml:space="preserve">
-    <value>Haga clic para empezar y siga un borde. Haga clic para añadir anclajes, doble clic o Intro para cerrar, Retroceso quita un anclaje.</value>
+    <value>Hacer clic para empezar y luego desplazarse a lo largo de un borde. Hacer clic para añadir anclajes. Hacer doble clic o pulsar Enter para cerrar. Pulsar Retroceso para quitar un anclaje.</value>
   </data>
   <data name="LassoTools_MagneticLassoTool" xml:space="preserve">
     <value>Herramienta Lazo magnético</value>
@@ -2875,7 +2872,7 @@
     <value>Lazo poligonal</value>
   </data>
   <data name="LassoTools_PolygonalLassoHint" xml:space="preserve">
-    <value>Haga clic para añadir puntos. Doble clic, Intro o clic en el punto inicial para cerrar. Retroceso quita el último punto.</value>
+    <value>Hacer clic para añadir puntos. Hacer doble clic, pulsar Enter o hacer clic en el punto inicial para cerrar. Pulsar Retroceso para quitar el último punto.</value>
   </data>
   <data name="LassoTools_PolygonalLassoTool" xml:space="preserve">
     <value>Herramienta Lazo poligonal</value>
@@ -2938,7 +2935,7 @@
     <value>Color de la sombra</value>
   </data>
   <data name="LayersPanel_AddLayerMaskTip" xml:space="preserve">
-    <value>Añadir máscara de capa (Alt: ocultar todo)</value>
+    <value>Añadir máscara de capa (Alt: oculta todo)</value>
   </data>
   <data name="LayersPanel_AddLayerStyleTip" xml:space="preserve">
     <value>Añadir un estilo de capa</value>
@@ -2974,7 +2971,7 @@
     <value>Propiedades de capa...</value>
   </data>
   <data name="LayersPanel_LinkTip" xml:space="preserve">
-    <value>Vincular o desvincular las capas seleccionadas (seleccione varias con Ctrl+clic) para que se muevan juntas</value>
+    <value>Vincular o desvincular las capas seleccionadas para que se muevan o no juntas (hacer clic con Ctrl para seleccionar varias)</value>
   </data>
   <data name="LayersPanel_LockAll" xml:space="preserve">
     <value>Bloquear todo</value>
@@ -2992,7 +2989,7 @@
     <value>Bloquear píxeles transparentes</value>
   </data>
   <data name="LayersPanel_MaskThumbnailTip" xml:space="preserve">
-    <value>Haga clic para editar la máscara, Mayús+clic para desactivarla, Ctrl+clic para cargarla como selección</value>
+    <value>Hacer clic para editar la máscara. Hacer clic con Mayús para desactivarla o hacer clic con Ctrl para cargarla como selección</value>
   </data>
   <data name="LayersPanel_NewFillOrAdjustmentTip" xml:space="preserve">
     <value>Crear nueva capa de relleno o de ajuste</value>
@@ -3013,7 +3010,7 @@
     <value>Mostrar capa</value>
   </data>
   <data name="LayersPanel_ToggleVisibilityTip" xml:space="preserve">
-    <value>Alternar visibilidad (Alt+clic muestra solo esta capa)</value>
+    <value>Activar/Desactivar visibilidad (Alt+clic muestra solo esta capa)</value>
   </data>
   <data name="MarqueeTools_EllipticalMarquee" xml:space="preserve">
     <value>Marco elíptico</value>
@@ -3022,7 +3019,7 @@
     <value>Herramienta Marco elíptico</value>
   </data>
   <data name="MarqueeTools_Hint" xml:space="preserve">
-    <value>Arrastre para seleccionar. Mayús restringe, Alt dibuja desde el centro. Arrastre dentro de una selección para moverla.</value>
+    <value>Arrastrar para seleccionar. Con Mayús se restringe la selección y con Alt se dibuja desde el centro. Arrastrar dentro de una selección para moverla.</value>
   </data>
   <data name="MarqueeTools_RectangularMarquee" xml:space="preserve">
     <value>Marco rectangular</value>
@@ -3034,13 +3031,13 @@
     <value>Perfeccionar el borde de la selección</value>
   </data>
   <data name="MarqueeTools_SingleColumnHint" xml:space="preserve">
-    <value>Haga clic para seleccionar una columna de 1 píxel.</value>
+    <value>Hacer clic para seleccionar una columna de 1 píxel.</value>
   </data>
   <data name="MarqueeTools_SingleColumnMarqueeTool" xml:space="preserve">
     <value>Herramienta Marco de columna única</value>
   </data>
   <data name="MarqueeTools_SingleRowHint" xml:space="preserve">
-    <value>Haga clic para seleccionar una fila de 1 píxel.</value>
+    <value>Hacer clic para seleccionar una fila de 1 píxel.</value>
   </data>
   <data name="MarqueeTools_SingleRowMarqueeTool" xml:space="preserve">
     <value>Herramienta Marco de fila única</value>
@@ -3049,7 +3046,7 @@
     <value>Estilo:</value>
   </data>
   <data name="MatchColorEditor_ColorIntensityColon" xml:space="preserve">
-    <value>Intensidad de color:</value>
+    <value>Intensidad del color:</value>
   </data>
   <data name="MatchColorEditor_DestinationImage" xml:space="preserve">
     <value>Imagen de destino</value>
@@ -3085,22 +3082,22 @@
     <value>(vacío)</value>
   </data>
   <data name="NavigationTools_FitScreen" xml:space="preserve">
-    <value>Encajar en pantalla</value>
+    <value>Ajustar a la pantalla</value>
   </data>
   <data name="NavigationTools_HandHint" xml:space="preserve">
-    <value>Arrastre para desplazar la vista. Mantenga pulsada la barra espaciadora con cualquier herramienta para usar temporalmente la herramienta Mano. Doble clic para encajar en pantalla.</value>
+    <value>Arrastrar para desplazar la vista. Hacer doble clic para ajustar la vista a la pantalla. Mantener pulsada la barra espaciadora con cualquier herramienta para utilizar temporalmente la herramienta Mano.</value>
   </data>
   <data name="NavigationTools_HandTool" xml:space="preserve">
     <value>Herramienta Mano</value>
   </data>
   <data name="NavigationTools_ResetView" xml:space="preserve">
-    <value>Restaurar vista</value>
+    <value>Restablecer vista</value>
   </data>
   <data name="NavigationTools_RotateViewHint" xml:space="preserve">
-    <value>Arrastre para girar la vista del lienzo sin cambiar los píxeles. Mayús ajusta a 15 grados. Esc o Restaurar vista la restablece.</value>
+    <value>Arrastrar para girar la vista del lienzo sin modificar los píxeles. Con Mayús el giro se ajusta a intervalos de 15 grados. Pulsar Esc o seleccionar "Restablecer vista" para volver al estado original.</value>
   </data>
   <data name="NavigationTools_RotateViewTool" xml:space="preserve">
-    <value>Herramienta Rotar vista</value>
+    <value>Herramienta Girar vista</value>
   </data>
   <data name="NavigationTools_RotationAngleColon" xml:space="preserve">
     <value>Ángulo de rotación:</value>
@@ -3109,13 +3106,13 @@
     <value>Zoom por arrastre</value>
   </data>
   <data name="NavigationTools_ZoomHint" xml:space="preserve">
-    <value>Haga clic para acercar, Alt+clic para alejar. Arrastre a izquierda/derecha para el zoom por arrastre, o trace un rectángulo si está desactivado.</value>
+    <value>Hacer clic para ampliar o hacer clic con Alt para reducir. Arrastrar hacia la izquierda o hacia la derecha para utilizar el zoom por arrastre, o arrastrar un rectángulo cuando esté desactivado.</value>
   </data>
   <data name="NavigationTools_ZoomInTip" xml:space="preserve">
-    <value>Acercar</value>
+    <value>Ampliar</value>
   </data>
   <data name="NavigationTools_ZoomOutTip" xml:space="preserve">
-    <value>Alejar</value>
+    <value>Reducir</value>
   </data>
   <data name="NavigationTools_ZoomTool" xml:space="preserve">
     <value>Herramienta Zoom</value>
@@ -3163,13 +3160,13 @@
     <value>Añadir a la selección (Mayús)</value>
   </data>
   <data name="OptionsBuilder_BrushPresetPickerTip" xml:space="preserve">
-    <value>Haga clic para abrir el selector de valores de pincel</value>
+    <value>Hacer clic para abrir el selector de preajustes del pincel</value>
   </data>
   <data name="OptionsBuilder_HardnessColon" xml:space="preserve">
     <value>Dureza:</value>
   </data>
   <data name="OptionsBuilder_IntersectWithSelectionTip" xml:space="preserve">
-    <value>Formar intersección con la selección (Mayús+Alt)</value>
+    <value>Intersección con la selección (Mayús+Alt)</value>
   </data>
   <data name="OptionsBuilder_NewSelectionTip" xml:space="preserve">
     <value>Selección nueva</value>
@@ -3178,7 +3175,7 @@
     <value>Sin color</value>
   </data>
   <data name="OptionsBuilder_SubtractFromSelectionTip" xml:space="preserve">
-    <value>Restar de la selección (Alt)</value>
+    <value>Sustraer de la selección (Alt)</value>
   </data>
   <data name="PanelDock_CloseTabGroup" xml:space="preserve">
     <value>Cerrar grupo de pestañas</value>
@@ -3199,13 +3196,13 @@
     <value>Menú del panel</value>
   </data>
   <data name="PathEditTools_AddAnchorPoint" xml:space="preserve">
-    <value>Añadir punto de ancla</value>
+    <value>Añadir punto de anclaje</value>
   </data>
   <data name="PathEditTools_AddAnchorPointHint" xml:space="preserve">
-    <value>Haga clic en un segmento de trazado para añadir un punto de ancla.</value>
+    <value>Hacer clic en un segmento de trazado para añadir un punto de anclaje.</value>
   </data>
   <data name="PathEditTools_AddAnchorPointTool" xml:space="preserve">
-    <value>Herramienta Añadir punto de ancla</value>
+    <value>Añadir herramienta de punto de anclaje</value>
   </data>
   <data name="PathEditTools_Combine" xml:space="preserve">
     <value>Combinar</value>
@@ -3217,49 +3214,49 @@
     <value>Convertir punto</value>
   </data>
   <data name="PathEditTools_ConvertPointHint" xml:space="preserve">
-    <value>Haga clic en un punto suave para convertirlo en esquina; arrastre un punto de esquina para sacar manejadores. Arrastre un manejador para romperlo.</value>
+    <value>Hacer clic en un punto suavizado para convertirlo en un punto de esquina. Arrastrar un punto de esquina para crear tiradores de suavizado. Arrastrar un tirador para desvincularlo.</value>
   </data>
   <data name="PathEditTools_ConvertPointTool" xml:space="preserve">
     <value>Herramienta Convertir punto</value>
   </data>
   <data name="PathEditTools_DeleteAnchorPoint" xml:space="preserve">
-    <value>Eliminar punto de ancla</value>
+    <value>Eliminar punto de anclaje</value>
   </data>
   <data name="PathEditTools_DeleteAnchorPointHint" xml:space="preserve">
-    <value>Haga clic en un punto de ancla para eliminarlo.</value>
+    <value>Hacer clic en un punto de anclaje para eliminarlo.</value>
   </data>
   <data name="PathEditTools_DeleteAnchorPointTool" xml:space="preserve">
-    <value>Herramienta Eliminar punto de ancla</value>
+    <value>Herramienta Eliminar punto de anclaje</value>
   </data>
   <data name="PathEditTools_DirectSelectionHint" xml:space="preserve">
-    <value>Haga clic o arrastre un marco para seleccionar puntos de ancla; arrastre puntos o manejadores para remodelar. Alt arrastra un manejador de forma independiente.</value>
+    <value>Hacer clic o arrastrar un marco de selección para seleccionar puntos de anclaje. Arrastrar los puntos o los tiradores para modificar la forma. Arrastrar un tirador con Alt para moverlo de forma independiente.</value>
   </data>
   <data name="PathEditTools_DirectSelectionTool" xml:space="preserve">
     <value>Herramienta Selección directa</value>
   </data>
   <data name="PathEditTools_DragAnchor" xml:space="preserve">
-    <value>Arrastrar ancla</value>
+    <value>Arrastrar anclaje</value>
   </data>
   <data name="PathEditTools_Exclude" xml:space="preserve">
     <value>Excluir</value>
   </data>
   <data name="PathEditTools_Intersect" xml:space="preserve">
-    <value>Intersecar</value>
+    <value>Intersección</value>
   </data>
   <data name="PathEditTools_MovePath" xml:space="preserve">
     <value>Mover trazado</value>
   </data>
   <data name="PathEditTools_NudgeAnchor" xml:space="preserve">
-    <value>Desplazar ancla</value>
+    <value>Desplazar anclaje</value>
   </data>
   <data name="PathEditTools_PathSelectionHint" xml:space="preserve">
-    <value>Haga clic en un componente de trazado para seleccionarlo y arrástrelo para moverlo. Alt+arrastrar duplica, Supr elimina.</value>
+    <value>Hacer clic en un componente del trazado para seleccionarlo. Arrastrar para moverlo. Arrastrar con Alt para duplicarlo o pulsar Supr para quitarlo.</value>
   </data>
   <data name="PathEditTools_PathSelectionTool" xml:space="preserve">
     <value>Herramienta Selección de trazado</value>
   </data>
   <data name="PathEditTools_SubtractTip" xml:space="preserve">
-    <value>Restar los componentes posteriores del primero</value>
+    <value>Sustraer los componentes posteriores del primero</value>
   </data>
   <data name="PathNames_WorkPath" xml:space="preserve">
     <value>Trazado de trabajo</value>
@@ -3271,13 +3268,13 @@
     <value>Eliminar el trazado actual</value>
   </data>
   <data name="PathsPanel_FillPathTip" xml:space="preserve">
-    <value>Rellenar el trazado con el color frontal</value>
+    <value>Rellenar el trazado con el color de primer plano</value>
   </data>
   <data name="PathsPanel_LoadAsSelectionTip" xml:space="preserve">
     <value>Cargar el trazado como selección</value>
   </data>
   <data name="PathsPanel_MakeWorkPathTip" xml:space="preserve">
-    <value>Hacer trazado de trabajo a partir de la selección</value>
+    <value>Crear trazado de trabajo a partir de la selección</value>
   </data>
   <data name="PathsPanel_NewPathTip" xml:space="preserve">
     <value>Crear trazado nuevo</value>
@@ -3292,10 +3289,10 @@
     <value>Trazado de forma {0}</value>
   </data>
   <data name="PathsPanel_StrokePathTip" xml:space="preserve">
-    <value>Contornear el trazado con el pincel</value>
+    <value>Traza el trazado con el pincel</value>
   </data>
   <data name="PenTools_AutoAddDelete" xml:space="preserve">
-    <value>Añadir/eliminar automáticamente</value>
+    <value>Añadir/Eliminar automáticamente</value>
   </data>
   <data name="PenTools_ClosePath" xml:space="preserve">
     <value>Cerrar trazado</value>
@@ -3304,7 +3301,7 @@
     <value>Pluma de curvatura</value>
   </data>
   <data name="PenTools_CurvaturePenHint" xml:space="preserve">
-    <value>Haga clic para colocar puntos; la curva fluye suavemente por ellos. Haga clic en el primer punto para cerrar, Intro o Esc para terminar.</value>
+    <value>Hacer clic para colocar puntos; la curva pasa suavemente por ellos. Hacer clic en el primer punto para cerrar. Pulsar Enter o Esc para finalizar.</value>
   </data>
   <data name="PenTools_CurvaturePenTool" xml:space="preserve">
     <value>Herramienta Pluma de curvatura</value>
@@ -3316,7 +3313,7 @@
     <value>Pluma de forma libre</value>
   </data>
   <data name="PenTools_FreeformPenHint" xml:space="preserve">
-    <value>Arrastre para trazar a mano alzada; se ajusta con curvas suaves. Magnético se ajusta a los bordes.</value>
+    <value>Arrastrar para dibujar una línea a mano alzada; se adapta con curvas suaves. Se ajusta magnéticamente a los bordes.</value>
   </data>
   <data name="PenTools_FreeformPenTool" xml:space="preserve">
     <value>Herramienta Pluma de forma libre</value>
@@ -3334,7 +3331,7 @@
     <value>Pluma</value>
   </data>
   <data name="PenTools_PenHint" xml:space="preserve">
-    <value>Haga clic para añadir puntos de esquina y arrastre para añadir puntos suaves. Haga clic en el primer punto para cerrar. Ctrl edita puntos, Alt los convierte.</value>
+    <value>Hacer clic para añadir puntos de esquina o arrastrar para añadir puntos suavizados. Hacer clic en el primer punto para cerrar. Con Ctrl se editan los puntos y con Alt se convierten.</value>
   </data>
   <data name="PenTools_PenTool" xml:space="preserve">
     <value>Herramienta Pluma</value>
@@ -3349,7 +3346,7 @@
     <value>Sin título-{0}</value>
   </data>
   <data name="PhotoEditorWindow_CouldNotComplete" xml:space="preserve">
-    <value>No se pudo completar "{0}": {1}</value>
+    <value>No se pudo finalizar "{0}": {1}</value>
   </data>
   <data name="PhotoEditorWindow_DocumentInfo" xml:space="preserve">
     <value>{0} × {1} px ({2:0} ppp)   Doc.: {3:0.0} MB</value>
@@ -3379,7 +3376,7 @@
     <value>Editor de fotos</value>
   </data>
   <data name="PhotoEditorWindow_SaveChangesPrompt" xml:space="preserve">
-    <value>¿Desea guardar los cambios de "{0}" antes de cerrar?</value>
+    <value>¿Guardar los cambios de "{0}" antes de cerrar?</value>
   </data>
   <data name="PhotoEditorWindow_ViewRotation" xml:space="preserve">
     <value>Vista: {0:0}°</value>
@@ -3397,7 +3394,7 @@
     <value>Color de guía (hex):</value>
   </data>
   <data name="PreferencesDialog_HistoryStatesColon" xml:space="preserve">
-    <value>Estados de historia:</value>
+    <value>Estados del historial:</value>
   </data>
   <data name="PreferencesDialog_ImageInterpolationColon" xml:space="preserve">
     <value>Interpolación de imagen:</value>
@@ -3520,7 +3517,7 @@
     <value>Cargar como selección</value>
   </data>
   <data name="PropertiesPanel_MaskEditHint" xml:space="preserve">
-    <value>Las herramientas de pintura editan ahora la máscara: el negro oculta y el blanco muestra.</value>
+    <value>Las herramientas de pintura ahora editan la máscara: el negro oculta y el blanco muestra.</value>
   </data>
   <data name="PropertiesPanel_ModifyAdjustment" xml:space="preserve">
     <value>Modificar {0}</value>
@@ -3547,10 +3544,10 @@
     <value>Rasterizar texto</value>
   </data>
   <data name="PropertiesPanel_ResetTransform" xml:space="preserve">
-    <value>Restaurar transformación</value>
+    <value>Restablecer transformación</value>
   </data>
   <data name="PropertiesPanel_ResizeArtboard" xml:space="preserve">
-    <value>Cambiar tamaño de mesa de trabajo</value>
+    <value>Redimensionar mesa de trabajo</value>
   </data>
   <data name="PropertiesPanel_Resolution" xml:space="preserve">
     <value>Resolución: {0:0} ppp</value>
@@ -3601,10 +3598,10 @@
     <value>Color del texto</value>
   </data>
   <data name="PropertiesPanel_ToggleSmartFilter" xml:space="preserve">
-    <value>Alternar filtro inteligente</value>
+    <value>Activar/Desactivar filtro inteligente</value>
   </data>
   <data name="PropertiesPanel_TrackingColon" xml:space="preserve">
-    <value>Tracking:</value>
+    <value>Seguimiento:</value>
   </data>
   <data name="PropertiesPanel_Underline" xml:space="preserve">
     <value>Subrayado</value>
@@ -3613,7 +3610,7 @@
     <value>Añadir a la muestra (Mayús+clic)</value>
   </data>
   <data name="ReplaceColorEditor_ClickToSample" xml:space="preserve">
-    <value>Haga clic para tomar una muestra de color</value>
+    <value>Hacer clic para tomar una muestra de color</value>
   </data>
   <data name="ReplaceColorEditor_EyedropperTip" xml:space="preserve">
     <value>Cuentagotas</value>
@@ -3628,13 +3625,13 @@
     <value>Resultado:</value>
   </data>
   <data name="ReplaceColorEditor_SelectColorTip" xml:space="preserve">
-    <value>Seleccione el color que desea sustituir</value>
+    <value>Seleccionar el color que se desea sustituir</value>
   </data>
   <data name="ReplaceColorEditor_Selection" xml:space="preserve">
     <value>Selección</value>
   </data>
   <data name="ReplaceColorEditor_SubtractFromSampleTip" xml:space="preserve">
-    <value>Restar de la muestra (Alt+clic)</value>
+    <value>Sustraer de la muestra (Alt+clic)</value>
   </data>
   <data name="Resources_AirbrushSoft" xml:space="preserve">
     <value>Aerógrafo suave</value>
@@ -3667,10 +3664,10 @@
     <value>Puntos</value>
   </data>
   <data name="Resources_ForegroundToBackground" xml:space="preserve">
-    <value>Frontal a fondo</value>
+    <value>De primer plano a fondo</value>
   </data>
   <data name="Resources_ForegroundToTransparent" xml:space="preserve">
-    <value>Frontal a transparente</value>
+    <value>De primer plano a transparente</value>
   </data>
   <data name="Resources_HardPixel" xml:space="preserve">
     <value>Píxel duro</value>
@@ -3727,7 +3724,7 @@
     <value>Destino</value>
   </data>
   <data name="RetouchTools_DragSelectionHint" xml:space="preserve">
-    <value>Trace una selección (o use cualquier herramienta de selección) y arrastre la selección.</value>
+    <value>Trazar una selección (o usar cualquier herramienta de selección) y arrastrar la selección.</value>
   </data>
   <data name="RetouchTools_Extend" xml:space="preserve">
     <value>Extender</value>
@@ -3751,10 +3748,10 @@
     <value>Ojos rojos</value>
   </data>
   <data name="RetouchTools_RedEyeHint" xml:space="preserve">
-    <value>Haga clic en un ojo rojo (o arrastre alrededor) para eliminar el reflejo rojo.</value>
+    <value>Hacer clic en un ojo rojo (o arrastrar alrededor de él) para quitar el reflejo rojo.</value>
   </data>
   <data name="RetouchTools_RedEyeTool" xml:space="preserve">
-    <value>Herramienta Pincel de ojos rojos</value>
+    <value>Herramienta Pincel para ojos rojos</value>
   </data>
   <data name="RetouchTools_Source" xml:space="preserve">
     <value>Origen</value>
@@ -3763,7 +3760,7 @@
     <value>Estructura:</value>
   </data>
   <data name="RulerTool_Hint" xml:space="preserve">
-    <value>Arrastre para medir distancia y ángulo. Arrastre un extremo para ajustarlo.</value>
+    <value>Arrastrar para medir distancia y ángulo. Arrastrar un extremo para ajustarlo.</value>
   </data>
   <data name="RulerTool_Name" xml:space="preserve">
     <value>Herramienta Regla</value>
@@ -3781,7 +3778,7 @@
     <value>Muestra de color</value>
   </data>
   <data name="SamplingTools_ColorSamplerHint" xml:space="preserve">
-    <value>Haga clic para colocar hasta 10 muestras de color (se muestran en el panel Información). Arrastre para mover, Alt+clic para eliminar.</value>
+    <value>Hacer clic para colocar hasta 10 muestras de color (se muestran en el panel de información). Arrastrar para moverlas o hacer clic con Alt para eliminarlas.</value>
   </data>
   <data name="SamplingTools_ColorSamplerTool" xml:space="preserve">
     <value>Herramienta Muestra de color</value>
@@ -3793,7 +3790,7 @@
     <value>Eliminar muestra de color</value>
   </data>
   <data name="SamplingTools_EyedropperHint" xml:space="preserve">
-    <value>Haga clic para tomar una muestra del color frontal. Alt+clic toma una muestra del color de fondo.</value>
+    <value>Hacer clic para seleccionar el color de primer plano. Hacer clic con Alt para seleccionar el color de fondo.</value>
   </data>
   <data name="SamplingTools_EyedropperTool" xml:space="preserve">
     <value>Herramienta Cuentagotas</value>
@@ -3806,9 +3803,6 @@
   </data>
   <data name="SamplingTools_SampleColon" xml:space="preserve">
     <value>Muestra:</value>
-  </data>
-  <data name="SamplingTools_ShowSamplingRing" xml:space="preserve">
-    <value>Mostrar anillo de muestreo</value>
   </data>
   <data name="SelectionToolBase_MoveSelection" xml:space="preserve">
     <value>Mover selección</value>
@@ -3856,7 +3850,7 @@
     <value>Rayo</value>
   </data>
   <data name="ShapeTools_LineHint" xml:space="preserve">
-    <value>Arrastre para trazar una línea. Mayús la limita a 45 grados.</value>
+    <value>Arrastrar para dibujar una línea. Con Mayús la línea se ajusta a intervalos de 45 grados.</value>
   </data>
   <data name="ShapeTools_LineTool" xml:space="preserve">
     <value>Herramienta Línea</value>
@@ -3877,7 +3871,7 @@
     <value>Forma:</value>
   </data>
   <data name="ShapeTools_ShapeHint" xml:space="preserve">
-    <value>Arrastre para trazar la forma. Mayús conserva las proporciones, Alt dibuja desde el centro.</value>
+    <value>Arrastrar para dibujar una forma. Con Mayús se mantienen las proporciones y con Alt se dibuja desde el centro.</value>
   </data>
   <data name="ShapeTools_SidesColon" xml:space="preserve">
     <value>Lados:</value>
@@ -3907,58 +3901,55 @@
     <value>Buscar comandos</value>
   </data>
   <data name="ShortcutsDialog_Title" xml:space="preserve">
-    <value>Métodos abreviados de teclado</value>
+    <value>Atajos de teclado</value>
   </data>
   <data name="ShortcutsDialog_UseDefaults" xml:space="preserve">
     <value>Usar valores predeterminados</value>
   </data>
   <data name="SliceTools_ClearSlices" xml:space="preserve">
-    <value>Borrar sectores</value>
+    <value>Borrar porciones</value>
   </data>
   <data name="SliceTools_DeleteSlice" xml:space="preserve">
-    <value>Eliminar sector</value>
+    <value>Eliminar porción</value>
   </data>
   <data name="SliceTools_DivideEllipsis" xml:space="preserve">
     <value>Dividir...</value>
   </data>
   <data name="SliceTools_DivideSlice" xml:space="preserve">
-    <value>Dividir sector</value>
-  </data>
-  <data name="SliceTools_EditSlice" xml:space="preserve">
-    <value>Editar sector</value>
+    <value>Dividir porción</value>
   </data>
   <data name="SliceTools_EditSliceOptions" xml:space="preserve">
-    <value>Editar opciones de sector</value>
+    <value>Editar opciones de porción</value>
   </data>
   <data name="SliceTools_FixedWColon" xml:space="preserve">
     <value>An. fija:</value>
   </data>
   <data name="SliceTools_NoSliceSelected" xml:space="preserve">
-    <value>Ningún sector seleccionado</value>
+    <value>Ninguna porción seleccionada</value>
   </data>
   <data name="SliceTools_RowsColumnsPrompt" xml:space="preserve">
     <value>Filas x columnas (por ejemplo, 2x3):</value>
   </data>
   <data name="SliceTools_Slice" xml:space="preserve">
-    <value>Sector</value>
+    <value>Porción</value>
   </data>
   <data name="SliceTools_SliceHint" xml:space="preserve">
-    <value>Arrastre para crear un sector. Use Archivo &gt; Exportar &gt; Guardar sectores para exportarlos.</value>
+    <value>Arrastrar para crear porción. Usar Archivo &gt; Exportar &gt; Guardar porciones para exportarlas.</value>
   </data>
   <data name="SliceTools_SliceOptions" xml:space="preserve">
-    <value>Opciones de sector</value>
+    <value>Opciones de porción</value>
   </data>
   <data name="SliceTools_SliceSelectHint" xml:space="preserve">
-    <value>Haga clic para seleccionar un sector y arrástrelo para moverlo o cambiar su tamaño. Supr lo elimina, doble clic le cambia el nombre.</value>
+    <value>Hacer clic para seleccionar una porción y arrastrarla para moverla o redimensionarla. Hacer doble clic para cambiarle el nombre o pulsar Supr para quitarla.</value>
   </data>
   <data name="SliceTools_SliceSelectTool" xml:space="preserve">
-    <value>Herramienta Seleccionar sector</value>
+    <value>Herramienta Seleccionar porción</value>
   </data>
   <data name="SliceTools_SliceTool" xml:space="preserve">
-    <value>Herramienta Sector</value>
+    <value>Herramienta Porción</value>
   </data>
   <data name="SliceTools_SlicesFromGuides" xml:space="preserve">
-    <value>Sectores a partir de guías</value>
+    <value>Porciones desde guías</value>
   </data>
   <data name="StampTools_Aligned" xml:space="preserve">
     <value>Alineado</value>
@@ -3979,19 +3970,19 @@
     <value>Impresionista</value>
   </data>
   <data name="StampTools_NoCloneSource" xml:space="preserve">
-    <value>No se pudo usar el tampón de clonar porque no se ha definido el área que se va a clonar (Alt+clic para definir un punto de origen).</value>
+    <value>No se pudo usar el tampón de clonar porque no se ha definido el área que se va a clonar (hacer clic con Alt para definir punto de origen).</value>
   </data>
   <data name="StampTools_PatternStampHint" xml:space="preserve">
-    <value>Pinte con el motivo seleccionado.</value>
+    <value>Pintar con el motivo seleccionado.</value>
   </data>
   <data name="StampTools_PatternStampTool" xml:space="preserve">
-    <value>Herramienta Tampón de motivo</value>
+    <value>Herramienta Tampón de patrón</value>
   </data>
   <data name="StampTools_RemoveHint" xml:space="preserve">
-    <value>Pinte sobre los elementos molestos para quitarlos. La zona se reconstruye a partir de su entorno.</value>
+    <value>Pintar sobre los elementos molestos para eliminarlos. El área se reconstruye a partir de su entorno.</value>
   </data>
   <data name="StampTools_RemoveTool" xml:space="preserve">
-    <value>Herramienta Quitar</value>
+    <value>Herramienta Eliminar</value>
   </data>
   <data name="StampTools_Removing" xml:space="preserve">
     <value>Quitando...</value>
@@ -4000,7 +3991,7 @@
     <value>Herramienta Pincel corrector puntual</value>
   </data>
   <data name="StampTools_SpotHealingHint" xml:space="preserve">
-    <value>Pinte sobre manchas e imperfecciones para corregirlas automáticamente.</value>
+    <value>Pintar sobre manchas e imperfecciones para corregirlas automáticamente.</value>
   </data>
   <data name="StampTools_TypeColon" xml:space="preserve">
     <value>Tipo:</value>
@@ -4009,7 +4000,7 @@
     <value>Borrar archivos recientes</value>
   </data>
   <data name="StartScreen_NewFile" xml:space="preserve">
-    <value>Archivo nuevo</value>
+    <value>Nuevo archivo</value>
   </data>
   <data name="StartScreen_NewFromScreenshotRegion" xml:space="preserve">
     <value>Nuevo desde captura de pantalla (región)</value>
@@ -4027,13 +4018,13 @@
     <value>Mostrar archivos recientes como mosaicos</value>
   </data>
   <data name="SwatchesPanel_NewSwatchTip" xml:space="preserve">
-    <value>Crear muestra nueva con el color frontal</value>
+    <value>Crear muestra nueva con el color de primer plano</value>
   </data>
   <data name="SwatchesPanel_SwatchTip" xml:space="preserve">
-    <value>#{0} — clic: frontal, Alt/Ctrl+clic: fondo, clic derecho: eliminar</value>
+    <value>#{0} — hacer clic: primer plano; hacer clic con Alt/Ctrl: fondo. Hacer clic derecho: elimina</value>
   </data>
   <data name="TextEditing_Hint" xml:space="preserve">
-    <value>Escriba el texto. Ctrl+Intro confirma, Esc cancela.</value>
+    <value>Introducir texto. Pulsar Ctrl+Enter para confirmar o Esc para cancelar.</value>
   </data>
   <data name="TextEditing_TypeTool" xml:space="preserve">
     <value>Herramienta Texto</value>
@@ -4048,22 +4039,22 @@
     <value>Restaurar</value>
   </data>
   <data name="ToningTools_BlurHint" xml:space="preserve">
-    <value>Pinte para suavizar bordes y detalles.</value>
+    <value>Pintar para suavizar bordes y detalles.</value>
   </data>
   <data name="ToningTools_BlurTool" xml:space="preserve">
-    <value>Herramienta Desenfocar</value>
+    <value>Herramienta Desenfoque</value>
   </data>
   <data name="ToningTools_BurnHint" xml:space="preserve">
-    <value>Pinte para oscurecer zonas. Alt aclara.</value>
+    <value>Pintar para oscurecer zonas. Con Alt se aclaran.</value>
   </data>
   <data name="ToningTools_BurnTool" xml:space="preserve">
-    <value>Herramienta Subexponer</value>
+    <value>Herramienta Oscurecer</value>
   </data>
   <data name="ToningTools_DodgeHint" xml:space="preserve">
-    <value>Pinte para aclarar zonas. Alt oscurece.</value>
+    <value>Pintar para aclarar zonas. Con Alt se oscurecen.</value>
   </data>
   <data name="ToningTools_DodgeTool" xml:space="preserve">
-    <value>Herramienta Sobreexponer</value>
+    <value>Herramienta Aclarar</value>
   </data>
   <data name="ToningTools_FingerPainting" xml:space="preserve">
     <value>Pintura con los dedos</value>
@@ -4081,37 +4072,37 @@
     <value>Saturar</value>
   </data>
   <data name="ToningTools_SharpenHint" xml:space="preserve">
-    <value>Pinte para aumentar el contraste local y enfocar los detalles.</value>
+    <value>Pintar para aumentar el contraste local y enfocar los detalles.</value>
   </data>
   <data name="ToningTools_SharpenTool" xml:space="preserve">
     <value>Herramienta Enfocar</value>
   </data>
   <data name="ToningTools_SmudgeHint" xml:space="preserve">
-    <value>Arrastre para extender la pintura. Pintura con los dedos empieza con el color frontal.</value>
+    <value>Arrastrar para difuminar la pintura. La pintura con los dedos empieza con el color de primer plano.</value>
   </data>
   <data name="ToningTools_SmudgeTool" xml:space="preserve">
     <value>Herramienta Dedo</value>
   </data>
   <data name="ToningTools_SpongeHint" xml:space="preserve">
-    <value>Pinte para saturar o desaturar los colores.</value>
+    <value>Pintar para saturar o desaturar los colores.</value>
   </data>
   <data name="ToningTools_SpongeTool" xml:space="preserve">
     <value>Herramienta Esponja</value>
   </data>
   <data name="ToolBase_CannotUseHidden" xml:space="preserve">
-    <value>No se pudo usar «{0}» porque la capa de destino está oculta.</value>
+    <value>No se pudo usar {0} porque la capa de destino está oculta.</value>
   </data>
   <data name="ToolBase_CannotUseLocked" xml:space="preserve">
-    <value>No se pudo usar «{0}» porque la capa está bloqueada.</value>
+    <value>No se pudo usar {0} porque la capa está bloqueada.</value>
   </data>
   <data name="ToolBase_CannotUseNotPixelLayer" xml:space="preserve">
-    <value>No se pudo usar «{0}» porque la capa de destino no es una capa de píxeles. Rasterice primero la capa (Capa &gt; Rasterizar).</value>
+    <value>No se pudo usar {0} porque la capa de destino no es una capa de píxeles. Rasterizar primero la capa (Capa &gt; Rasterizar).</value>
   </data>
   <data name="ToolbarControl_CollapseTip" xml:space="preserve">
     <value>Contraer a una sola columna</value>
   </data>
   <data name="ToolbarControl_DefaultColorsTip" xml:space="preserve">
-    <value>Colores frontal y de fondo por defecto (D)</value>
+    <value>Colores de primer plano y de fondo por defecto (D)</value>
   </data>
   <data name="ToolbarControl_EditToolbarEllipsis" xml:space="preserve">
     <value>Editar barra de herramientas...</value>
@@ -4129,13 +4120,13 @@
     <value>Establecer color de fondo</value>
   </data>
   <data name="ToolbarControl_SetForegroundColor" xml:space="preserve">
-    <value>Establecer color frontal</value>
+    <value>Establecer color de primer plano</value>
   </data>
   <data name="ToolbarControl_SwitchColorsTip" xml:space="preserve">
-    <value>Intercambiar colores frontal y de fondo (X)</value>
+    <value>Intercambiar colores de primer plano y de fondo (X)</value>
   </data>
   <data name="ToolbarCustomizeDialog_Description" xml:space="preserve">
-    <value>Barra de herramientas (cada fila es una posición de la barra con sus herramientas desplegables). Seleccione una herramienta y use los botones para reorganizarla.</value>
+    <value>Barra de herramientas (cada fila es una posición de la barra de herramientas con sus herramientas desplegables). Seleccionar una herramienta y luego usar los botones inferiores para reorganizarla.</value>
   </data>
   <data name="ToolbarCustomizeDialog_Done" xml:space="preserve">
     <value>Hecho</value>
@@ -4147,10 +4138,10 @@
     <value>Ocultar herramienta</value>
   </data>
   <data name="ToolbarCustomizeDialog_MergeWithGroupAbove" xml:space="preserve">
-    <value>Combinar con el grupo superior</value>
+    <value>Fusionar con el grupo superior</value>
   </data>
   <data name="ToolbarCustomizeDialog_MoveEarlierInGroup" xml:space="preserve">
-    <value>Mover antes en el grupo</value>
+    <value>Mover hacia delante en el grupo</value>
   </data>
   <data name="ToolbarCustomizeDialog_MoveGroupDown" xml:space="preserve">
     <value>Bajar grupo</value>
@@ -4165,7 +4156,7 @@
     <value>Restaurar valores predeterminados</value>
   </data>
   <data name="ToolbarCustomizeDialog_RestoreTip" xml:space="preserve">
-    <value>Haga clic para restaurar en la barra de herramientas</value>
+    <value>Hacer clic para restaurar en la barra de herramientas</value>
   </data>
   <data name="ToolbarCustomizeDialog_Title" xml:space="preserve">
     <value>Personalizar barra de herramientas</value>
@@ -4222,7 +4213,7 @@
     <value>Selección automática:</value>
   </data>
   <data name="TransformTools_AutoSelectTip" xml:space="preserve">
-    <value>Un clic selecciona la capa superior bajo el puntero (temporalmente con Ctrl)</value>
+    <value>Hacer clic selecciona la capa superior bajo el puntero (temporalmente con Ctrl)</value>
   </data>
   <data name="TransformTools_CancelTip" xml:space="preserve">
     <value>Cancelar transformación (Esc)</value>
@@ -4237,7 +4228,7 @@
     <value>No se pudo transformar la selección porque la capa está bloqueada.</value>
   </data>
   <data name="TransformTools_CommitTip" xml:space="preserve">
-    <value>Confirmar transformación (Intro)</value>
+    <value>Confirmar transformación (Enter)</value>
   </data>
   <data name="TransformTools_DeleteGuide" xml:space="preserve">
     <value>Eliminar guía</value>
@@ -4249,7 +4240,7 @@
     <value>Selección flotante</value>
   </data>
   <data name="TransformTools_FreeTransformHint" xml:space="preserve">
-    <value>Arrastre los manejadores para escalar (Mayús: proporcional, Alt: desde el centro), fuera para girar, Ctrl+arrastrar una esquina para distorsionar, Ctrl+arrastrar un borde para sesgar. Intro confirma, Esc cancela.</value>
+    <value>Arrastrar los tiradores para escalar (con Mayús: proporcional; con Alt: desde el centro). Arrastrar desde fuera para girar. Arrastrar con Ctrl una esquina para distorsionar o un borde para inclinar. Pulsar Enter para confirmar o Esc para cancelar.</value>
   </data>
   <data name="TransformTools_Group" xml:space="preserve">
     <value>Grupo</value>
@@ -4258,13 +4249,13 @@
     <value>Interpolación:</value>
   </data>
   <data name="TransformTools_LayerLocked" xml:space="preserve">
-    <value>No se pudo completar la solicitud porque la capa está bloqueada.</value>
+    <value>No se pudo finalizar la solicitud porque la capa está bloqueada.</value>
   </data>
   <data name="TransformTools_MoveGuide" xml:space="preserve">
     <value>Mover guía</value>
   </data>
   <data name="TransformTools_MoveHint" xml:space="preserve">
-    <value>Arrastre para mover la capa o los píxeles seleccionados. Alt+arrastrar duplica, Mayús restringe. Las flechas desplazan.</value>
+    <value>Arrastrar para mover la capa o los píxeles seleccionados. Con Alt se crea un duplicado y con Mayús se restringe el movimiento. Las teclas de dirección permiten pequeños desplazamientos.</value>
   </data>
   <data name="TransformTools_MoveTool" xml:space="preserve">
     <value>Herramienta Mover</value>
@@ -4276,7 +4267,7 @@
     <value>Mostrar controles de transformación</value>
   </data>
   <data name="TransformTools_UseFreeTransform" xml:space="preserve">
-    <value>Use Edición &gt; Transformación libre (Ctrl+T) para transformar la capa o selección activa.</value>
+    <value>Usar Edición &gt; Transformación libre (Ctrl+T) para transformar la capa o selección activa.</value>
   </data>
   <data name="TypeTools_AllCaps" xml:space="preserve">
     <value>Todo mayúsculas</value>
@@ -4291,7 +4282,7 @@
     <value>Centrar texto</value>
   </data>
   <data name="TypeTools_CommitTip" xml:space="preserve">
-    <value>Confirmar edición actual (Ctrl+Intro)</value>
+    <value>Confirmar edición actual (Ctrl+Enter)</value>
   </data>
   <data name="TypeTools_FauxBold" xml:space="preserve">
     <value>Negrita falsa</value>
@@ -4300,7 +4291,7 @@
     <value>Cursiva falsa</value>
   </data>
   <data name="TypeTools_Hint" xml:space="preserve">
-    <value>Haga clic para añadir texto de punto, arrastre para añadir texto de párrafo, haga clic en un texto existente para editarlo. Ctrl+Intro confirma, Esc cancela.</value>
+    <value>Hacer clic para añadir texto puntual o arrastrar para añadir texto de párrafo. Hacer clic en un texto existente para editarlo. Pulsar Ctrl+Enter para confirmar o Esc para cancelar.</value>
   </data>
   <data name="TypeTools_HorizontalTypeMaskTool" xml:space="preserve">
     <value>Herramienta Máscara de texto horizontal</value>
@@ -4312,7 +4303,7 @@
     <value>Alinear texto a la izquierda</value>
   </data>
   <data name="TypeTools_MaskHint" xml:space="preserve">
-    <value>Haga clic para escribir; al confirmar se crea una selección con la forma del texto.</value>
+    <value>Hacer clic para introducir texto; al confirmar, se crea una selección con la forma del texto.</value>
   </data>
   <data name="TypeTools_Regular" xml:space="preserve">
     <value>Normal</value>
@@ -4333,7 +4324,7 @@
     <value>Color del texto</value>
   </data>
   <data name="TypeTools_ToggleOrientationTip" xml:space="preserve">
-    <value>Cambiar orientación del texto</value>
+    <value>Activar/Desactivar orientación del texto</value>
   </data>
   <data name="TypeTools_TypeMask" xml:space="preserve">
     <value>Máscara de texto</value>
@@ -4343,5 +4334,14 @@
   </data>
   <data name="TypeTools_VerticalTypeTool" xml:space="preserve">
     <value>Herramienta Texto vertical</value>
+  </data>
+  <data name="SamplingTools_ShowSamplingRing" xml:space="preserve">
+    <value>Mostrar anillo de muestreo</value>
+  </data>
+  <data name="SliceTools_EditSlice" xml:space="preserve">
+    <value>Editar porción</value>
+  </data>
+  <data name="EditorCommands_TrimEllipsis" xml:space="preserve">
+    <value>Ajustar tramo...</value>
   </data>
 </root>

@@ -58,11 +58,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="AutoCaptureWindow_CaptureUnavailable" xml:space="preserve">
-    <value>La captura de pantalla no está disponible en este escritorio.</value>
-  </data>
   <data name="BaseRegionForm_InitializeComponent_Region_capture" xml:space="preserve">
-    <value>Capturar región</value>
+    <value>Captura de región</value>
   </data>
   <data name="FFmpegOptionsWindow_AMF_balanced" xml:space="preserve">
     <value>Equilibrado</value>
@@ -98,7 +95,7 @@
     <value>Avanzado</value>
   </data>
   <data name="FFmpegOptionsWindow_Animated_formats_no_audio" xml:space="preserve">
-    <value>Los formatos de imagen animada no incluyen audio. Elige un formato de vídeo para habilitar la codificación de audio.</value>
+    <value>Los formatos de imagen animada no incluyen audio. Elegir formato de vídeo para habilitar la codificación de audio.</value>
   </data>
   <data name="FFmpegOptionsWindow_Arguments_example" xml:space="preserve">
     <value>Ejemplo: -vf scale=1920:-2</value>
@@ -134,28 +131,28 @@
     <value>Fuentes de captura</value>
   </data>
   <data name="FFmpegOptionsWindow_Choose_audio_source" xml:space="preserve">
-    <value>Elige una fuente de audio</value>
+    <value>Elegir una fuente de audio</value>
   </data>
   <data name="FFmpegOptionsWindow_Choose_video_source" xml:space="preserve">
-    <value>Elige una fuente de vídeo</value>
+    <value>Elegir una fuente de vídeo</value>
   </data>
   <data name="FFmpegOptionsWindow_Codec_H264_AMD" xml:space="preserve">
     <value>Codificación H.264 de AMD</value>
   </data>
   <data name="FFmpegOptionsWindow_Codec_H264_AMD_hint" xml:space="preserve">
-    <value>Usa una GPU AMD compatible para reducir el uso de CPU.</value>
+    <value>Usar una GPU AMD compatible para reducir el uso de CPU.</value>
   </data>
   <data name="FFmpegOptionsWindow_Codec_H264_Intel_Quick_Sync" xml:space="preserve">
     <value>H.264 Intel Quick Sync</value>
   </data>
   <data name="FFmpegOptionsWindow_Codec_H264_Intel_Quick_Sync_hint" xml:space="preserve">
-    <value>Usa hardware gráfico Intel compatible para reducir el uso de CPU.</value>
+    <value>Usar hardware gráfico Intel compatible para reducir el uso de CPU.</value>
   </data>
   <data name="FFmpegOptionsWindow_Codec_H264_NVIDIA" xml:space="preserve">
     <value>Codificación H.264 de NVIDIA</value>
   </data>
   <data name="FFmpegOptionsWindow_Codec_H264_NVIDIA_hint" xml:space="preserve">
-    <value>Usa una GPU NVIDIA compatible para reducir el uso de CPU.</value>
+    <value>Usar una GPU NVIDIA compatible para reducir el uso de CPU.</value>
   </data>
   <data name="FFmpegOptionsWindow_Codec_H264_software" xml:space="preserve">
     <value>Codificación H.264 por software</value>
@@ -203,7 +200,7 @@
     <value>Codificación VP9 por software</value>
   </data>
   <data name="FFmpegOptionsWindow_Codec_VP9_software_hint" xml:space="preserve">
-    <value>Salida WebM eficiente con mayor uso de CPU.</value>
+    <value>Generación eficiente de archivos WebM con un mayor consumo de CPU.</value>
   </data>
   <data name="FFmpegOptionsWindow_Codec_animated_GIF" xml:space="preserve">
     <value>GIF animado</value>
@@ -233,7 +230,7 @@
     <value>Marcadores de comandos personalizados: $fps$, $area_x$, $area_y$, $area_width$, $area_height$, $cursor$, $duration$ y $output$.</value>
   </data>
   <data name="FFmpegOptionsWindow_Description" xml:space="preserve">
-    <value>Elige qué capturar y cómo debe codificarlo FFmpeg.</value>
+    <value>Elegir qué capturar y cómo debe codificarlo FFmpeg.</value>
   </data>
   <data name="FFmpegOptionsWindow_Device_enumeration_failed" xml:space="preserve">
     <value>FFmpeg no pudo enumerar los dispositivos DirectShow. La captura del escritorio sigue disponible.</value>
@@ -275,7 +272,7 @@
     <value>Más rápido (calidad inferior)</value>
   </data>
   <data name="FFmpegOptionsWindow_NVENC_fastest_lowest_quality" xml:space="preserve">
-    <value>El más rápido (calidad mínima)</value>
+    <value>Más rápido (menor calidad)</value>
   </data>
   <data name="FFmpegOptionsWindow_NVENC_high_quality" xml:space="preserve">
     <value>Alta calidad</value>
@@ -326,7 +323,7 @@
     <value>Cada fotograma por separado</value>
   </data>
   <data name="FFmpegOptionsWindow_Path_to_ffmpeg" xml:space="preserve">
-    <value>Ruta a ffmpeg.exe</value>
+    <value>Ruta del ffmpeg.exe</value>
   </data>
   <data name="FFmpegOptionsWindow_Preset" xml:space="preserve">
     <value>Preajuste</value>
@@ -364,9 +361,6 @@
   <data name="FFmpegOptionsWindow_Quality" xml:space="preserve">
     <value>Calidad</value>
   </data>
-  <data name="FFmpegOptionsWindow_RecordingUnavailable" xml:space="preserve">
-    <value>La grabación de pantalla no está disponible en este escritorio.</value>
-  </data>
   <data name="FFmpegOptionsWindow_Refresh_devices" xml:space="preserve">
     <value>Actualizar dispositivos</value>
   </data>
@@ -386,7 +380,7 @@
     <value>Grabación de pantalla</value>
   </data>
   <data name="FFmpegOptionsWindow_Slow_presets_warning" xml:space="preserve">
-    <value>Los preajustes lentos pueden provocar fotogramas perdidos durante la grabación de pantalla. Se recomienda «fast» o uno más rápido.</value>
+    <value>Los preajustes lentos pueden provocar pérdida de fotogramas durante la grabación de pantalla. Se recomienda usar: Rápido o Más rápido.</value>
   </data>
   <data name="FFmpegOptionsWindow_Source_DDA" xml:space="preserve">
     <value>Captura del escritorio (Desktop Duplication API)</value>
@@ -413,7 +407,7 @@
     <value>Usar comandos personalizados</value>
   </data>
   <data name="FFmpegOptionsWindow_Use_custom_path" xml:space="preserve">
-    <value>Usar una ruta personalizada de FFmpeg</value>
+    <value>Usar una ruta personalizada para FFmpeg</value>
   </data>
   <data name="FFmpegOptionsWindow_Use_target_bitrate" xml:space="preserve">
     <value>Usar una tasa de bits objetivo en lugar de calidad constante</value>
@@ -443,10 +437,10 @@
     <value>Región a mano alzada</value>
   </data>
   <data name="RegionCaptureWindow_MoveToolbar" xml:space="preserve">
-    <value>Arrastra para mover la barra de herramientas; haz doble clic para restablecer su posición</value>
+    <value>Arrastrar para mover la barra de herramientas y hacer doble clic para restablecer su posición</value>
   </data>
   <data name="RegionCaptureWindow_RectangleRegion" xml:space="preserve">
-    <value>Capturar región rectángulo</value>
+    <value>Región rectángulo</value>
   </data>
   <data name="Resume" xml:space="preserve">
     <value>Reanudar</value>
@@ -455,10 +449,10 @@
     <value>Iniciar</value>
   </data>
   <data name="ScreenRecordForm_StartRecording_Click_tray_icon_to_start_recording_" xml:space="preserve">
-    <value>Click to iniciar recording.</value>
+    <value>Hacer clic para iniciar la grabación.</value>
   </data>
   <data name="ScreenRecordForm_StartRecording_Click_tray_icon_to_stop_recording_" xml:space="preserve">
-    <value>Click to detener recording.</value>
+    <value>Hacer clic para detener la grabación.</value>
   </data>
   <data name="ScreenRecordForm_StartRecording_Encoding___" xml:space="preserve">
     <value>Codificando...</value>
@@ -470,10 +464,10 @@
     <value>Detener</value>
   </data>
   <data name="ScreenRecordWindow_Abort" xml:space="preserve">
-    <value>Abortar</value>
+    <value>Interrumpir</value>
   </data>
   <data name="ScreenRecordWindow_Abort_this_recording" xml:space="preserve">
-    <value>¿Abortar esta grabación?</value>
+    <value>¿Interrumpir grabación?</value>
   </data>
   <data name="ScreenRecordWindow_Cancel" xml:space="preserve">
     <value>Cancelar</value>
@@ -497,7 +491,7 @@
     <value>Desplazar automáticamente al inicio</value>
   </data>
   <data name="ScrollingCaptureWindow_Automatically_upload_save" xml:space="preserve">
-    <value>Subir / guardar automáticamente</value>
+    <value>Subir / Guardar automáticamente</value>
   </data>
   <data name="ScrollingCaptureWindow_Cancel" xml:space="preserve">
     <value>Cancelar</value>
@@ -506,7 +500,7 @@
     <value>Capturar...</value>
   </data>
   <data name="ScrollingCaptureWindow_Capture_failed" xml:space="preserve">
-    <value>Error en la captura</value>
+    <value>Error al capturar</value>
   </data>
   <data name="ScrollingCaptureWindow_Capture_partially_successful" xml:space="preserve">
     <value>Captura parcialmente correcta</value>
@@ -567,9 +561,6 @@
   </data>
   <data name="ScrollingCaptureWindow_Title" xml:space="preserve">
     <value>ShareX - Captura con desplazamiento</value>
-  </data>
-  <data name="ScrollingCaptureWindow_Unavailable" xml:space="preserve">
-    <value>La captura con desplazamiento con estas opciones no está disponible en este escritorio.</value>
   </data>
   <data name="ScrollingCaptureWindow_Upload_Save" xml:space="preserve">
     <value>Subir / Guardar</value>
