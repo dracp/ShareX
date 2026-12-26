@@ -74,10 +74,10 @@
     <value>Probando...</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_API_key" xml:space="preserve">
-    <value>Clave de API</value>
+    <value>Clave API</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_API_key_page" xml:space="preserve">
-    <value>Página de clave de API...</value>
+    <value>Página de la clave API...</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_Analyze_automatically_when_opened" xml:space="preserve">
     <value>Analizar automáticamente al abrir</value>
@@ -89,16 +89,16 @@
     <value>Cancelar</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_Capture_a_region_when_opened_without_an_image" xml:space="preserve">
-    <value>Capturar una región al abrir sin una imagen</value>
+    <value>Capturar una región al abrirla sin una imagen</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_Copy_result_automatically" xml:space="preserve">
-    <value>Copiar el resultado automáticamente</value>
+    <value>Copiar automáticamente el resultado</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_Custom_base_URL" xml:space="preserve">
     <value>URL base personalizada</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_Get_API_key" xml:space="preserve">
-    <value>Obtener clave de API</value>
+    <value>Obtener clave API</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_Google_Gemini" xml:space="preserve">
     <value>Google Gemini</value>
@@ -140,25 +140,25 @@
     <value>Conexión correcta.</value>
   </data>
   <data name="AnalyzeImageService_Missing_Gemini_API_key" xml:space="preserve">
-    <value>Falta la clave de API de Gemini.</value>
+    <value>Falta la clave API de Gemini.</value>
   </data>
   <data name="AnalyzeImageService_Missing_OpenAI_API_key" xml:space="preserve">
-    <value>Falta la clave de API de OpenAI.</value>
+    <value>Falta la clave API de OpenAI.</value>
   </data>
   <data name="AnalyzeImageService_Missing_OpenRouter_API_key" xml:space="preserve">
-    <value>Falta la clave de API de OpenRouter.</value>
+    <value>Falta la clave API de OpenRouter.</value>
   </data>
   <data name="AnalyzeImageService_Select_provider_first" xml:space="preserve">
-    <value>Seleccione primero un proveedor.</value>
+    <value>Seleccionar  primero un proveedor.</value>
   </data>
   <data name="AnalyzeImageService_Unable_to_create_request" xml:space="preserve">
-    <value>No se pudo crear la solicitud.</value>
+    <value>No se ha podido crear la solicitud.</value>
   </data>
   <data name="AnalyzeImageViewModel_Captured_region" xml:space="preserve">
     <value>Región capturada</value>
   </data>
   <data name="AnalyzeImageViewModel_Configure_API_key" xml:space="preserve">
-    <value>Configure una clave de API en Opciones antes de analizar.</value>
+    <value>Configurar una clave API en Opciones antes de analizar.</value>
   </data>
   <data name="AnalyzeImageViewModel_Thinking" xml:space="preserve">
     <value>Pensando...</value>
@@ -173,7 +173,7 @@
     <value>Transcriba el texto de la imagen. No escriba nada más.</value>
   </data>
   <data name="AnalyzeImageViewModel_Translate_text_into_English" xml:space="preserve">
-    <value>Traduzca este texto al inglés. No escriba nada más.</value>
+    <value>Traducir este texto al inglés. No escribir nada más.</value>
   </data>
   <data name="AnalyzeImageViewModel_What_is_in_this_image" xml:space="preserve">
     <value>¿Qué hay en esta imagen?</value>
@@ -182,7 +182,7 @@
     <value>Analizar imagen</value>
   </data>
   <data name="AnalyzeImageWindow_Choose_a_preset_prompt" xml:space="preserve">
-    <value>Elija una instrucción predefinida</value>
+    <value>Elegir instrucción predefinida</value>
   </data>
   <data name="AnalyzeImageWindow_Copy_all" xml:space="preserve">
     <value>Copiar todo</value>
@@ -206,7 +206,7 @@
     <value>Seleccionar imagen</value>
   </data>
   <data name="AnalyzeImageWindow_Select_or_drop_an_image" xml:space="preserve">
-    <value>Seleccione o arrastre una imagen</value>
+    <value>Seleccionar  o soltar una imagen</value>
   </data>
   <data name="AnalyzeImageWindow_Select_region" xml:space="preserve">
     <value>Seleccionar región...</value>
@@ -233,7 +233,7 @@
     <value>Añadir imágenes</value>
   </data>
   <data name="AnimatedGifMakerWindow_Add_two_images_to_preview" xml:space="preserve">
-    <value>Añade al menos dos imágenes para previsualizar la animación.</value>
+    <value>Añadir al menos dos imágenes para previsualizar la animación.</value>
   </data>
   <data name="AnimatedGifMakerWindow_Animated_GIF_maker" xml:space="preserve">
     <value>Creador de GIF animados</value>
@@ -245,7 +245,7 @@
     <value>Crear GIF...</value>
   </data>
   <data name="AnimatedGifMakerWindow_Frame_delay" xml:space="preserve">
-    <value>Retardo de fotograma</value>
+    <value>Retraso de fotograma</value>
   </data>
   <data name="AnimatedGifMakerWindow_GIF_images" xml:space="preserve">
     <value>Imágenes GIF</value>
@@ -269,13 +269,13 @@
     <value>0 repite indefinidamente.</value>
   </data>
   <data name="AnimatedGifTrimmer_ChooseGif" xml:space="preserve">
-    <value>Abre o arrastra y suelta un GIF animado para empezar</value>
+    <value>Abrir o soltar un GIF animado para empezar</value>
   </data>
   <data name="AnimatedGifTrimmer_CropHint" xml:space="preserve">
-    <value>Arrastra sobre la vista previa para recortar</value>
+    <value>Arrastrar sobre la vista previa para recortar</value>
   </data>
   <data name="AnimatedGifTrimmer_DependentFrame" xml:space="preserve">
-    <value>Este recorte empieza en un fotograma que necesita fotogramas anteriores. Elige otro fotograma inicial para exportar sin pérdida.</value>
+    <value>Este recorte empieza en un fotograma que necesita fotogramas anteriores. Elegir otro fotograma inicial para exportar sin pérdida.</value>
   </data>
   <data name="AnimatedGifTrimmer_Export" xml:space="preserve">
     <value>Guardar GIF recortado…</value>
@@ -308,7 +308,7 @@
     <value>Abrir GIF…</value>
   </data>
   <data name="AnimatedGifTrimmer_OutputExtension" xml:space="preserve">
-    <value>Usa la extensión .gif para el archivo de salida.</value>
+    <value>Usar la extensión .gif para el archivo de salida.</value>
   </data>
   <data name="AnimatedGifTrimmer_Pause" xml:space="preserve">
     <value>Pausar</value>
@@ -329,22 +329,22 @@
     <value>Tamaño de salida</value>
   </data>
   <data name="AnimatedGifTrimmer_SourceOverwrite" xml:space="preserve">
-    <value>Guarda el GIF recortado con otro nombre de archivo o en otra carpeta.</value>
+    <value>Guardar el GIF recortado con otro nombre de archivo o en otra carpeta.</value>
   </data>
   <data name="AnimatedGifTrimmer_Timeline" xml:space="preserve">
-    <value>Línea de tiempo del GIF y selección del recorte</value>
+    <value>Línea de tiempo del GIF y selección de tramo</value>
   </data>
   <data name="AnimatedGifTrimmer_Title" xml:space="preserve">
     <value>ShareX - Recortador de GIF animados</value>
   </data>
   <data name="AnimatedGifTrimmer_UnsupportedGif" xml:space="preserve">
-    <value>Este GIF contiene un bloque gráfico de texto sin formato que el recortador sin pérdida no puede copiar de forma segura.</value>
+    <value>Este GIF contiene un bloque gráfico de texto sin formato que el recortador sin pérdidas no puede copiar de forma segura.</value>
   </data>
   <data name="AnimatedGifTrimmer_UseReencode" xml:space="preserve">
-    <value>Este recorte necesita fotogramas anteriores y no se puede guardar sin pérdida. Selecciona el modo de recorte Recodificar y vuelve a guardar.</value>
+    <value>Este recorte necesita fotogramas anteriores y no se puede guardar sin pérdida. Seleccionar el modo de ajuste Recodificar y volver a guardar.</value>
   </data>
   <data name="BackgroundRemoverViewModel_Background_removed_ms" xml:space="preserve">
-    <value>Fondo eliminado en {0} ms.</value>
+    <value>Fondo quitado en {0} ms.</value>
   </data>
   <data name="BackgroundRemoverViewModel_Image_saved_file_path" xml:space="preserve">
     <value>Imagen guardada.
@@ -357,7 +357,7 @@ Ruta del archivo: {0}</value>
     <value>Modelo de eliminación de fondo</value>
   </data>
   <data name="BackgroundRemoverWindow_Browse" xml:space="preserve">
-    <value>Examinar...</value>
+    <value>Buscar...</value>
   </data>
   <data name="BackgroundRemoverWindow_Device" xml:space="preserve">
     <value>Dispositivo</value>
@@ -369,7 +369,7 @@ Ruta del archivo: {0}</value>
     <value>Modelos</value>
   </data>
   <data name="BackgroundRemoverWindow_Open_guide_page" xml:space="preserve">
-    <value>Abrir página de la guía...</value>
+    <value>Abrir página de guía...</value>
   </data>
   <data name="BackgroundRemoverWindow_Open_models_folder" xml:space="preserve">
     <value>Abrir carpeta de modelos</value>
@@ -393,22 +393,22 @@ Ruta del archivo: {0}</value>
     <value>Guardar imagen como</value>
   </data>
   <data name="BackgroundRemoverWindow_Select_an_image_to_preview_it_here" xml:space="preserve">
-    <value>Seleccione una imagen para previsualizarla aquí.</value>
+    <value>Seleccionar una imagen para previsualizarla aquí.</value>
   </data>
   <data name="BackgroundRemoverWindow_ShareX_Background_Remover" xml:space="preserve">
     <value>ShareX - Eliminador de fondo</value>
   </data>
   <data name="BorderlessWindowViewModel_Unable_to_toggle" xml:space="preserve">
-    <value>No se pudo cambiar el estado de la ventana seleccionada. {0}</value>
+    <value>No se ha podido alternar el estado de la ventana seleccionada. {0}</value>
   </data>
   <data name="BorderlessWindowViewModel_Window_not_found" xml:space="preserve">
-    <value>No se pudo encontrar una ventana con el título especificado.</value>
+    <value>No se ha encontrado ninguna ventana con el título especificado.</value>
   </data>
   <data name="BorderlessWindowWindow_Close_after_toggling" xml:space="preserve">
-    <value>Cerrar después de alternar</value>
+    <value>Cerrar después de conmutar</value>
   </data>
   <data name="BorderlessWindowWindow_Enter_a_window_title_manually" xml:space="preserve">
-    <value>Introduzca manualmente un título de ventana</value>
+    <value>Introducir manualmente un título de ventana</value>
   </data>
   <data name="BorderlessWindowWindow_Keep_taskbar_visible" xml:space="preserve">
     <value>Mantener visible la barra de tareas</value>
@@ -426,10 +426,11 @@ Ruta del archivo: {0}</value>
     <value>ShareX - Ventana sin bordes</value>
   </data>
   <data name="BorderlessWindowWindow_Toggle_again_to_restore_the_original_border_and_window_size" xml:space="preserve">
-    <value>Vuelva a alternar para restaurar el borde y el tamaño originales de la ventana.</value>
+    <value>Volver a conmutar para restaurar estado original.</value>
+    <comment>Modificado por falta de espacio en interfaz.</comment>
   </data>
   <data name="BorderlessWindowWindow_Toggle_borderless" xml:space="preserve">
-    <value>Alternar modo sin bordes</value>
+    <value>Activar/Desactivar modo sin bordes</value>
   </data>
   <data name="BorderlessWindowWindow_Window" xml:space="preserve">
     <value>Ventana</value>
@@ -447,7 +448,7 @@ Ruta del archivo: {0}</value>
     <value>X: {0} | Y: {1} | Derecha: {2} | Inferior: {3}</value>
   </data>
   <data name="ClassicRulerOverlayControl_Size" xml:space="preserve">
-    <value>Ancho: {0} px | Alto: {1} px | Área: {2} px | Perímetro: {3} px</value>
+    <value>Anchura: {0} px | Altura: {1} px | Área: {2} px | Perímetro: {3} px</value>
   </data>
   <data name="ClassicRulerWindow_Title" xml:space="preserve">
     <value>ShareX - Regla</value>
@@ -471,7 +472,7 @@ Ruta del archivo: {0}</value>
     <value>1 formato</value>
   </data>
   <data name="ClipboardViewerViewModel_Preview_failed" xml:space="preserve">
-    <value>No se pudo previsualizar este formato del portapapeles.
+    <value>Este formato del portapapeles no se pudo previsualizar.
 
 {0}</value>
   </data>
@@ -479,13 +480,13 @@ Ruta del archivo: {0}</value>
     <value>Vista previa no disponible</value>
   </data>
   <data name="ClipboardViewerViewModel_Select_format" xml:space="preserve">
-    <value>Seleccione un formato para inspeccionar su contenido</value>
+    <value>Seleccionar un formato para inspeccionar su contenido</value>
   </data>
   <data name="ClipboardViewerViewModel_Text_details" xml:space="preserve">
     <value>Texto  |  {0:N0} caracteres</value>
   </data>
   <data name="ClipboardViewerViewModel_Unable_read_clipboard" xml:space="preserve">
-    <value>No se pudo leer el portapapeles
+    <value>No se ha podido leer el portapapeles
 {0}</value>
   </data>
   <data name="ClipboardViewerWindow_Clear" xml:space="preserve">
@@ -513,16 +514,16 @@ Ruta del archivo: {0}</value>
     <value>0 es ilimitado</value>
   </data>
   <data name="DirectoryIndexerWindow_Add_generated_by_footer" xml:space="preserve">
-    <value>Agregar pie de página de generación</value>
+    <value>Añadir el pie de página "Generado por"</value>
   </data>
   <data name="DirectoryIndexerWindow_Browse" xml:space="preserve">
-    <value>Examinar...</value>
+    <value>Buscar...</value>
   </data>
   <data name="DirectoryIndexerWindow_CSS_files" xml:space="preserve">
     <value>Archivos CSS</value>
   </data>
   <data name="DirectoryIndexerWindow_Choose_a_folder_and_generate_output_Nothing_is_saved_until_you_use_Save_as_or_Upload" xml:space="preserve">
-    <value>Elija una carpeta y genere la salida. No se guarda nada hasta que use Guardar como o Subir.</value>
+    <value>Elegir una carpeta y generar salida. No se guarda nada hasta que se use Guardar como o Subir.</value>
   </data>
   <data name="DirectoryIndexerWindow_Create_parseable_structured_JSON" xml:space="preserve">
     <value>Crear JSON estructurado analizable</value>
@@ -564,7 +565,8 @@ Ruta del archivo: {0}</value>
     <value>Limitar las rutas a la carpeta raíz</value>
   </data>
   <data name="DirectoryIndexerWindow_Maximum_depth" xml:space="preserve">
-    <value>Profundidad máxima</value>
+    <value>Nivel máximo</value>
+    <comment>Modificado por falta de espacio en interfaz.</comment>
   </data>
   <data name="DirectoryIndexerWindow_Output_format" xml:space="preserve">
     <value>Formato de salida</value>
@@ -582,13 +584,13 @@ Ruta del archivo: {0}</value>
     <value>Seleccionar archivo CSS</value>
   </data>
   <data name="DirectoryIndexerWindow_Select_a_CSS_file" xml:space="preserve">
-    <value>Seleccione un archivo CSS</value>
+    <value>Seleccionar  un archivo CSS</value>
   </data>
   <data name="DirectoryIndexerWindow_Select_folder_to_index_dialog" xml:space="preserve">
-    <value>Seleccionar carpeta que indexar</value>
+    <value>Seleccionar carpeta para indexar</value>
   </data>
   <data name="DirectoryIndexerWindow_ShareX_Directory_Indexer" xml:space="preserve">
-    <value>ShareX - Indexador de directorios</value>
+    <value>ShareX - Indexador de carpetas</value>
   </data>
   <data name="DirectoryIndexerWindow_Show_sizes" xml:space="preserve">
     <value>Mostrar tamaños</value>
@@ -606,7 +608,7 @@ Ruta del archivo: {0}</value>
     <value>El índice HTML se generó correctamente. La vista previa HTML no está disponible, pero la salida está lista para guardar o subir.</value>
   </data>
   <data name="DirectoryIndexerWindow_Upload" xml:space="preserve">
-    <value>Cargar</value>
+    <value>Subir</value>
   </data>
   <data name="DirectoryIndexerWindow_Use_custom_CSS_file" xml:space="preserve">
     <value>Usar archivo CSS personalizado</value>
@@ -639,7 +641,7 @@ Ruta del archivo: {0}</value>
     <value>Comprobación de hash detenida.</value>
   </data>
   <data name="HashCheckerViewModel_Hash_complete" xml:space="preserve">
-    <value>Cálculo de hash completado.</value>
+    <value>Cálculo de hash finalizado.</value>
   </data>
   <data name="HashCheckerViewModel_Hash_failed" xml:space="preserve">
     <value>Error al calcular el hash: {0}</value>
@@ -651,7 +653,7 @@ Ruta del archivo: {0}</value>
     <value>Hash del segundo archivo</value>
   </data>
   <data name="HashCheckerViewModel_Select_existing_file" xml:space="preserve">
-    <value>Seleccione un archivo existente.</value>
+    <value>Seleccionar  un archivo existente.</value>
   </data>
   <data name="HashCheckerViewModel_Select_file_dialog" xml:space="preserve">
     <value>Seleccionar archivo</value>
@@ -660,7 +662,7 @@ Ruta del archivo: {0}</value>
     <value>Seleccionar segundo archivo</value>
   </data>
   <data name="HashCheckerViewModel_Select_two_existing_files" xml:space="preserve">
-    <value>Seleccione dos archivos existentes.</value>
+    <value>Seleccionar dos archivos existentes.</value>
   </data>
   <data name="HashCheckerViewModel_Stopping_hash" xml:space="preserve">
     <value>Deteniendo la comprobación de hash...</value>
@@ -669,13 +671,13 @@ Ruta del archivo: {0}</value>
     <value>Hash objetivo</value>
   </data>
   <data name="HashCheckerViewModel_Unable_calculate_file_hash" xml:space="preserve">
-    <value>No se pudo calcular el hash del archivo.</value>
+    <value>No se ha podido calcular el hash del archivo.</value>
   </data>
   <data name="HashCheckerViewModel_Unable_calculate_second_hash" xml:space="preserve">
-    <value>No se pudo calcular el hash del segundo archivo.</value>
+    <value>No se ha podido calcular el hash del segundo archivo.</value>
   </data>
   <data name="HashCheckerWindow_Browse" xml:space="preserve">
-    <value>Examinar...</value>
+    <value>Buscar...</value>
   </data>
   <data name="HashCheckerWindow_Calculated_hash_will_appear_here" xml:space="preserve">
     <value>El hash calculado aparecerá aquí</value>
@@ -684,10 +686,10 @@ Ruta del archivo: {0}</value>
     <value>Comprobar</value>
   </data>
   <data name="HashCheckerWindow_Choose_a_file_or_drop_it_here" xml:space="preserve">
-    <value>Elija un archivo o arrástrelo aquí</value>
+    <value>Elegir un archivo o soltarlo aquí</value>
   </data>
   <data name="HashCheckerWindow_Choose_a_second_file_or_drop_it_here" xml:space="preserve">
-    <value>Elija un segundo archivo o arrástrelo aquí</value>
+    <value>Elegir un segundo archivo o soltarlo aquí</value>
   </data>
   <data name="HashCheckerWindow_Compare_two_files" xml:space="preserve">
     <value>Comparar dos archivos</value>
@@ -729,13 +731,10 @@ Ruta del archivo: {0}</value>
     <value>Creando icono...</value>
   </data>
   <data name="IconConverterViewModel_Drop_or_choose" xml:space="preserve">
-    <value>Arrastre una imagen aquí o elija un archivo.</value>
+    <value>Soltar una imagen aquí o elegir un archivo.</value>
   </data>
   <data name="IconConverterViewModel_Failed_create_icon" xml:space="preserve">
-    <value>Error al crear el icono: {0}</value>
-  </data>
-  <data name="IconConverterViewModel_Failed_load_image" xml:space="preserve">
-    <value>Error al cargar la imagen: {0}</value>
+    <value>No se pudo crear el icono: {0}</value>
   </data>
   <data name="IconConverterViewModel_Icon_saved" xml:space="preserve">
     <value>Icono guardado en {0}</value>
@@ -783,13 +782,13 @@ Ruta del archivo: {0}</value>
     <value>Profundidad de bits</value>
   </data>
   <data name="IconConverterWindow_Browse" xml:space="preserve">
-    <value>Examinar...</value>
+    <value>Buscar...</value>
   </data>
   <data name="IconConverterWindow_Convert" xml:space="preserve">
     <value>Convertir...</value>
   </data>
   <data name="IconConverterWindow_Drop_an_image_here" xml:space="preserve">
-    <value>Arrastre una imagen aquí</value>
+    <value>Soltar una imagen aquí</value>
   </data>
   <data name="IconConverterWindow_Icon_file" xml:space="preserve">
     <value>Archivo de icono</value>
@@ -807,19 +806,19 @@ Ruta del archivo: {0}</value>
     <value>Tamaños</value>
   </data>
   <data name="IconConverterWindow_or_use_Browse_to_choose_a_file" xml:space="preserve">
-    <value>o use Examinar para elegir un archivo</value>
+    <value>o use Buscar para elegir un archivo</value>
   </data>
   <data name="ImageCombinerViewModel_Add_two_images" xml:space="preserve">
-    <value>Agregue al menos dos imágenes para combinarlas.</value>
+    <value>Añadir al menos dos imágenes para combinarlas.</value>
   </data>
   <data name="ImageCombinerViewModel_Bottom" xml:space="preserve">
     <value>Inferior</value>
   </data>
   <data name="ImageCombinerViewModel_Center" xml:space="preserve">
-    <value>Centro</value>
+    <value>Centrada</value>
   </data>
   <data name="ImageCombinerViewModel_Combine_failed" xml:space="preserve">
-    <value>Error al combinar imágenes: {0}</value>
+    <value>No se pudo combinar imágenes: {0}</value>
   </data>
   <data name="ImageCombinerViewModel_Combining_images" xml:space="preserve">
     <value>Combinando imágenes...</value>
@@ -828,7 +827,7 @@ Ruta del archivo: {0}</value>
     <value>{0} imágenes</value>
   </data>
   <data name="ImageCombinerViewModel_Images_combined" xml:space="preserve">
-    <value>Las imágenes se combinaron y se enviaron al flujo de trabajo posterior a la captura configurado.</value>
+    <value>Las imágenes se combinaron y se enviaron al flujo de trabajo configurado después de la captura.</value>
   </data>
   <data name="ImageCombinerViewModel_Left" xml:space="preserve">
     <value>Izquierda</value>
@@ -837,7 +836,7 @@ Ruta del archivo: {0}</value>
     <value>{0} imagen</value>
   </data>
   <data name="ImageCombinerViewModel_Preview_failed" xml:space="preserve">
-    <value>Error de vista previa: {0}</value>
+    <value>Error en la vista previa: {0}</value>
   </data>
   <data name="ImageCombinerViewModel_Previewing" xml:space="preserve">
     <value>Vista previa de {0}.</value>
@@ -852,10 +851,10 @@ Ruta del archivo: {0}</value>
     <value>Añadir...</value>
   </data>
   <data name="ImageCombinerWindow_Add_at_least_two_images_to_preview" xml:space="preserve">
-    <value>Agregue al menos dos imágenes para obtener una vista previa</value>
+    <value>Añadir al menos dos imágenes para obtener una vista previa</value>
   </data>
   <data name="ImageCombinerWindow_Add_images_dialog" xml:space="preserve">
-    <value>Agregar imágenes</value>
+    <value>Añadir imágenes</value>
   </data>
   <data name="ImageCombinerWindow_Alignment" xml:space="preserve">
     <value>Alineación</value>
@@ -867,7 +866,7 @@ Ruta del archivo: {0}</value>
     <value>Combinar imágenes</value>
   </data>
   <data name="ImageCombinerWindow_Drop_images_here_or_use_the_Add_button" xml:space="preserve">
-    <value>Arrastre imágenes aquí o use el botón Agregar</value>
+    <value>Soltar imágenes aquí o usar el botón Añadir</value>
   </data>
   <data name="ImageCombinerWindow_Horizontal" xml:space="preserve">
     <value>Horizontal</value>
@@ -891,7 +890,7 @@ Ruta del archivo: {0}</value>
     <value>Ajustar después de</value>
   </data>
   <data name="ImageComparerViewModel_Failed_load_image" xml:space="preserve">
-    <value>Error al cargar la imagen: {0}</value>
+    <value>No se pudo cargar la imagen: {0}</value>
   </data>
   <data name="ImageComparerViewModel_Image_load_failed" xml:space="preserve">
     <value>El archivo seleccionado no se pudo cargar como imagen.</value>
@@ -906,7 +905,7 @@ Ruta del archivo: {0}</value>
     <value>Seleccionar imagen {0}</value>
   </data>
   <data name="ImageComparerViewModel_Select_two_images" xml:space="preserve">
-    <value>Seleccione dos imágenes para compararlas.</value>
+    <value>Seleccionar dos imágenes para compararlas.</value>
   </data>
   <data name="ImageComparerViewModel_Similarity_empty" xml:space="preserve">
     <value>Similitud: -</value>
@@ -927,7 +926,7 @@ Ruta del archivo: {0}</value>
     <value>Imagen 2</value>
   </data>
   <data name="ImageComparerWindow_Select_Image_1_and_Image_2_to_show_the_comparison_preview" xml:space="preserve">
-    <value>Seleccione Imagen 1 e Imagen 2 para mostrar la vista previa de comparación.</value>
+    <value>Seleccionar Imagen 1 e Imagen 2 para mostrar la vista previa de comparación.</value>
   </data>
   <data name="ImageComparerWindow_ShareX_Image_Comparer" xml:space="preserve">
     <value>ShareX - Comparador de imágenes</value>
@@ -990,7 +989,7 @@ Ruta del archivo: {0}</value>
     <value>Promedio (izquierda y arriba)</value>
   </data>
   <data name="ImageConverterWindow_PNGFilterNone" xml:space="preserve">
-    <value>Sin filtrado</value>
+    <value>Sin filtro</value>
   </data>
   <data name="ImageConverterWindow_PNGFilterPaeth" xml:space="preserve">
     <value>Paeth (predicción)</value>
@@ -1035,7 +1034,7 @@ Ruta del archivo: {0}</value>
     <value>{0} × {1}</value>
   </data>
   <data name="ImageSplitterWindow_Browse" xml:space="preserve">
-    <value>Examinar...</value>
+    <value>Buscar...</value>
   </data>
   <data name="ImageSplitterWindow_Choose_image_dialog" xml:space="preserve">
     <value>Elegir imagen</value>
@@ -1086,16 +1085,16 @@ Ruta del archivo: {0}</value>
     <value>Añadir...</value>
   </data>
   <data name="ImageThumbnailerWindow_Add_images_dialog" xml:space="preserve">
-    <value>Agregar imágenes</value>
+    <value>Añadir imágenes</value>
   </data>
   <data name="ImageThumbnailerWindow_Browse" xml:space="preserve">
-    <value>Examinar...</value>
+    <value>Buscar...</value>
   </data>
   <data name="ImageThumbnailerWindow_Choose_output_folder_dialog" xml:space="preserve">
     <value>Elegir carpeta de salida</value>
   </data>
   <data name="ImageThumbnailerWindow_Drop_images_here_or_use_the_Add_button" xml:space="preserve">
-    <value>Arrastre imágenes aquí o use el botón Agregar</value>
+    <value>Soltar imágenes aquí o usar el botón Añadir</value>
   </data>
   <data name="ImageThumbnailerWindow_File_name_template" xml:space="preserve">
     <value>Plantilla de nombre de archivo</value>
@@ -1104,7 +1103,7 @@ Ruta del archivo: {0}</value>
     <value>Generar miniaturas</value>
   </data>
   <data name="ImageThumbnailerWindow_Height" xml:space="preserve">
-    <value>Alto</value>
+    <value>Altura</value>
   </data>
   <data name="ImageThumbnailerWindow_JPEG_quality" xml:space="preserve">
     <value>Calidad JPEG</value>
@@ -1116,10 +1115,10 @@ Ruta del archivo: {0}</value>
     <value>ShareX - Generador de miniaturas</value>
   </data>
   <data name="ImageThumbnailerWindow_Thumbnail_size" xml:space="preserve">
-    <value>Tamaño de miniatura</value>
+    <value>Tamaño de la miniatura</value>
   </data>
   <data name="ImageThumbnailerWindow_Width" xml:space="preserve">
-    <value>Ancho</value>
+    <value>Anchura</value>
   </data>
   <data name="ImageThumbnailerWindow_filename_th" xml:space="preserve">
     <value>$filename_th</value>
@@ -1173,10 +1172,10 @@ Ruta del archivo: {0}</value>
     <value>Generado por ShareX Directory Indexer el {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'}. La versión más reciente se puede descargar desde: {1}</value>
   </data>
   <data name="InspectWindowPickerOverlay_Click_control" xml:space="preserve">
-    <value>Haga clic en un control para inspeccionarlo  |  Esc para cancelar</value>
+    <value>Hacer clic en un control para inspeccionarlo  |  Pulsar Esc para cancelar</value>
   </data>
   <data name="InspectWindowPickerOverlay_Click_window" xml:space="preserve">
-    <value>Haga clic en una ventana para inspeccionarla  |  Esc para cancelar</value>
+    <value>Hacer clic en una ventana para inspeccionarla  |  Pulsar Esc para cancelar</value>
   </data>
   <data name="InspectWindowViewModel_Class_name" xml:space="preserve">
     <value>Nombre de clase</value>
@@ -1194,7 +1193,7 @@ Ruta del archivo: {0}</value>
     <value>No se seleccionó ningún objetivo</value>
   </data>
   <data name="InspectWindowViewModel_Pick_target" xml:space="preserve">
-    <value>Elija una ventana o un control para inspeccionar sus propiedades</value>
+    <value>Elegir una ventana o un control para inspeccionar sus propiedades</value>
   </data>
   <data name="InspectWindowViewModel_Process_file_name" xml:space="preserve">
     <value>Nombre del archivo de proceso</value>
@@ -1206,7 +1205,7 @@ Ruta del archivo: {0}</value>
     <value>Nombre del proceso</value>
   </data>
   <data name="InspectWindowViewModel_Rectangle_format" xml:space="preserve">
-    <value>X: {0}  Y: {1}  |  Ancho: {2}  Alto: {3}</value>
+    <value>X: {0}  Y: {1}  |  Anchura: {2}  Altura: {3}</value>
   </data>
   <data name="InspectWindowViewModel_Untitled_window" xml:space="preserve">
     <value>Ventana sin título</value>
@@ -1236,7 +1235,7 @@ Ruta del archivo: {0}</value>
     <value>Opacidad</value>
   </data>
   <data name="InspectWindowWindow_Pick_a_target_to_inspect_its_window_properties" xml:space="preserve">
-    <value>Elija un objetivo para inspeccionar sus propiedades de ventana</value>
+    <value>Elegir un objetivo para inspeccionar sus propiedades de ventana</value>
   </data>
   <data name="InspectWindowWindow_Pick_control" xml:space="preserve">
     <value>Elegir control</value>
@@ -1251,19 +1250,19 @@ Ruta del archivo: {0}</value>
     <value>Seleccionar ventana</value>
   </data>
   <data name="InspectWindowWindow_ShareX_Inspect_Window" xml:space="preserve">
-    <value>ShareX - Inspeccionar ventana</value>
+    <value>ShareX - Inspección de ventana</value>
   </data>
   <data name="InspectWindowWindow_Window_information" xml:space="preserve">
     <value>Información de la ventana</value>
   </data>
   <data name="InspectWindowWindow_Window_settings" xml:space="preserve">
-    <value>Configuración de la ventana</value>
+    <value>Configuración de ventana</value>
   </data>
   <data name="LocalizedDisplayConverter_Automatic" xml:space="preserve">
     <value>Automático</value>
   </data>
   <data name="LocalizedDisplayConverter_Backward_diagonal" xml:space="preserve">
-    <value>Diagonal inversa</value>
+    <value>Diagonal hacía atrás</value>
   </data>
   <data name="LocalizedDisplayConverter_CPU" xml:space="preserve">
     <value>CPU</value>
@@ -1320,7 +1319,7 @@ Ruta del archivo: {0}</value>
     <value>Líneas verticales</value>
   </data>
   <data name="MetadataService_Selected_file_not_found" xml:space="preserve">
-    <value>No se pudo encontrar el archivo seleccionado.</value>
+    <value>El archivo seleccionado no se pudo encontrar.</value>
   </data>
   <data name="MetadataViewModel_No_file_selected" xml:space="preserve">
     <value>Ningún archivo seleccionado</value>
@@ -1335,10 +1334,10 @@ Ruta del archivo: {0}</value>
     <value>1 etiqueta</value>
   </data>
   <data name="MetadataViewModel_Open_or_drop" xml:space="preserve">
-    <value>Abra o arrastre un archivo para inspeccionar sus metadatos</value>
+    <value>Abrir o soltar un archivo para inspeccionar sus metadatos</value>
   </data>
   <data name="MetadataViewModel_Open_or_drop_supported" xml:space="preserve">
-    <value>Abra o arrastre cualquier archivo compatible</value>
+    <value>Abrir o soltar cualquier archivo compatible</value>
   </data>
   <data name="MetadataViewModel_Reading_metadata" xml:space="preserve">
     <value>Leyendo metadatos...</value>
@@ -1347,11 +1346,11 @@ Ruta del archivo: {0}</value>
     <value>{0:N0} etiquetas</value>
   </data>
   <data name="MetadataViewModel_Unable_read" xml:space="preserve">
-    <value>No se pudieron leer los metadatos
+    <value>No se han podido leer los metadatos
 {0}</value>
   </data>
   <data name="MetadataViewModel_Unable_strip" xml:space="preserve">
-    <value>No se pudieron eliminar los metadatos
+    <value>No se han podido eliminar los metadatos
 {0}</value>
   </data>
   <data name="MetadataViewModel_Window_title" xml:space="preserve">
@@ -1400,7 +1399,7 @@ Ruta del archivo: {0}</value>
     <value>Tamaño de celda</value>
   </data>
   <data name="MonitorTestWindow_Choose_a_test_pattern_and_adjust_its_properties" xml:space="preserve">
-    <value>Elija un patrón de prueba y ajuste sus propiedades</value>
+    <value>Elegir patrón de prueba y ajustar sus propiedades</value>
   </data>
   <data name="MonitorTestWindow_Close" xml:space="preserve">
     <value>Cerrar</value>
@@ -1448,7 +1447,7 @@ Ruta del archivo: {0}</value>
     <value>Resalte siempre el color:</value>
   </data>
   <data name="MouseHighlighter_AlwaysColorHelp" xml:space="preserve">
-    <value>Utilice un color transparente para desactivar el resaltado persistente.</value>
+    <value>Usar un color transparente para desactivar el resaltado persistente.</value>
   </data>
   <data name="MouseHighlighter_AutoActivate" xml:space="preserve">
     <value>Activar automáticamente cuando se inicia ShareX</value>
@@ -1457,7 +1456,7 @@ Ruta del archivo: {0}</value>
     <value>Resaltado del círculo</value>
   </data>
   <data name="MouseHighlighter_FadeDelay" xml:space="preserve">
-    <value>Retardo de desvanecimiento (ms):</value>
+    <value>Retraso de fundido (ms):</value>
   </data>
   <data name="MouseHighlighter_FadeDuration" xml:space="preserve">
     <value>Duración del desvanecimiento (ms):</value>
@@ -1466,13 +1465,13 @@ Ruta del archivo: {0}</value>
     <value>Seguir el cursor mientras se mantiene presionado un botón</value>
   </data>
   <data name="MouseHighlighter_KeepAfterRecording" xml:space="preserve">
-    <value>Seguir resaltando después de grabar</value>
+    <value>Seguir resaltando tras la grabación</value>
   </data>
   <data name="MouseHighlighter_MiddleColor" xml:space="preserve">
     <value>Color del botón central:</value>
   </data>
   <data name="MouseHighlighter_MiddleReleaseCrosshairs" xml:space="preserve">
-    <value>Mostrar punto de mira al soltar el botón central</value>
+    <value>Mostrar punto de mira al liberar el botón central</value>
   </data>
   <data name="MouseHighlighter_Mode" xml:space="preserve">
     <value>Modo resaltado:</value>
@@ -1481,28 +1480,28 @@ Ruta del archivo: {0}</value>
     <value>Color del botón principal:</value>
   </data>
   <data name="MouseHighlighter_PrimaryReleaseCrosshairs" xml:space="preserve">
-    <value>Mostrar punto de mira al soltar el botón principal</value>
+    <value>Mostrar punto de mira al liberar el botón principal</value>
   </data>
   <data name="MouseHighlighter_Radius" xml:space="preserve">
     <value>Radio (px):</value>
   </data>
   <data name="MouseHighlighter_RecordingHelp" xml:space="preserve">
-    <value>Para resaltar los clics en las grabaciones, active la opción del resaltador del ratón en Configuración de tareas → Captura → Grabador de pantalla.</value>
+    <value>Para resaltar los clics en las grabaciones, activar la opción del resaltador del ratón en Configuración de tareas → Captura → Grabador de pantalla.</value>
   </data>
   <data name="MouseHighlighter_ReleaseCrosshairs" xml:space="preserve">
-    <value>Mostrar punto de mira al soltar el botón secundario</value>
+    <value>Mostrar punto de mira al liberar el botón secundario</value>
   </data>
   <data name="MouseHighlighter_Ripple" xml:space="preserve">
-    <value>ondulación</value>
+    <value>Ondulación</value>
   </data>
   <data name="MouseHighlighter_RippleDuration" xml:space="preserve">
-    <value>Duración de la onda (ms):</value>
+    <value>Duración de la ondulación (ms):</value>
   </data>
   <data name="MouseHighlighter_RippleIntensity" xml:space="preserve">
-    <value>Intensidad de ondulación:</value>
+    <value>Intensidad de la ondulación:</value>
   </data>
   <data name="MouseHighlighter_RippleSize" xml:space="preserve">
-    <value>Tamaño de onda (px):</value>
+    <value>Tamaño de la ondulación (px):</value>
   </data>
   <data name="MouseHighlighter_SecondaryColor" xml:space="preserve">
     <value>Color del botón secundario:</value>
@@ -1514,7 +1513,7 @@ Ruta del archivo: {0}</value>
     <value>No se pudo iniciar el resaltado del ratón.</value>
   </data>
   <data name="MouseHighlighter_Stop" xml:space="preserve">
-    <value>dejar de resaltar</value>
+    <value>Dejar de resaltar</value>
   </data>
   <data name="MouseHighlighter_StopAfterRecording" xml:space="preserve">
     <value>Dejar de resaltar cuando se detenga la grabación</value>
@@ -1679,7 +1678,7 @@ Ruta del archivo: {0}</value>
     <value>Abrir servicio...</value>
   </data>
   <data name="OCRWindow_Remove" xml:space="preserve">
-    <value>Quitar</value>
+    <value>Eliminar</value>
   </data>
   <data name="OCRWindow_Reset" xml:space="preserve">
     <value>Restablecer</value>
@@ -1688,7 +1687,7 @@ Ruta del archivo: {0}</value>
     <value>Resultado</value>
   </data>
   <data name="OCRWindow_Select_a_service" xml:space="preserve">
-    <value>Seleccione un servicio</value>
+    <value>Seleccionar un servicio</value>
   </data>
   <data name="OCRWindow_Select_image" xml:space="preserve">
     <value>Seleccionar imagen...</value>
@@ -1712,7 +1711,7 @@ Ruta del archivo: {0}</value>
     <value>URL</value>
   </data>
   <data name="OCRWindow_Use_0_where_the_recognized_text_belongs" xml:space="preserve">
-    <value>Use {0} donde corresponda el texto reconocido</value>
+    <value>Usar {0} donde aparezca el texto reconocido</value>
   </data>
   <data name="OpenRouterProvider_API_error" xml:space="preserve">
     <value>Error de la API de OpenRouter: {0}</value>
@@ -1790,7 +1789,7 @@ Ruta del archivo: {0}</value>
     <value>Paso de opacidad</value>
   </data>
   <data name="PinToScreenOptionsWindow_Placement" xml:space="preserve">
-    <value>Colocación</value>
+    <value>Emplazamiento</value>
   </data>
   <data name="PinToScreenOptionsWindow_Preview_size" xml:space="preserve">
     <value>Tamaño de vista previa</value>
@@ -1805,7 +1804,7 @@ Ruta del archivo: {0}</value>
     <value>Desplazamiento del borde de la pantalla</value>
   </data>
   <data name="PinToScreenOptionsWindow_ShareX_Pin_to_Screen_options" xml:space="preserve">
-    <value>ShareX - Opciones de Fijar en pantalla</value>
+    <value>ShareX - Opciones de anclar a la pantalla</value>
   </data>
   <data name="PinToScreenOptionsWindow_Size_and_opacity" xml:space="preserve">
     <value>Tamaño y opacidad</value>
@@ -1814,7 +1813,7 @@ Ruta del archivo: {0}</value>
     <value>Sombra de la ventana</value>
   </data>
   <data name="PinToScreenStartupViewModel_Clipboard_no_image" xml:space="preserve">
-    <value>El portapapeles no contiene una imagen.</value>
+    <value>No hay ninguna imagen en el portapapeles.</value>
   </data>
   <data name="PinToScreenStartupViewModel_No_image_selected" xml:space="preserve">
     <value>No se seleccionó ninguna imagen.</value>
@@ -1823,7 +1822,7 @@ Ruta del archivo: {0}</value>
     <value>No se seleccionó ninguna región.</value>
   </data>
   <data name="PinToScreenStartupViewModel_Unable_load_image" xml:space="preserve">
-    <value>No se pudo cargar la imagen. {0}</value>
+    <value>No se ha podido cargar la imagen. {0}</value>
   </data>
   <data name="PinToScreenStartupWindow_Choose_an_image" xml:space="preserve">
     <value>Elegir una imagen</value>
@@ -1832,7 +1831,7 @@ Ruta del archivo: {0}</value>
     <value>Desde el portapapeles</value>
   </data>
   <data name="PinToScreenStartupWindow_Pin_an_image_above_your_other_windows_for_quick_reference" xml:space="preserve">
-    <value>Fije una imagen por encima de las demás ventanas para consultarla rápidamente.</value>
+    <value>Anclar una imagen por encima de las demás ventanas para consultarla rápidamente.</value>
   </data>
   <data name="PinToScreenStartupWindow_Select_image" xml:space="preserve">
     <value>Seleccionar imagen...</value>
@@ -1841,7 +1840,7 @@ Ruta del archivo: {0}</value>
     <value>Seleccionar región...</value>
   </data>
   <data name="PinToScreenStartupWindow_ShareX_Pin_to_Screen" xml:space="preserve">
-    <value>ShareX - Fijar en pantalla</value>
+    <value>ShareX - Anclar a la  pantalla</value>
   </data>
   <data name="PinToScreenWindow_Close" xml:space="preserve">
     <value>Cerrar</value>
@@ -1853,7 +1852,7 @@ Ruta del archivo: {0}</value>
     <value>Opciones</value>
   </data>
   <data name="PinToScreenWindow_Pinned_image" xml:space="preserve">
-    <value>Imagen fijada</value>
+    <value>Imagen anclada</value>
   </data>
   <data name="PinToScreenWindow_Reset_scale_and_opacity" xml:space="preserve">
     <value>Restablecer escala y opacidad</value>
@@ -1877,7 +1876,7 @@ Ruta del archivo: {0}</value>
     <value>Código QR guardado.</value>
   </data>
   <data name="QRCodeViewModel_Unable_generate" xml:space="preserve">
-    <value>No se pudo generar un código QR a partir de este contenido.</value>
+    <value>No se ha podido generar un código QR a partir de este contenido.</value>
   </data>
   <data name="QRCodeWindow_Bitmap_image" xml:space="preserve">
     <value>Imagen de mapa de bits</value>
@@ -1889,10 +1888,10 @@ Ruta del archivo: {0}</value>
     <value>Copiar imagen</value>
   </data>
   <data name="QRCodeWindow_Enter_content_to_generate_a_QR_code" xml:space="preserve">
-    <value>Introduzca contenido para generar un código QR</value>
+    <value>Introducir contenido para generar un código QR</value>
   </data>
   <data name="QRCodeWindow_Enter_text_or_a_URL_to_encode" xml:space="preserve">
-    <value>Introduzca texto o una URL para codificar</value>
+    <value>Introducir texto o una URL para codificar</value>
   </data>
   <data name="QRCodeWindow_Image_viewer_title" xml:space="preserve">
     <value>Código QR</value>
@@ -1925,13 +1924,13 @@ Ruta del archivo: {0}</value>
     <value>Escanear pantalla</value>
   </data>
   <data name="QRCodeWindow_Select_image_dialog" xml:space="preserve">
-    <value>Seleccione una imagen que contenga un código QR</value>
+    <value>Seleccionar una imagen que contenga un código QR</value>
   </data>
   <data name="QRCodeWindow_ShareX_QR_Code" xml:space="preserve">
     <value>ShareX - Código QR</value>
   </data>
   <data name="QRCodeWindow_Upload" xml:space="preserve">
-    <value>Cargar</value>
+    <value>Subir</value>
   </data>
   <data name="QRCodeWindow_px" xml:space="preserve">
     <value>px</value>
@@ -1946,31 +1945,31 @@ Ruta del archivo: {0}</value>
     <value>Crear carpeta...</value>
   </data>
   <data name="RemoteStorageBrowser_CreatedFolder" xml:space="preserve">
-    <value>Se ha creado la carpeta «{0}».</value>
+    <value>Se ha creado la carpeta "{0}".</value>
   </data>
   <data name="RemoteStorageBrowser_Delete" xml:space="preserve">
     <value>Eliminar...</value>
   </data>
   <data name="RemoteStorageBrowser_DeleteFileConfirmation" xml:space="preserve">
-    <value>¿Eliminar el archivo «{0}»?</value>
+    <value>¿Eliminar el archivo "{0}"?</value>
   </data>
   <data name="RemoteStorageBrowser_DeleteFolderConfirmation" xml:space="preserve">
-    <value>¿Eliminar la carpeta «{0}»?</value>
+    <value>¿Eliminar la carpeta "{0}"?</value>
   </data>
   <data name="RemoteStorageBrowser_DeleteNonEmptyFolderConfirmation" xml:space="preserve">
-    <value>La carpeta «{0}» no está vacía. ¿Quieres eliminarla junto con todo su contenido? Esta acción no se puede deshacer.</value>
+    <value>La carpeta "{0}" no está vacía. ¿Eliminar junto con todo su contenido? Esta acción no se puede deshacer.</value>
   </data>
   <data name="RemoteStorageBrowser_Deleted" xml:space="preserve">
-    <value>Se ha eliminado «{0}».</value>
+    <value>Se ha eliminado "{0}".</value>
   </data>
   <data name="RemoteStorageBrowser_Download" xml:space="preserve">
     <value>Descargar...</value>
   </data>
   <data name="RemoteStorageBrowser_Downloaded" xml:space="preserve">
-    <value>Se ha descargado «{0}».</value>
+    <value>Se ha descargado "{0}".</value>
   </data>
   <data name="RemoteStorageBrowser_DropFilesToUpload" xml:space="preserve">
-    <value>Suelta archivos para subirlos a esta carpeta</value>
+    <value>Soltar en esta carpeta los archivos para subir</value>
   </data>
   <data name="RemoteStorageBrowser_EmptyFolder" xml:space="preserve">
     <value>Esta carpeta está vacía.</value>
@@ -1991,7 +1990,7 @@ Ruta del archivo: {0}</value>
     <value>Nombre</value>
   </data>
   <data name="RemoteStorageBrowser_NameAlreadyExists" xml:space="preserve">
-    <value>Ya existe un elemento llamado «{0}».</value>
+    <value>Ya existe un elemento llamado "{0}".</value>
   </data>
   <data name="RemoteStorageBrowser_NewFolder" xml:space="preserve">
     <value>Nueva carpeta</value>
@@ -2003,7 +2002,7 @@ Ruta del archivo: {0}</value>
     <value>Abrir URL</value>
   </data>
   <data name="RemoteStorageBrowser_OperationFailed" xml:space="preserve">
-    <value>La operación de almacenamiento remoto ha fallado.</value>
+    <value>Error en la operación de almacenamiento remoto.</value>
   </data>
   <data name="RemoteStorageBrowser_Provider" xml:space="preserve">
     <value>Proveedor:</value>
@@ -2015,7 +2014,7 @@ Ruta del archivo: {0}</value>
     <value>Cambiar nombre...</value>
   </data>
   <data name="RemoteStorageBrowser_Renamed" xml:space="preserve">
-    <value>Se ha cambiado el nombre de «{0}» a «{1}».</value>
+    <value>Se ha cambiado el nombre de "{0}" a "{1}".</value>
   </data>
   <data name="RemoteStorageBrowser_SaveDownloadedFile" xml:space="preserve">
     <value>Guardar archivo descargado</value>
@@ -2030,7 +2029,7 @@ Ruta del archivo: {0}</value>
     <value>Tamaño</value>
   </data>
   <data name="RemoteStorageBrowser_Title" xml:space="preserve">
-    <value>Explorador de almacenamiento remoto</value>
+    <value>ShareX - Navegador de almacenamiento remoto</value>
   </data>
   <data name="RemoteStorageBrowser_Up" xml:space="preserve">
     <value>Subir</value>
@@ -2039,7 +2038,7 @@ Ruta del archivo: {0}</value>
     <value>Subir archivos...</value>
   </data>
   <data name="RemoteStorageBrowser_UploadedFiles" xml:space="preserve">
-    <value>Se han subido {0} archivo(s).</value>
+    <value>Subido(s) {0} archivo(s).</value>
   </data>
   <data name="RemoteStorageBrowser_View" xml:space="preserve">
     <value>Ver</value>
@@ -2051,13 +2050,13 @@ Ruta del archivo: {0}</value>
     <value>ShareX - Medir</value>
   </data>
   <data name="VideoConverterViewModel_Choose_video" xml:space="preserve">
-    <value>Elija un vídeo para comenzar.</value>
+    <value>Elegir un vídeo para comenzar.</value>
   </data>
   <data name="VideoConverterViewModel_Choose_video_or_animation" xml:space="preserve">
-    <value>Elija un vídeo o una animación para comenzar.</value>
+    <value>Elegir un vídeo o una animación para comenzar.</value>
   </data>
   <data name="VideoConverterViewModel_Conversion_complete" xml:space="preserve">
-    <value>Conversión completada: {0}</value>
+    <value>Conversión finalizada: {0}</value>
   </data>
   <data name="VideoConverterViewModel_Conversion_failed" xml:space="preserve">
     <value>Error en la conversión del vídeo.</value>
@@ -2072,16 +2071,16 @@ Ruta del archivo: {0}</value>
     <value>Convirtiendo vídeo...</value>
   </data>
   <data name="VideoConverterViewModel_Enter_output_name" xml:space="preserve">
-    <value>Introduzca un nombre para el archivo de salida.</value>
+    <value>Introducir un nombre para el archivo de salida.</value>
   </data>
   <data name="VideoConverterViewModel_No_file_selected" xml:space="preserve">
     <value>Ningún archivo seleccionado</value>
   </data>
   <data name="VideoConverterViewModel_Select_existing_input" xml:space="preserve">
-    <value>Seleccione un archivo de entrada existente.</value>
+    <value>Seleccionar  un archivo de entrada existente.</value>
   </data>
   <data name="VideoConverterViewModel_Select_existing_output" xml:space="preserve">
-    <value>Seleccione una carpeta de salida existente.</value>
+    <value>Seleccionar una carpeta de salida existente.</value>
   </data>
   <data name="VideoConverterViewModel_Select_input_dialog" xml:space="preserve">
     <value>Seleccionar vídeo o animación</value>
@@ -2096,10 +2095,10 @@ Ruta del archivo: {0}</value>
     <value>Tasa de bits media</value>
   </data>
   <data name="VideoConverterWindow_Browse" xml:space="preserve">
-    <value>Examinar...</value>
+    <value>Buscar...</value>
   </data>
   <data name="VideoConverterWindow_Choose_an_output_folder" xml:space="preserve">
-    <value>Elija una carpeta de salida</value>
+    <value>Elegir una carpeta de salida</value>
   </data>
   <data name="VideoConverterWindow_Constant_quality" xml:space="preserve">
     <value>Calidad constante</value>
@@ -2126,7 +2125,7 @@ Ruta del archivo: {0}</value>
     <value>Archivo de entrada</value>
   </data>
   <data name="VideoConverterWindow_Open_the_output_folder_when_finished" xml:space="preserve">
-    <value>Abrir la carpeta de salida al terminar</value>
+    <value>Abrir carpeta de salida al finalizar</value>
   </data>
   <data name="VideoConverterWindow_Output" xml:space="preserve">
     <value>Salida</value>
@@ -2201,7 +2200,7 @@ Ruta del archivo: {0}</value>
     <value>Carpeta predeterminada de capturas de pantalla</value>
   </data>
   <data name="VideoThumbnailerViewModel_No_thumbnails" xml:space="preserve">
-    <value>No se crearon miniaturas. Compruebe que el vídeo sea válido y que FFmpeg pueda leerlo.</value>
+    <value>No se crearon miniaturas. Comprobar que el vídeo sea válido y que FFmpeg pueda leerlo.</value>
   </data>
   <data name="VideoThumbnailerViewModel_Same_folder_as_video" xml:space="preserve">
     <value>Misma carpeta que el vídeo</value>
@@ -2210,16 +2209,16 @@ Ruta del archivo: {0}</value>
     <value>0 conserva el tamaño original</value>
   </data>
   <data name="VideoThumbnailerWindow_Add_video_information" xml:space="preserve">
-    <value>Agregar información del vídeo</value>
+    <value>Añadir información del vídeo</value>
   </data>
   <data name="VideoThumbnailerWindow_Browse" xml:space="preserve">
-    <value>Examinar...</value>
+    <value>Buscar...</value>
   </data>
   <data name="VideoThumbnailerWindow_Choose_a_random_frame_for_each_thumbnail" xml:space="preserve">
     <value>Elegir un fotograma aleatorio para cada miniatura</value>
   </data>
   <data name="VideoThumbnailerWindow_Choose_an_output_folder" xml:space="preserve">
-    <value>Elija una carpeta de salida</value>
+    <value>Elegir una carpeta de salida</value>
   </data>
   <data name="VideoThumbnailerWindow_Columns" xml:space="preserve">
     <value>Columnas</value>
@@ -2234,10 +2233,10 @@ Ruta del archivo: {0}</value>
     <value>Crear miniaturas</value>
   </data>
   <data name="VideoThumbnailerWindow_Draw_thumbnail_borders" xml:space="preserve">
-    <value>Dibujar bordes de miniaturas</value>
+    <value>Dibujar los bordes de las miniaturas</value>
   </data>
   <data name="VideoThumbnailerWindow_Draw_thumbnail_shadows" xml:space="preserve">
-    <value>Dibujar sombras de miniaturas</value>
+    <value>Dibujar las sombras de las miniaturas</value>
   </data>
   <data name="VideoThumbnailerWindow_Filename_suffix" xml:space="preserve">
     <value>Sufijo del nombre de archivo</value>
@@ -2246,13 +2245,13 @@ Ruta del archivo: {0}</value>
     <value>Formato de imagen</value>
   </data>
   <data name="VideoThumbnailerWindow_Keep_individual_screenshots" xml:space="preserve">
-    <value>Conservar capturas de pantalla individuales</value>
+    <value>Mantener capturas de pantalla individuales</value>
   </data>
   <data name="VideoThumbnailerWindow_Maximum_width" xml:space="preserve">
-    <value>Ancho máximo</value>
+    <value>Anchura máxima</value>
   </data>
   <data name="VideoThumbnailerWindow_Open_output_folder_when_finished" xml:space="preserve">
-    <value>Abrir la carpeta de salida al terminar</value>
+    <value>Abrir carpeta de salida al finalizar</value>
   </data>
   <data name="VideoThumbnailerWindow_Outer_padding" xml:space="preserve">
     <value>Relleno exterior</value>
@@ -2300,7 +2299,7 @@ Ruta del archivo: {0}</value>
     <value>Cancelado.</value>
   </data>
   <data name="VideoTrimmer_ChooseVideo" xml:space="preserve">
-    <value>Abre o arrastra un vídeo para comenzar</value>
+    <value>Abrir o soltar un vídeo para comenzar</value>
   </data>
   <data name="VideoTrimmer_CopyHint" xml:space="preserve">
     <value>Copia los flujos originales sin recodificar. Los puntos de corte pueden desplazarse a fotogramas clave cercanos.</value>
@@ -2333,10 +2332,10 @@ Ruta del archivo: {0}</value>
     <value>Abrir vídeo…</value>
   </data>
   <data name="VideoTrimmer_OutputExtension" xml:space="preserve">
-    <value>Usa la extensión {0} para este modo de exportación.</value>
+    <value>Usar la extensión {0} para este modo de exportación.</value>
   </data>
   <data name="VideoTrimmer_PlaybackError" xml:space="preserve">
-    <value>Windows no pudo reproducir este vídeo. Comprueba que Windows admite su formato y que los componentes multimedia de Windows están instalados. {0}</value>
+    <value>Windows no pudo reproducir este vídeo. Comprobar que Windows admite su formato y que los componentes multimedia de Windows están instalados. {0}</value>
   </data>
   <data name="VideoTrimmer_Precise" xml:space="preserve">
     <value>Recodificar</value>
@@ -2351,7 +2350,7 @@ Ruta del archivo: {0}</value>
     <value>Guardado: {0}</value>
   </data>
   <data name="VideoTrimmer_Selection" xml:space="preserve">
-    <value>Conservar {0}</value>
+    <value>Mantener {0}</value>
   </data>
   <data name="VideoTrimmer_SetEnd" xml:space="preserve">
     <value>Establecer fin aquí</value>
@@ -2363,13 +2362,13 @@ Ruta del archivo: {0}</value>
     <value>Mostrar carpeta de salida...</value>
   </data>
   <data name="VideoTrimmer_SourceOverwrite" xml:space="preserve">
-    <value>El vídeo recortado no puede reemplazar el vídeo original. Guárdalo con otro nombre de archivo o en otra carpeta.</value>
+    <value>El vídeo recortado no puede sustituir al vídeo original. Guárdalo con un nombre de archivo diferente o en otra carpeta.</value>
   </data>
   <data name="VideoTrimmer_Start" xml:space="preserve">
     <value>Inicio:</value>
   </data>
   <data name="VideoTrimmer_Timeline" xml:space="preserve">
-    <value>Línea de tiempo y selección de recorte del vídeo</value>
+    <value>Línea de tiempo del vídeo y selección de tramo</value>
   </data>
   <data name="VideoTrimmer_Title" xml:space="preserve">
     <value>ShareX - Recortador de vídeo</value>
@@ -2379,5 +2378,8 @@ Ruta del archivo: {0}</value>
   </data>
   <data name="VideoTrimmer_VideoFiles" xml:space="preserve">
     <value>Archivos de vídeo</value>
+  </data>
+  <data name="IconConverterViewModel_Failed_load_image" xml:space="preserve">
+    <value>No se pudo cargar la imagen: {0}</value>
   </data>
 </root>

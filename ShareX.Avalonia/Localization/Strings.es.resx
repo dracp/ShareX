@@ -83,7 +83,7 @@
     <value>El encabezado del mapa de bits del cursor no es compatible.</value>
   </data>
   <data name="MessageBox_Abort" xml:space="preserve">
-    <value>Anular</value>
+    <value>Interrumpir</value>
   </data>
   <data name="MessageBox_Cancel" xml:space="preserve">
     <value>Cancelar</value>
@@ -98,7 +98,7 @@
     <value>No</value>
   </data>
   <data name="MessageBox_OK" xml:space="preserve">
-    <value>OK</value>
+    <value>Aceptar</value>
   </data>
   <data name="MessageBox_Retry" xml:space="preserve">
     <value>Reintentar</value>

@@ -19,7 +19,7 @@
     <value>Extensiones de archivo:</value>
   </data>
   <data name="HistoryHelpers_HistoryItemCounts" xml:space="preserve">
-    <value>Recuento de elementos del historial:</value>
+    <value>Número de elementos del historial:</value>
   </data>
   <data name="HistoryHelpers_Hosts" xml:space="preserve">
     <value>Hosts:</value>
@@ -43,7 +43,7 @@
     <value>Calculando estadísticas...</value>
   </data>
   <data name="HistoryWindow_ConfirmDeleteFormat" xml:space="preserve">
-    <value>¿Realmente quiere eliminar {0}? Esta acción no se puede deshacer.</value>
+    <value>¿Realmente se desea eliminar {0}? Esta acción no se puede deshacer.</value>
   </data>
   <data name="HistoryWindow_Delete" xml:space="preserve">
     <value>Eliminar</value>
@@ -58,10 +58,10 @@
     <value>Editar etiqueta</value>
   </data>
   <data name="HistoryWindow_EnterNewFileName" xml:space="preserve">
-    <value>Escriba un nuevo nombre de archivo.</value>
+    <value>Introducir un nuevo nombre de archivo.</value>
   </data>
   <data name="HistoryWindow_EnterTagForHistoryItem" xml:space="preserve">
-    <value>Escriba una etiqueta para este elemento del historial.</value>
+    <value>Introducir etiqueta para este elemento del historial.</value>
   </data>
   <data name="HistoryWindow_ImportingFiles" xml:space="preserve">
     <value>Importando archivos...</value>
@@ -85,7 +85,7 @@
     <value>Restablecer columnas</value>
   </data>
   <data name="HistoryWindow_SelectFolderToImport" xml:space="preserve">
-    <value>Seleccione la carpeta que desea importar</value>
+    <value>Seleccionar la carpeta que se desea importar</value>
   </data>
   <data name="HistoryWindow_SelectedFolderDoesNotExist" xml:space="preserve">
     <value>La carpeta seleccionada no existe.</value>
@@ -127,13 +127,13 @@
     <value>Todos los tipos</value>
   </data>
   <data name="HistoryWindows_Analyze_image" xml:space="preserve">
-    <value>Analizar imagen</value>
+    <value>Analizar imagen...</value>
   </data>
   <data name="HistoryWindows_Bottom" xml:space="preserve">
     <value>Inferior</value>
   </data>
   <data name="HistoryWindows_Browse" xml:space="preserve">
-    <value>Examinar...</value>
+    <value>Buscar...</value>
   </data>
   <data name="HistoryWindows_Cancel" xml:space="preserve">
     <value>Cancelar</value>
@@ -169,7 +169,7 @@
     <value>Editar elemento del historial</value>
   </data>
   <data name="HistoryWindows_Edit_image" xml:space="preserve">
-    <value>Editar imagen</value>
+    <value>Editar imagen...</value>
   </data>
   <data name="HistoryWindows_Edit_item" xml:space="preserve">
     <value>Editar elemento...</value>
@@ -193,7 +193,7 @@
     <value>Nombre de archivo con extensión</value>
   </data>
   <data name="HistoryWindows_File_path" xml:space="preserve">
-    <value>Ruta de archivo</value>
+    <value>Ruta del archivo</value>
   </data>
   <data name="HistoryWindows_Folder" xml:space="preserve">
     <value>Carpeta</value>
@@ -229,7 +229,7 @@
     <value>Imagen HTML enlazada</value>
   </data>
   <data name="HistoryWindows_Hide_missing_files" xml:space="preserve">
-    <value>Ocultar archivos ausentes</value>
+    <value>Ocultar archivos perdidos</value>
   </data>
   <data name="HistoryWindows_History_settings" xml:space="preserve">
     <value>Configuración del historial</value>
@@ -319,7 +319,7 @@
     <value>Buscar en nombres de archivo y etiquetas</value>
   </data>
   <data name="HistoryWindows_Select_an_item_to_preview" xml:space="preserve">
-    <value>Seleccione un elemento para previsualizarlo</value>
+    <value>Seleccionar un elemento para previsualizarlo</value>
   </data>
   <data name="HistoryWindows_Settings" xml:space="preserve">
     <value>Configuración</value>
@@ -352,28 +352,25 @@
     <value>Texto</value>
   </data>
   <data name="HistoryWindows_Thumbnail_URL" xml:space="preserve">
-    <value>Miniatura URL</value>
+    <value>URL de la miniatura</value>
   </data>
   <data name="HistoryWindows_Thumbnail_header" xml:space="preserve">
     <value>Encabezado de miniatura</value>
   </data>
   <data name="HistoryWindows_Thumbnail_height" xml:space="preserve">
-    <value>Altura de miniatura</value>
+    <value>Altura de la miniatura</value>
   </data>
   <data name="HistoryWindows_Thumbnail_width" xml:space="preserve">
-    <value>Anchura de miniatura</value>
+    <value>Anchura de la miniatura</value>
   </data>
   <data name="HistoryWindows_Toggle_favorite" xml:space="preserve">
-    <value>Alternar favorito</value>
+    <value>Activar/Desactivar favorito</value>
   </data>
   <data name="HistoryWindows_Top" xml:space="preserve">
     <value>Superior</value>
   </data>
   <data name="HistoryWindows_TrimAnimatedGif" xml:space="preserve">
-    <value>Recortar GIF animado...</value>
-  </data>
-  <data name="HistoryWindows_TrimVideo" xml:space="preserve">
-    <value>Recortar vídeo...</value>
+    <value>Ajustar GIF animado...</value>
   </data>
   <data name="HistoryWindows_Type" xml:space="preserve">
     <value>Tipo</value>
@@ -388,10 +385,10 @@
     <value>Calculando estadísticas...</value>
   </data>
   <data name="ImageHistoryWindow_ConfirmDeleteFormat" xml:space="preserve">
-    <value>¿Realmente quiere eliminar {0}? Esta acción no se puede deshacer.</value>
+    <value>¿Realmente se desea eliminar {0}? Esta acción no se puede deshacer.</value>
   </data>
   <data name="ImageHistoryWindow_ConfirmOpenFileFormat" xml:space="preserve">
-    <value>¿Desea abrir este archivo?
+    <value>¿Abrir este archivo?
 
 {0}</value>
   </data>
@@ -411,7 +408,7 @@
     <value>Escriba un nuevo nombre de archivo.</value>
   </data>
   <data name="ImageHistoryWindow_EnterTagForHistoryItem" xml:space="preserve">
-    <value>Escriba una etiqueta para este elemento del historial.</value>
+    <value>Introducir etiqueta para este elemento del historial.</value>
   </data>
   <data name="ImageHistoryWindow_ImportingFiles" xml:space="preserve">
     <value>Importando archivos...</value>
@@ -432,7 +429,7 @@
     <value>Cambiar nombre del archivo</value>
   </data>
   <data name="ImageHistoryWindow_SelectFolderToImport" xml:space="preserve">
-    <value>Seleccione la carpeta que desea importar</value>
+    <value>Seleccionar la carpeta que se desea importar</value>
   </data>
   <data name="ImageHistoryWindow_SelectedFolderDoesNotExist" xml:space="preserve">
     <value>La carpeta seleccionada no existe.</value>
@@ -528,7 +525,7 @@
     <value>Aún no hay datos</value>
   </data>
   <data name="StatsWindow_NoHistory" xml:space="preserve">
-    <value>Aún no hay nada que contar. Las capturas y subidas aparecerán aquí cuando se guarden en el historial.</value>
+    <value>Aún no hay nada que contabilizar. Las capturas y subidas aparecerán aquí cuando se guarden en el historial.</value>
   </data>
   <data name="StatsWindow_NoneInPrevious7Days" xml:space="preserve">
     <value>ninguno en los 7 días anteriores</value>
@@ -564,7 +561,7 @@
     <value>Compartir</value>
   </data>
   <data name="StatsWindow_ShareToolTip" xml:space="preserve">
-    <value>Hacer una imagen de estas estadísticas y ejecutar las tareas posteriores a la captura con ella.</value>
+    <value>Hacer una imagen de estas estadísticas y ejecutar en ella las tareas después de la captura.</value>
   </data>
   <data name="StatsWindow_Stats" xml:space="preserve">
     <value>Estadísticas</value>
@@ -582,7 +579,7 @@
     <value>Hoy</value>
   </data>
   <data name="StatsWindow_TopApps" xml:space="preserve">
-    <value>Apps más capturadas</value>
+    <value>Aplicaciones más capturadas</value>
   </data>
   <data name="StatsWindow_Total" xml:space="preserve">
     <value>Total</value>
@@ -592,5 +589,8 @@
   </data>
   <data name="StatsWindow_VsPrevious7Days" xml:space="preserve">
     <value>frente a los 7 días anteriores</value>
+  </data>
+  <data name="HistoryWindows_TrimVideo" xml:space="preserve">
+    <value>Ajustar vídeo...</value>
   </data>
 </root>

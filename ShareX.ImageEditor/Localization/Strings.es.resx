@@ -19,7 +19,7 @@
     <value>Ajustar tamaño al texto automáticamente</value>
   </data>
   <data name="AnnotationToolbar_Blur" xml:space="preserve">
-    <value>Desenfocar</value>
+    <value>Desenfoque</value>
   </data>
   <data name="AnnotationToolbar_Bluramount" xml:space="preserve">
     <value>Cantidad de desenfoque</value>
@@ -43,16 +43,16 @@
     <value>Eliminar (Delete)</value>
   </data>
   <data name="AnnotationToolbar_DeleteallShiftDelete" xml:space="preserve">
-    <value>Eliminar todo (Shift+Delete)</value>
+    <value>Eliminar todo (Mayús+Supr)</value>
   </data>
   <data name="AnnotationToolbar_Effectstrength" xml:space="preserve">
-    <value>Intensidad del efecto</value>
+    <value>Fuerza del efecto</value>
   </data>
   <data name="AnnotationToolbar_Exit" xml:space="preserve">
     <value>Salir</value>
   </data>
   <data name="AnnotationToolbar_Fillcolor" xml:space="preserve">
-    <value>Color de relleno</value>
+    <value>Color del relleno</value>
   </data>
   <data name="AnnotationToolbar_Fontfamily" xml:space="preserve">
     <value>Familia de fuentes</value>
@@ -82,7 +82,7 @@
     <value>Abrir...</value>
   </data>
   <data name="AnnotationToolbar_Openrecent" xml:space="preserve">
-    <value>Abrir reciente</value>
+    <value>Abrir recientes</value>
   </data>
   <data name="AnnotationToolbar_RedoCtrlY" xml:space="preserve">
     <value>Rehacer (Ctrl+Y)</value>
@@ -115,20 +115,20 @@
     <value>Grosor</value>
   </data>
   <data name="AnnotationToolbar_Togglebold" xml:space="preserve">
-    <value>Alternar negrita</value>
+    <value>Activar/Desactivar negrita</value>
   </data>
   <data name="AnnotationToolbar_Toggleellipseshape" xml:space="preserve">
-    <value>Alternar forma elíptica</value>
+    <value>Activar/Desactivar forma elíptica</value>
   </data>
   <data name="AnnotationToolbar_Toggleitalic" xml:space="preserve">
-    <value>Alternar cursiva</value>
+    <value>Activar/Desactivar cursiva</value>
   </data>
   <data name="AnnotationToolbar_ToggleshadowShadowoptionsRightclick" xml:space="preserve">
-    <value>Alternar sombra
+    <value>Activar/Desactivar sombra
 Opciones de sombra (Clic derecho)</value>
   </data>
   <data name="AnnotationToolbar_Toggletail" xml:space="preserve">
-    <value>Alternar cola</value>
+    <value>Activar/Desactivar cola</value>
   </data>
   <data name="AnnotationToolbar_UndoCtrlZ" xml:space="preserve">
     <value>Deshacer (Ctrl+Z)</value>
@@ -164,7 +164,7 @@ Opciones de sombra (Clic derecho)</value>
     <value>Sólido</value>
   </data>
   <data name="ColorPickerPanel_Pickcolorfromscreen" xml:space="preserve">
-    <value>Elegir color de la pantalla</value>
+    <value>Elegir color desde la pantalla</value>
   </data>
   <data name="ConfirmationDialogView_Cancel" xml:space="preserve">
     <value>Cancelar</value>
@@ -172,7 +172,7 @@ Opciones de sombra (Clic derecho)</value>
   <data name="ConfirmationDialogView_Message" xml:space="preserve">
     <value>Hay cambios sin guardar.
 
-¿Desea guardar los cambios antes de cerrar el editor de imágenes?</value>
+¿Guardar los cambios antes de cerrar el editor de imágenes?</value>
   </data>
   <data name="ConfirmationDialogView_No" xml:space="preserve">
     <value>No</value>
@@ -223,19 +223,19 @@ Opciones de sombra (Clic derecho)</value>
     <value>Desplazar al este</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_PanNE" xml:space="preserve">
-    <value>Desplazar al noreste</value>
+    <value>Desplazar al NE</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_PanNW" xml:space="preserve">
-    <value>Desplazar al noroeste</value>
+    <value>Desplazar al NO</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_PanNorth" xml:space="preserve">
     <value>Desplazar al norte</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_PanSE" xml:space="preserve">
-    <value>Desplazar al sureste</value>
+    <value>Desplazar al SE</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_PanSW" xml:space="preserve">
-    <value>Desplazar al suroeste</value>
+    <value>Desplazar al SO</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_PanSouth" xml:space="preserve">
     <value>Desplazar al sur</value>
@@ -244,19 +244,19 @@ Opciones de sombra (Clic derecho)</value>
     <value>Desplazar al oeste</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeAll" xml:space="preserve">
-    <value>Cambiar tamaño en todas direcciones</value>
+    <value>Mover en todas las direcciones</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeNESW" xml:space="preserve">
-    <value>Cambiar tamaño NE-SO</value>
+    <value>Redimensionar en diagonal NE-SO</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeNS" xml:space="preserve">
-    <value>Cambiar tamaño N-S</value>
+    <value>Redimensionar verticalmente</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeNWSE" xml:space="preserve">
-    <value>Cambiar tamaño NO-SE</value>
+    <value>Redimensionar en diagonal NO-SE</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_SizeWE" xml:space="preserve">
-    <value>Cambiar tamaño O-E</value>
+    <value>Redimensionar horizontalmente</value>
   </data>
   <data name="CursorTypeDisplayNameConverter_UpArrow" xml:space="preserve">
     <value>Flecha arriba</value>
@@ -268,7 +268,7 @@ Opciones de sombra (Clic derecho)</value>
     <value>Cursor de espera</value>
   </data>
   <data name="EditorBuiltInToolbars_MoveToolbar" xml:space="preserve">
-    <value>Arrastra para mover la barra de herramientas; haz doble clic para restablecer su posición</value>
+    <value>Arrastrar para mover la barra de herramientas y hacer doble clic para restablecer su posición</value>
   </data>
   <data name="EditorView_AchievementUnlocked" xml:space="preserve">
     <value>¡Logro desbloqueado!</value>
@@ -283,7 +283,7 @@ Opciones de sombra (Clic derecho)</value>
     <value>Imagen de fondo</value>
   </data>
   <data name="EditorView_Bringforward" xml:space="preserve">
-    <value>Traer adelante</value>
+    <value>Traer delante</value>
   </data>
   <data name="EditorView_Bringtofront" xml:space="preserve">
     <value>Traer al frente</value>
@@ -305,7 +305,7 @@ Opciones de sombra (Clic derecho)</value>
   </data>
   <data name="EditorView_ClipboardDoesNotContainImage" xml:space="preserve">
     <value>No se pudo cargar la imagen desde el portapapeles.
-El portapapeles no contiene ninguna imagen.</value>
+No hay ninguna imagen en el portapapeles.</value>
   </data>
   <data name="EditorView_Copy" xml:space="preserve">
     <value>Copiar</value>
@@ -323,7 +323,7 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Eliminar</value>
   </data>
   <data name="EditorView_Deleteall" xml:space="preserve">
-    <value>Eliminar all</value>
+    <value>Eliminar todo</value>
   </data>
   <data name="EditorView_Duplicate" xml:space="preserve">
     <value>Duplicar</value>
@@ -332,10 +332,10 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Editar color de fondo</value>
   </data>
   <data name="EditorView_Editgradientcolor1" xml:space="preserve">
-    <value>Editar color de degradado 1</value>
+    <value>Editar color 1 del degradado</value>
   </data>
   <data name="EditorView_Editgradientcolor2" xml:space="preserve">
-    <value>Editar color de degradado 2</value>
+    <value>Editar color 2 del degradado</value>
   </data>
   <data name="EditorView_FailedToDownloadImageFormat" xml:space="preserve">
     <value>No se pudo descargar la imagen: {0}</value>
@@ -373,10 +373,10 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Pegar</value>
   </data>
   <data name="EditorView_PinimagetoscreenCtrlP" xml:space="preserve">
-    <value>Fijar imagen en la pantalla (Ctrl+P)</value>
+    <value>Anclar imagen a la pantalla (Ctrl+P)</value>
   </data>
   <data name="EditorView_PrintimageEllipsisCtrlShiftP" xml:space="preserve">
-    <value>Imprimir imagen... (Ctrl+Shift+P)</value>
+    <value>Imprimir imagen... (Ctrl+Mayús+P)</value>
   </data>
   <data name="EditorView_Ratio" xml:space="preserve">
     <value>Proporción</value>
@@ -394,7 +394,7 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Guardar imagen (Ctrl+S)</value>
   </data>
   <data name="EditorView_SaveimageasEllipsisCtrlShiftS" xml:space="preserve">
-    <value>Guardar imagen como... (Ctrl+Shift+S)</value>
+    <value>Guardar imagen como... (Ctrl+Mayús+S)</value>
   </data>
   <data name="EditorView_SelectBackgroundImage" xml:space="preserve">
     <value>Seleccionar imagen de fondo</value>
@@ -436,7 +436,7 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Filtros</value>
   </data>
   <data name="EffectBrowserPanel_Category_Manipulations" xml:space="preserve">
-    <value>Transformaciones</value>
+    <value>Manipulaciones</value>
   </data>
   <data name="EffectBrowserPanel_Effect_add_noise" xml:space="preserve">
     <value>Añadir ruido</value>
@@ -448,13 +448,13 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Anaglifo 3D</value>
   </data>
   <data name="EffectBrowserPanel_Effect_anamorphic_lens_flare" xml:space="preserve">
-    <value>Destello de lente anamórfico</value>
+    <value>Destello de lente anamórfica</value>
   </data>
   <data name="EffectBrowserPanel_Effect_anime_speed_lines" xml:space="preserve">
     <value>Líneas de velocidad de anime</value>
   </data>
   <data name="EffectBrowserPanel_Effect_art_deco_border" xml:space="preserve">
-    <value>Borde art déco</value>
+    <value>Borde Art déco</value>
   </data>
   <data name="EffectBrowserPanel_Effect_ascii_art" xml:space="preserve">
     <value>Arte ASCII</value>
@@ -472,19 +472,19 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Blanco y negro</value>
   </data>
   <data name="EffectBrowserPanel_Effect_block_glitch" xml:space="preserve">
-    <value>Fallo por bloques / Databending</value>
+    <value>Glitch de bloques / Databending</value>
   </data>
   <data name="EffectBrowserPanel_Effect_blood_splash" xml:space="preserve">
-    <value>Salpicadura de sangre</value>
+    <value>Salpicaduras de sangre</value>
   </data>
   <data name="EffectBrowserPanel_Effect_bloom" xml:space="preserve">
     <value>Resplandor difuso</value>
   </data>
   <data name="EffectBrowserPanel_Effect_blueprint_drawing" xml:space="preserve">
-    <value>Dibujo de plano técnico</value>
+    <value>Dibujo técnico de planos</value>
   </data>
   <data name="EffectBrowserPanel_Effect_blur" xml:space="preserve">
-    <value>Desenfocar</value>
+    <value>Desenfoque</value>
   </data>
   <data name="EffectBrowserPanel_Effect_border" xml:space="preserve">
     <value>Borde</value>
@@ -499,10 +499,10 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Borde de bastón de caramelo</value>
   </data>
   <data name="EffectBrowserPanel_Effect_cartoon_sticker_cutout" xml:space="preserve">
-    <value>Recorte de pegatina animada</value>
+    <value>Recorte de pegatina de dibujos animados</value>
   </data>
   <data name="EffectBrowserPanel_Effect_celtic_knot_border" xml:space="preserve">
-    <value>Borde de nudo celta</value>
+    <value>Borde de nudos celtas</value>
   </data>
   <data name="EffectBrowserPanel_Effect_chain_link_border" xml:space="preserve">
     <value>Borde de eslabones de cadena</value>
@@ -526,7 +526,7 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Claridad</value>
   </data>
   <data name="EffectBrowserPanel_Effect_claymation_texture" xml:space="preserve">
-    <value>Textura de plastilina animada</value>
+    <value>Textura de plastilina</value>
   </data>
   <data name="EffectBrowserPanel_Effect_clouds" xml:space="preserve">
     <value>Nubes</value>
@@ -538,13 +538,13 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Profundidad de color</value>
   </data>
   <data name="EffectBrowserPanel_Effect_color_halftone" xml:space="preserve">
-    <value>Semitono de color</value>
+    <value>Semitrama de color</value>
   </data>
   <data name="EffectBrowserPanel_Effect_color_matrix" xml:space="preserve">
     <value>Matriz de color</value>
   </data>
   <data name="EffectBrowserPanel_Effect_color_splash" xml:space="preserve">
-    <value>Salpicadura de color</value>
+    <value>Color selectivo</value>
   </data>
   <data name="EffectBrowserPanel_Effect_colorize" xml:space="preserve">
     <value>Colorear</value>
@@ -586,13 +586,13 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Envoltura cilíndrica</value>
   </data>
   <data name="EffectBrowserPanel_Effect_datamosh_smear" xml:space="preserve">
-    <value>Mancha de datamosh</value>
+    <value>Arrastre de píxeles Datamosh</value>
   </data>
   <data name="EffectBrowserPanel_Effect_dehaze" xml:space="preserve">
     <value>Eliminar neblina</value>
   </data>
   <data name="EffectBrowserPanel_Effect_diamond_pixelate" xml:space="preserve">
-    <value>Pixelado en rombos</value>
+    <value>Pixelado de rombos</value>
   </data>
   <data name="EffectBrowserPanel_Effect_displacement_map" xml:space="preserve">
     <value>Mapa de desplazamiento</value>
@@ -634,7 +634,7 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Texto</value>
   </data>
   <data name="EffectBrowserPanel_Effect_dream_glow" xml:space="preserve">
-    <value>Brillo de ensueño</value>
+    <value>Resplandor onírico</value>
   </data>
   <data name="EffectBrowserPanel_Effect_duotone_gradient_map" xml:space="preserve">
     <value>Duotono / Mapa de degradado</value>
@@ -655,16 +655,16 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Grabado</value>
   </data>
   <data name="EffectBrowserPanel_Effect_etched_glass" xml:space="preserve">
-    <value>Vidrio grabado</value>
+    <value>Cristal grabado</value>
   </data>
   <data name="EffectBrowserPanel_Effect_exposure" xml:space="preserve">
     <value>Exposición</value>
   </data>
   <data name="EffectBrowserPanel_Effect_fake_cursor" xml:space="preserve">
-    <value>Cursor falso</value>
+    <value>Cursor simulado</value>
   </data>
   <data name="EffectBrowserPanel_Effect_fake_hair" xml:space="preserve">
-    <value>Cabello falso</value>
+    <value>Pelo simulado</value>
   </data>
   <data name="EffectBrowserPanel_Effect_film_emulation" xml:space="preserve">
     <value>Emulación de película</value>
@@ -676,7 +676,7 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Marco de tira de película</value>
   </data>
   <data name="EffectBrowserPanel_Effect_fisheye_lens" xml:space="preserve">
-    <value>Lente ojo de pez</value>
+    <value>Lente de ojo de pez</value>
   </data>
   <data name="EffectBrowserPanel_Effect_flip_horizontal" xml:space="preserve">
     <value>Voltear horizontalmente</value>
@@ -685,16 +685,16 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Voltear verticalmente</value>
   </data>
   <data name="EffectBrowserPanel_Effect_fold_crease_warp" xml:space="preserve">
-    <value>Deformación de pliegue</value>
+    <value>Deformación por pliegues</value>
   </data>
   <data name="EffectBrowserPanel_Effect_frost_ice_border" xml:space="preserve">
     <value>Borde de escarcha y hielo</value>
   </data>
   <data name="EffectBrowserPanel_Effect_frosted_glass" xml:space="preserve">
-    <value>Vidrio esmerilado</value>
+    <value>Cristal esmerilado</value>
   </data>
   <data name="EffectBrowserPanel_Effect_frosted_glass_ice_edges" xml:space="preserve">
-    <value>Vidrio esmerilado + Bordes de hielo</value>
+    <value>Cristal esmerilado y bordes helados</value>
   </data>
   <data name="EffectBrowserPanel_Effect_gamma" xml:space="preserve">
     <value>Gamma</value>
@@ -703,16 +703,16 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Desenfoque gaussiano</value>
   </data>
   <data name="EffectBrowserPanel_Effect_ghost_trail" xml:space="preserve">
-    <value>Rastro fantasmal</value>
+    <value>Estela fantasmal</value>
   </data>
   <data name="EffectBrowserPanel_Effect_glare" xml:space="preserve">
-    <value>Deslumbramiento</value>
+    <value>Destellos</value>
   </data>
   <data name="EffectBrowserPanel_Effect_glass_sphere" xml:space="preserve">
-    <value>Esfera de vidrio</value>
+    <value>Esfera de cristal</value>
   </data>
   <data name="EffectBrowserPanel_Effect_glitch_shift" xml:space="preserve">
-    <value>Desplazamiento con fallos</value>
+    <value>Desplazamiento glitch</value>
   </data>
   <data name="EffectBrowserPanel_Effect_glow" xml:space="preserve">
     <value>Resplandor</value>
@@ -721,7 +721,7 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Borde dorado</value>
   </data>
   <data name="EffectBrowserPanel_Effect_gradient_fade_border" xml:space="preserve">
-    <value>Borde con degradado desvanecido</value>
+    <value>Borde degradado</value>
   </data>
   <data name="EffectBrowserPanel_Effect_gradient_overlay" xml:space="preserve">
     <value>Superposición de degradado</value>
@@ -733,10 +733,10 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Halación</value>
   </data>
   <data name="EffectBrowserPanel_Effect_halftone" xml:space="preserve">
-    <value>Semitono</value>
+    <value>Semitrama</value>
   </data>
   <data name="EffectBrowserPanel_Effect_heat_haze_refraction" xml:space="preserve">
-    <value>Refracción por neblina térmica</value>
+    <value>Refracción por calor</value>
   </data>
   <data name="EffectBrowserPanel_Effect_heat_map" xml:space="preserve">
     <value>Mapa de calor</value>
@@ -751,13 +751,13 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Brillo de lámina holográfica</value>
   </data>
   <data name="EffectBrowserPanel_Effect_hue" xml:space="preserve">
-    <value>Matiz</value>
+    <value>Tono</value>
   </data>
   <data name="EffectBrowserPanel_Effect_infrared_false_color" xml:space="preserve">
-    <value>Falso color infrarrojo</value>
+    <value>Infrarrojo en falso color</value>
   </data>
   <data name="EffectBrowserPanel_Effect_ink_splatter_drips" xml:space="preserve">
-    <value>Salpicaduras de tinta + Gotas</value>
+    <value>Salpicaduras y gotas de tinta</value>
   </data>
   <data name="EffectBrowserPanel_Effect_inner_shadow" xml:space="preserve">
     <value>Sombra interior</value>
@@ -766,7 +766,7 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Invertir</value>
   </data>
   <data name="EffectBrowserPanel_Effect_jpeg_artifact" xml:space="preserve">
-    <value>Artefacto JPEG</value>
+    <value>Artefactos JPEG</value>
   </data>
   <data name="EffectBrowserPanel_Effect_kaleidoscope" xml:space="preserve">
     <value>Caleidoscopio</value>
@@ -784,19 +784,19 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Fuga de luz</value>
   </data>
   <data name="EffectBrowserPanel_Effect_liquid_glass" xml:space="preserve">
-    <value>Vidrio líquido</value>
+    <value>Cristal líquido</value>
   </data>
   <data name="EffectBrowserPanel_Effect_liquid_mercury" xml:space="preserve">
     <value>Mercurio líquido</value>
   </data>
   <data name="EffectBrowserPanel_Effect_liquify_push_smudge" xml:space="preserve">
-    <value>Licuar: empujar / Emborronar</value>
+    <value>Licuar / Emborronar</value>
   </data>
   <data name="EffectBrowserPanel_Effect_lomo" xml:space="preserve">
     <value>Lomo</value>
   </data>
   <data name="EffectBrowserPanel_Effect_luminance_contour_lines" xml:space="preserve">
-    <value>Líneas de contorno de luminancia</value>
+    <value>Curvas de nivel de luminancia</value>
   </data>
   <data name="EffectBrowserPanel_Effect_macos_window" xml:space="preserve">
     <value>macOS</value>
@@ -808,37 +808,37 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Lluvia digital de Matrix</value>
   </data>
   <data name="EffectBrowserPanel_Effect_mean_removal" xml:space="preserve">
-    <value>Eliminación de media</value>
+    <value>Eliminación de la media</value>
   </data>
   <data name="EffectBrowserPanel_Effect_median_filter" xml:space="preserve">
     <value>Filtro de mediana</value>
   </data>
   <data name="EffectBrowserPanel_Effect_minecraft_grass" xml:space="preserve">
-    <value>Césped de Minecraft</value>
+    <value>Hierba de Minecraft</value>
   </data>
   <data name="EffectBrowserPanel_Effect_miniature" xml:space="preserve">
     <value>Miniatura</value>
   </data>
   <data name="EffectBrowserPanel_Effect_mirror_tiles" xml:space="preserve">
-    <value>Mosaicos de espejo</value>
+    <value>Mosaico de espejos</value>
   </data>
   <data name="EffectBrowserPanel_Effect_mosaic_polygon" xml:space="preserve">
-    <value>Polígono de mosaico</value>
+    <value>Mosaico poligonal</value>
   </data>
   <data name="EffectBrowserPanel_Effect_mosaic_tile_border" xml:space="preserve">
-    <value>Borde de azulejos de mosaico</value>
+    <value>Borde de mosaico</value>
   </data>
   <data name="EffectBrowserPanel_Effect_motion_blur" xml:space="preserve">
     <value>Desenfoque de movimiento</value>
   </data>
   <data name="EffectBrowserPanel_Effect_nebula_starfield" xml:space="preserve">
-    <value>Campo estelar de nebulosa</value>
+    <value>Campo estelar con nebulosas</value>
   </data>
   <data name="EffectBrowserPanel_Effect_neon_edge_glow" xml:space="preserve">
-    <value>Brillo de bordes de neón</value>
+    <value>Resplandor de bordes de neón</value>
   </data>
   <data name="EffectBrowserPanel_Effect_neon_glow_border" xml:space="preserve">
-    <value>Borde con brillo de neón</value>
+    <value>Borde con resplandor de neón</value>
   </data>
   <data name="EffectBrowserPanel_Effect_night_vision" xml:space="preserve">
     <value>Visión nocturna</value>
@@ -847,19 +847,19 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Pintura al óleo</value>
   </data>
   <data name="EffectBrowserPanel_Effect_oil_slick_interference" xml:space="preserve">
-    <value>Interferencia de película de aceite</value>
+    <value>Irisaciones de aceite</value>
   </data>
   <data name="EffectBrowserPanel_Effect_old_camera_flash_burn" xml:space="preserve">
     <value>Quemadura de flash de cámara antigua</value>
   </data>
   <data name="EffectBrowserPanel_Effect_ornate_scroll_border" xml:space="preserve">
-    <value>Borde ornamental con volutas</value>
+    <value>Borde de volutas ornamentales</value>
   </data>
   <data name="EffectBrowserPanel_Effect_outline" xml:space="preserve">
     <value>Contorno</value>
   </data>
   <data name="EffectBrowserPanel_Effect_page_curl" xml:space="preserve">
-    <value>Curvatura de página</value>
+    <value>Esquina doblada</value>
   </data>
   <data name="EffectBrowserPanel_Effect_palette_map" xml:space="preserve">
     <value>Mapa de paleta</value>
@@ -871,19 +871,19 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Boceto a lápiz</value>
   </data>
   <data name="EffectBrowserPanel_Effect_perlin_noise" xml:space="preserve">
-    <value>Ruido de Perlin</value>
+    <value>Ruido Perlin</value>
   </data>
   <data name="EffectBrowserPanel_Effect_perspective_warp" xml:space="preserve">
     <value>Deformación de perspectiva</value>
   </data>
   <data name="EffectBrowserPanel_Effect_pinch_bulge" xml:space="preserve">
-    <value>Pellizcar / Abombar</value>
+    <value>Contracción / Abultamiento</value>
   </data>
   <data name="EffectBrowserPanel_Effect_pixel_sorting" xml:space="preserve">
     <value>Ordenación de píxeles</value>
   </data>
   <data name="EffectBrowserPanel_Effect_pixelate" xml:space="preserve">
-    <value>Pixelar</value>
+    <value>Pixelado</value>
   </data>
   <data name="EffectBrowserPanel_Effect_plasma_energy_arcs" xml:space="preserve">
     <value>Arcos de energía de plasma</value>
@@ -904,7 +904,7 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Cuadrícula de arte pop</value>
   </data>
   <data name="EffectBrowserPanel_Effect_posterize" xml:space="preserve">
-    <value>Posterizar</value>
+    <value>Posterización</value>
   </data>
   <data name="EffectBrowserPanel_Effect_radial_rainbow" xml:space="preserve">
     <value>Arcoíris radial</value>
@@ -913,16 +913,16 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Borde de arcoíris</value>
   </data>
   <data name="EffectBrowserPanel_Effect_rainy_window" xml:space="preserve">
-    <value>Ventana lluviosa</value>
+    <value>Ventana con lluvia</value>
   </data>
   <data name="EffectBrowserPanel_Effect_reflection" xml:space="preserve">
     <value>Reflejo</value>
   </data>
   <data name="EffectBrowserPanel_Effect_remove_background" xml:space="preserve">
-    <value>Eliminar fondo</value>
+    <value>Quitar fondo</value>
   </data>
   <data name="EffectBrowserPanel_Effect_replace_color" xml:space="preserve">
-    <value>Reemplazar color</value>
+    <value>Sustituir color</value>
   </data>
   <data name="EffectBrowserPanel_Effect_resize_canvas" xml:space="preserve">
     <value>Redimensionar lienzo</value>
@@ -937,10 +937,10 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Separación RGB</value>
   </data>
   <data name="EffectBrowserPanel_Effect_ripple_refraction" xml:space="preserve">
-    <value>Refracción ondulada</value>
+    <value>Refracción por ondas</value>
   </data>
   <data name="EffectBrowserPanel_Effect_riso_print" xml:space="preserve">
-    <value>Impresión Riso</value>
+    <value>Impresión risográfica</value>
   </data>
   <data name="EffectBrowserPanel_Effect_rope_border" xml:space="preserve">
     <value>Borde de cuerda</value>
@@ -955,10 +955,10 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Caja 3D / Extrusión</value>
   </data>
   <data name="EffectBrowserPanel_Effect_rotate_90_clockwise" xml:space="preserve">
-    <value>Girar 90° a la derecha</value>
+    <value>Girar 90° en sentido horario</value>
   </data>
   <data name="EffectBrowserPanel_Effect_rotate_90_counter_clockwise" xml:space="preserve">
-    <value>Girar 90° a la izquierda</value>
+    <value>Girar 90° en sentido antihorario</value>
   </data>
   <data name="EffectBrowserPanel_Effect_rotate_custom_angle" xml:space="preserve">
     <value>Girar</value>
@@ -988,40 +988,40 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Sombras / Iluminaciones</value>
   </data>
   <data name="EffectBrowserPanel_Effect_sharpen" xml:space="preserve">
-    <value>Enfocar</value>
+    <value>Enfoque</value>
   </data>
   <data name="EffectBrowserPanel_Effect_skew" xml:space="preserve">
-    <value>Inclinación</value>
+    <value>Inclinar</value>
   </data>
   <data name="EffectBrowserPanel_Effect_slice" xml:space="preserve">
-    <value>Cortar en tiras</value>
+    <value>Segmentar</value>
   </data>
   <data name="EffectBrowserPanel_Effect_smoke_overlay" xml:space="preserve">
     <value>Superposición de humo</value>
   </data>
   <data name="EffectBrowserPanel_Effect_smooth" xml:space="preserve">
-    <value>Suavizar</value>
+    <value>Suavizado</value>
   </data>
   <data name="EffectBrowserPanel_Effect_snowfall_depth_fog" xml:space="preserve">
-    <value>Nevada + Niebla de profundidad</value>
+    <value>Nevada y niebla de profundidad</value>
   </data>
   <data name="EffectBrowserPanel_Effect_snowflakes" xml:space="preserve">
     <value>Copos de nieve</value>
   </data>
   <data name="EffectBrowserPanel_Effect_sobel_edge" xml:space="preserve">
-    <value>Borde Sobel</value>
+    <value>Detección de bordes Sobel</value>
   </data>
   <data name="EffectBrowserPanel_Effect_soft_diffusion" xml:space="preserve">
     <value>Difusión suave</value>
   </data>
   <data name="EffectBrowserPanel_Effect_solarize" xml:space="preserve">
-    <value>Solarizar</value>
+    <value>Solarización</value>
   </data>
   <data name="EffectBrowserPanel_Effect_spin_blur" xml:space="preserve">
     <value>Desenfoque giratorio</value>
   </data>
   <data name="EffectBrowserPanel_Effect_split_toning" xml:space="preserve">
-    <value>División de tonos</value>
+    <value>Virado dividido</value>
   </data>
   <data name="EffectBrowserPanel_Effect_stained_glass" xml:space="preserve">
     <value>Vidriera</value>
@@ -1060,7 +1060,7 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Repetición de mosaico</value>
   </data>
   <data name="EffectBrowserPanel_Effect_tile_shuffle" xml:space="preserve">
-    <value>Mezclar mosaicos</value>
+    <value>Reorganización de mosaicos</value>
   </data>
   <data name="EffectBrowserPanel_Effect_tilt_shift" xml:space="preserve">
     <value>Efecto maqueta</value>
@@ -1072,7 +1072,7 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Pixelado triangular</value>
   </data>
   <data name="EffectBrowserPanel_Effect_tv_static" xml:space="preserve">
-    <value>Estática de TV</value>
+    <value>Interferencias de televisión</value>
   </data>
   <data name="EffectBrowserPanel_Effect_twirl" xml:space="preserve">
     <value>Remolino</value>
@@ -1081,19 +1081,19 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Máscara de enfoque</value>
   </data>
   <data name="EffectBrowserPanel_Effect_vhs_tape_damage" xml:space="preserve">
-    <value>Daño de cinta VHS</value>
+    <value>Deterioro de cinta VHS</value>
   </data>
   <data name="EffectBrowserPanel_Effect_vibrance" xml:space="preserve">
-    <value>Intensidad</value>
+    <value>Vivacidad</value>
   </data>
   <data name="EffectBrowserPanel_Effect_vignette" xml:space="preserve">
     <value>Viñeta</value>
   </data>
   <data name="EffectBrowserPanel_Effect_vintage_print_damage" xml:space="preserve">
-    <value>Daño de impresión antigua</value>
+    <value>Deterioro de impresión antigua</value>
   </data>
   <data name="EffectBrowserPanel_Effect_voronoi_mosaic" xml:space="preserve">
-    <value>Mosaico de Voronoi</value>
+    <value>Mosaico de Voronói</value>
   </data>
   <data name="EffectBrowserPanel_Effect_watercolor_border" xml:space="preserve">
     <value>Borde de acuarela</value>
@@ -1102,13 +1102,13 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Acuarela / Kuwahara</value>
   </data>
   <data name="EffectBrowserPanel_Effect_wave_distortion" xml:space="preserve">
-    <value>Distorsión de onda</value>
+    <value>Distorsión de ondas</value>
   </data>
   <data name="EffectBrowserPanel_Effect_wave_edge" xml:space="preserve">
     <value>Borde ondulado</value>
   </data>
   <data name="EffectBrowserPanel_Effect_wet_plate_collodion" xml:space="preserve">
-    <value>Colodión de placa húmeda</value>
+    <value>Colodión húmedo</value>
   </data>
   <data name="EffectBrowserPanel_Effect_wind_streaks" xml:space="preserve">
     <value>Estelas de viento</value>
@@ -1117,7 +1117,7 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Windows 11</value>
   </data>
   <data name="EffectBrowserPanel_Effect_woodcut_print" xml:space="preserve">
-    <value>Grabado en madera</value>
+    <value>Xilografía</value>
   </data>
   <data name="EffectBrowserPanel_Effect_wooden_frame" xml:space="preserve">
     <value>Marco de madera</value>
@@ -1135,22 +1135,22 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Favoritos</value>
   </data>
   <data name="EffectBrowserPanel_FavoritesHint" xml:space="preserve">
-    <value>Haz clic derecho en un efecto para añadirlo o quitarlo de Favoritos.</value>
+    <value>Hacer clic derecho en un efecto para añadirlo o quitarlo de Favoritos.</value>
   </data>
   <data name="EffectBrowserPanel_Recent" xml:space="preserve">
     <value>Recientes</value>
   </data>
   <data name="EffectBrowserPanel_RecentHint" xml:space="preserve">
-    <value>Haz clic derecho en un efecto para quitarlo de Recientes.</value>
+    <value>Hacer clic derecho en un efecto para quitarlo de Recientes.</value>
   </data>
   <data name="EffectBrowserPanel_SearchCount" xml:space="preserve">
-    <value>Buscar efectos de imagen... ({0})</value>
+    <value>Buscar efectos de imágenes... ({0})</value>
   </data>
   <data name="EffectBrowserPanel_SearchimageeffectsEllipsis" xml:space="preserve">
-    <value>Buscar efectos de imagen...</value>
+    <value>Buscar efectos de imágenes...</value>
   </data>
   <data name="EmojiPickerDialogView_BrowseEmojis" xml:space="preserve">
-    <value>Explorar emojis</value>
+    <value>Buscar emojis</value>
   </data>
   <data name="EmojiPickerDialogView_Cancel" xml:space="preserve">
     <value>Cancelar</value>
@@ -1195,7 +1195,7 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Mantiene el tamaño actual del lienzo.</value>
   </data>
   <data name="InsertImageDialogView_Description" xml:space="preserve">
-    <value>Elige cómo colocar la imagen entrante en el lienzo actual.</value>
+    <value>Elegir cómo colocar la imagen entrante en el lienzo actual.</value>
   </data>
   <data name="InsertImageDialogView_ImageSummary" xml:space="preserve">
     <value>Imagen entrante: {0} x {1}px</value>
@@ -1228,7 +1228,7 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Tamaño del lienzo cambiado.</value>
   </data>
   <data name="MainViewModel_ContinueEnter" xml:space="preserve">
-    <value>Continuar (Entrar)</value>
+    <value>Continuar (Enter)</value>
   </data>
   <data name="MainViewModel_FilePathFormat" xml:space="preserve">
     <value>Ruta del archivo: {0}</value>
@@ -1267,7 +1267,7 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Imagen abierta.</value>
   </data>
   <data name="MainViewModel_ImagePinnedToScreen" xml:space="preserve">
-    <value>Imagen fijada en la pantalla.</value>
+    <value>Imagen anclada en la pantalla.</value>
   </data>
   <data name="MainViewModel_ImagePrinted" xml:space="preserve">
     <value>Imagen impresa.</value>
@@ -1297,7 +1297,7 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Sin imagen</value>
   </data>
   <data name="MainViewModel_RunAfterCaptureTasksEnter" xml:space="preserve">
-    <value>Ejecutar tareas posteriores a la captura (Entrar)</value>
+    <value>Ejecutar tareas después de la captura (Enter)</value>
   </data>
   <data name="MainViewModel_ShowToolbars" xml:space="preserve">
     <value>Mostrar barras de herramientas</value>
@@ -1315,7 +1315,7 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Cancelar</value>
   </data>
   <data name="NewImageDialogView_Height" xml:space="preserve">
-    <value>Alto:</value>
+    <value>Altura:</value>
   </data>
   <data name="NewImageDialogView_OK" xml:space="preserve">
     <value>Aceptar</value>
@@ -1333,13 +1333,13 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Transparente</value>
   </data>
   <data name="NewImageDialogView_Width" xml:space="preserve">
-    <value>Ancho:</value>
+    <value>Anchura:</value>
   </data>
   <data name="SchemaDrivenEffectDialog_Apply" xml:space="preserve">
     <value>Aplicar</value>
   </data>
   <data name="SchemaDrivenEffectDialog_BrowseEllipsis" xml:space="preserve">
-    <value>Examinar...</value>
+    <value>Buscar...</value>
   </data>
   <data name="SchemaDrivenEffectDialog_Cancel" xml:space="preserve">
     <value>Cancelar</value>
@@ -1354,13 +1354,13 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Salir</value>
   </data>
   <data name="StartScreenDialogView_InvalidURL" xml:space="preserve">
-    <value>Introduzca una URL HTTP o HTTPS válida.</value>
+    <value>Introducir una URL HTTP o HTTPS válida.</value>
   </data>
   <data name="StartScreenDialogView_Load" xml:space="preserve">
     <value>Cargar</value>
   </data>
   <data name="StartScreenDialogView_LoadImageFromClipboard" xml:space="preserve">
-    <value>Cargar imagen del portapapeles</value>
+    <value>Cargar imagen desde el portapapeles</value>
   </data>
   <data name="StartScreenDialogView_LoadImageFromURL" xml:space="preserve">
     <value>Cargar imagen desde URL...</value>
@@ -1399,19 +1399,19 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Cancelar</value>
   </data>
   <data name="ToolbarCustomizationDialogView_ClickandpressashortcutBackspaceorDeleteclearsit" xml:space="preserve">
-    <value>Haz clic y pulsa un atajo. Retroceso o Supr lo borra.</value>
+    <value>Hacer clic y teclear un atajo. Pulsar Retroceso o Supr para borrarlo.</value>
   </data>
   <data name="ToolbarCustomizationDialogView_CustomizeToolbar" xml:space="preserve">
     <value>Personalizar barra de herramientas</value>
   </data>
   <data name="ToolbarCustomizationDialogView_DragHint" xml:space="preserve">
-    <value>Arrastra elementos a la barra de herramientas para mostrarlos, o fuera de ella para ocultarlos. Arrastra un separador entre elementos para dividirlos en grupos.</value>
+    <value>Arrastrar elemento a la barra de herramientas para mostrarlo, o arrastrar fuera de ella para ocultarlo. Arrastrar separador entre elementos para dividirlos en grupos.</value>
   </data>
   <data name="ToolbarCustomizationDialogView_DuplicateHotkey" xml:space="preserve">
     <value>{0} y {1} usan el mismo atajo ({2}).</value>
   </data>
   <data name="ToolbarCustomizationDialogView_InvalidHotkey" xml:space="preserve">
-    <value>Atajo no válido para {0}. Usa formatos como R, Ctrl+R o Ctrl+Shift+R.</value>
+    <value>Atajo no válido para {0}. Usar formatos del tipo R, Ctrl+R o Ctrl+Mayús+R.</value>
   </data>
   <data name="ToolbarCustomizationDialogView_OK" xml:space="preserve">
     <value>Aceptar</value>
@@ -1429,10 +1429,10 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Separador</value>
   </data>
   <data name="ToolbarCustomizationDialogView_SpacerToolTip" xml:space="preserve">
-    <value>Separador. Arrastra su borde derecho para cambiar su ancho.</value>
+    <value>Separador. Arrastrar su borde derecho para cambiar su anchura.</value>
   </data>
   <data name="ToolbarCustomizationDialogView_SpacerWidth" xml:space="preserve">
-    <value>Ancho del separador</value>
+    <value>Anchura del separador</value>
   </data>
   <data name="ToolbarCustomizationItemViewModel_Arrow" xml:space="preserve">
     <value>Flecha</value>
@@ -1456,7 +1456,7 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Cursor</value>
   </data>
   <data name="ToolbarCustomizationItemViewModel_CutOut" xml:space="preserve">
-    <value>Cortar sección</value>
+    <value>Eliminar sección</value>
   </data>
   <data name="ToolbarCustomizationItemViewModel_Ellipse" xml:space="preserve">
     <value>Elipse</value>
@@ -1466,7 +1466,7 @@ El portapapeles no contiene ninguna imagen.</value>
   </data>
   <data name="ToolbarCustomizationItemViewModel_FavoriteImageEffectsRightClick" xml:space="preserve">
     <value>{0}
-Efectos de imagen favoritos (Clic derecho)</value>
+Efectos de imágenes favoritos (clic derecho)</value>
   </data>
   <data name="ToolbarCustomizationItemViewModel_File" xml:space="preserve">
     <value>Archivo</value>
@@ -1475,7 +1475,7 @@ Efectos de imagen favoritos (Clic derecho)</value>
     <value>Mano alzada</value>
   </data>
   <data name="ToolbarCustomizationItemViewModel_Highlight" xml:space="preserve">
-    <value>Resaltar</value>
+    <value>Resaltador</value>
   </data>
   <data name="ToolbarCustomizationItemViewModel_Image" xml:space="preserve">
     <value>Imagen</value>
@@ -1487,10 +1487,10 @@ Efectos de imagen favoritos (Clic derecho)</value>
     <value>Línea</value>
   </data>
   <data name="ToolbarCustomizationItemViewModel_Magnify" xml:space="preserve">
-    <value>Ampliar</value>
+    <value>Lupa</value>
   </data>
   <data name="ToolbarCustomizationItemViewModel_Pixelate" xml:space="preserve">
-    <value>Pixelar</value>
+    <value>Pixelado</value>
   </data>
   <data name="ToolbarCustomizationItemViewModel_Rectangle" xml:space="preserve">
     <value>Rectángulo</value>
@@ -1514,6 +1514,6 @@ Efectos de imagen favoritos (Clic derecho)</value>
     <value>Texto</value>
   </data>
   <data name="ZoomPickerDropdown_ZoomtoFit" xml:space="preserve">
-    <value>Ajustar a la ventana</value>
+    <value>Ajustar zoom a la pantalla</value>
   </data>
 </root>
