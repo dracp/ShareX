@@ -910,10 +910,10 @@
     <value>Tono automático</value>
   </data>
   <data name="EditorCommands_BackgroundCannotHaveMask" xml:space="preserve">
-    <value>La capa de fondo no puede tener una máscara. Conviértala primero en una capa.</value>
+    <value>La capa de fondo no puede tener una máscara. Convertir primero en una capa.</value>
   </data>
   <data name="EditorCommands_BackgroundCannotHaveStyles" xml:space="preserve">
-    <value>La capa de fondo no puede tener estilos de capa. Conviértala primero en una capa (Capa &gt; Nueva &gt; Capa a partir de fondo).</value>
+    <value>La capa de fondo no puede tener estilos de capa. Convertir primero en una capa (Capa &gt; Nueva &gt; Capa a partir de fondo).</value>
   </data>
   <data name="EditorCommands_BackgroundFromLayer" xml:space="preserve">
     <value>Fondo a partir de capa</value>
@@ -958,7 +958,7 @@
     <value>No se pudo {0} porque no hay ninguna capa activa.</value>
   </data>
   <data name="EditorCommands_CannotActionNotPixelLayer" xml:space="preserve">
-    <value>No se pudo {0} porque la capa activa no es una capa de píxeles. Rasterícela primero (Capa &gt; Rasterizar).</value>
+    <value>No se pudo {0} porque la capa activa no es una capa de píxeles. Rasterizar primero (Capa &gt; Rasterizar).</value>
   </data>
   <data name="EditorCommands_CannotConvertEmptyToSmartObject" xml:space="preserve">
     <value>No se pudo convertir en objeto inteligente porque la capa está vacía.</value>
